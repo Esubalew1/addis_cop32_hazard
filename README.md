@@ -1,3 +1,4 @@
+
 # Multi-hazard mapping for six COP32 priority sites, Addis Ababa
 
 R code, data, tables and maps for the SSGI / AAFDRMC concept note, plus flood, which the note excludes and which was added on request. Everything is in UTM zone 37N (EPSG:32637). Each site has a 1 km buffer and its own ID. Hazards are mapped one by one and never added into a single score.
@@ -138,3 +139,4 @@ git push -u origin main
 Two commits are usually enough: the first for the code, R Markdown, tables and documentation (what is committed now), and a second if you decide to publish the maps, the HTML map, the Word report and the atlas. To include them, delete the `*.pdf`, `*.docx`, `*.html` and `maps/*.png` lines from `.gitignore` and commit again; each file is under GitHub's 100 MB limit, but the 191 MB `.zip` is not, so keep it out. `NOTICE.md` lists the attribution that must travel with any published map, and the non-commercial restriction that FABDEM puts on every flood and runoff layer. `LICENSE` is MIT for the code only.
 
 Published figures used: Sileshi (2019), Addis Ababa University, etd.aau.edu.et/items/b4ce9855-f5c0-4984-b5f9-e475782e1cb5 (speeds); Scientific Reports 15, s41598-025-96776-z (fire stations); Addis Fortune, Oct 2024 (Merkato Shema Tera fire).
+
