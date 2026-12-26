@@ -131,5 +131,12 @@ for (k in c("road", "rname", "park", "water", "contour", "img")) message(k, " ",
 js <- gsub("</", "<\\/", as.character(jsonlite::toJSON(D, auto_unbox = TRUE, digits = 6, na = "null")), fixed = TRUE)
 rf <- function(f) paste(readLines(file.path("web", f), encoding = "UTF-8", warn = FALSE), collapse = "\n")
 h <- rf("template.html"); put <- function(h, tag, x) { s <- strsplit(h, tag, fixed = TRUE)[[1]]; stopifnot(length(s) == 2); paste0(s[1], x, s[2]) }
+# logos: embedded so the file stays a single, self-contained document
+b64 <- function(f) paste0("data:image/png;base64,", gsub("\n", "", jsonlite::base64_enc(readBin(f, "raw", file.size(f)))))
+if (file.exists("web/logo_aafdrmc.png")) {
+  h <- paste(strsplit(h, "/*LOGO_AAFDRMC*/", fixed = TRUE)[[1]], collapse = b64("web/logo_aafdrmc.png"))
+  h <- paste(strsplit(h, "/*LOGO_COP32*/",   fixed = TRUE)[[1]], collapse = b64("web/logo_cop32.png"))
+  message("logos embedded (AAFDRMC and COP32)")
+}
 h <- put(h, "/*LEAFLET_CSS*/", rf("leaflet-1.9.4.css")); h <- put(h, "/*LEAFLET_JS*/", gsub("//# sourceMappingURL=.*$", "", rf("leaflet-1.9.4.js"))); h <- put(h, "/*DATA*/", js)
 con <- file("Addis_COP32_Interactive_Map.html", "wb"); writeBin(charToRaw(enc2utf8(h)), con); close(con); message("Interactive map: ", round(file.size("Addis_COP32_Interactive_Map.html") / 1e6, 1), " MB")

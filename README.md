@@ -51,6 +51,11 @@ UTM 37N; the reader uses that, and `SHIFT_E` / `SHIFT_N` in `R/12_admin_boundari
 level ever needs a datum nudge. Buffers are 1 km measured out from each site outline — set
 `COP32_BUFFER_FROM="centroid"` for a 1 km circle around each centre instead.
 
+The sidebar header carries the **AAFDRMC crest and the COP32 Ethiopia logo**, the commission's
+name and a link to **www.addisfire.gov.et**; both logos are embedded in the HTML as data URIs, so the
+file still works offline. Replace `web/logo_aafdrmc.png` or `web/logo_cop32.png` and re-run
+`R/15_interactive_map.R` to change them. The Word report carries the same two logos on its cover.
+
 ## Interactive map
 Download `Addis_COP32_Interactive_Map.html` and open it in any modern browser while online, or run `python3 web/serve.py` and open `http://localhost:8080`. File previewers that block internet access show only the offline maps.
 

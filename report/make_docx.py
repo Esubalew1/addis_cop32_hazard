@@ -131,10 +131,18 @@ def method(intro,data,dt,figf,figt,alt,steps,st_,trust,after=None,w=16.6):
         for t in trust[1:]: bul(t)
 
 # ---------- Title page ----------
-d.add_paragraph().paragraph_format.space_after=Pt(40)
+_lg=d.add_paragraph(); _lg.paragraph_format.space_after=Pt(18)
+def _logo(path,h_cm):
+    from docx.shared import Cm as _Cm
+    return _lg.add_run().add_picture(path,height=_Cm(h_cm))
+if os.path.exists(P+'web/logo_aafdrmc.png'):
+    _logo(P+'web/logo_aafdrmc.png',2.3); _lg.add_run('        ')
+if os.path.exists(P+'web/logo_cop32.png'):
+    _logo(P+'web/logo_cop32.png',1.55)
 d.add_paragraph('Multi-hazard mapping of six COP32 priority sites in Addis Ababa',style='Title')
-d.add_paragraph('Fire, traffic, access, heat, air quality and flood within 1 km of each site',style='Subtitle')
-para('Prepared for the Space Science and Geospatial Institute (SSGI) and the Addis Ababa Fire and Disaster Risk Management Commission (AAFDRMC). 23 December 2026. **Draft for validation.**')
+d.add_paragraph('Fire, traffic, access, heat, air quality, flood and storm water runoff within 1 km of each site',style='Subtitle')
+para('Prepared for the Space Science and Geospatial Institute (SSGI) and the Addis Ababa Fire and Disaster Risk Management Commission (AAFDRMC).')
+para('AAFDRMC: **www.addisfire.gov.et** · COP32 Ethiopia · 26 December 2026')
 _c=d.add_paragraph(); _c.paragraph_format.space_before=Pt(26); _r=_c.add_run('Contents'); _r.bold=True; _r.font.size=Pt(15); _r.font.color.rgb=RGBColor.from_string(NAVY); tocmark=d.add_paragraph()
 
 # ---------- 1 Summary ----------
@@ -143,7 +151,7 @@ para('**Merkato and the Adwa Museum need attention first.** Merkato rates extrem
 haz=['Fire','Traffic crash','Access','Heat','Air quality','Flood']; col={'Low':'A6D96A','Moderate':'FFE08A','High':'F98E52','Extreme':'C4161C'}
 rows=[[name[c]]+[sc[c,h]['class'].split(' ')[0] for h in haz] for c in code]
 table(['Site','Fire','Crashes','Access','Heat','Air quality','Flood†'],rows,[4.4,2.1,2.1,2.1,2.1,2.1,2.1],'Provisional rating of each hazard at each site',fills=lambda r,i:col.get(rows[r][i]) if i else None,size=10)
-note('* Position provisional. Compare sites down a column. The six hazards are not added together. † Flood is rated for the June to September rains, not for the COP32 dates in November. Scoring rules are in section 10 and need AAFDRMC validation.')
+note('* AI University is drawn as ICT Park, from your own 6_LOCATIONS file. Compare sites down a column. The six hazards are not added together. † Flood is rated for the June to September rains, not for the COP32 dates in November. Scoring rules are in section 10 and need AAFDRMC validation.')
 H('Main findings',2)
 bul('**Pedestrians carry the harm.** They are in 8% of crashes but 74% of the fatal and serious ones.')
 bul('**Crashes are concentrated.** The statistically strongest hotspots cover 183 of 2,550 grid cells (7%) and hold 29% of all crashes.')
@@ -170,7 +178,7 @@ H('Overall methodology',2)
 para('All analyses share one base and then follow their own method. Each of sections 3 to 9 sets out its data, its steps and how far to trust the result. Section 10 explains the scoring.')
 fig('30_overall_method.png',16,'Overall method: data, method and result of each analysis.','Flow diagram from common base through six analyses to risk matrix and fact sheets')
 table(['Step','What was done','Main settings'],[
- ['1  Site outlines','Three sites were taken from OpenStreetMap. The others were drawn from satellite imagery or, for the AI University, placed provisionally.','Sentinel-2 imagery, October 2026. Confidence is given in Table 3'],
+ ['1  Site outlines','All six outlines come from the user’s own 6_LOCATIONS file. The AI University is drawn as ICT Park; Chaka covers the whole project area.','ArcGIS export, WGS 84. Areas and buffers are in Table 3'],
  ['2  Buffers','A 1 km buffer was drawn around the whole outline of each site, not around its centre.','Six buffers, each with its own ID. Merkato and Adwa overlap, so their totals must not be added'],
  ['3  Common map base','Every layer was moved to one metric projection and cut to the city.','UTM zone 37N (EPSG:32637). City boundary from OpenStreetMap'],
  ['4  Separate analyses','Each hazard was analysed on its own, at the scale its data allow.','From 30 m (surface heat, flood) to 2 km (nitrogen dioxide)'],
@@ -421,7 +429,7 @@ table(['Site','Do first','Then'],[[name[c],acts[c][0],' '.join(acts[c][1:])] for
 # ---------- 10 Limits ----------
 H('11  Limits and next steps')
 H('What these results cannot tell you',2)
-for t in ['**Site positions.** The AI University is provisional and Chaka’s extent is approximate. Results will change with official boundaries.',
+for t in ['**Site outlines.** All six come from the user’s own layer, including the whole Chaka project area. The 1 km buffer is measured out from each outline, so the large sites carry large buffers.',
  '**Fire.** The maps are a screening, not an incident record. Fire station and hydrant data are incomplete or missing.',
  '**Crashes.** One year of data, no traffic counts, and some doubtful locations. A hotspot shows where crashes concentrate, not why.',
  '**Newer roads.** Roads near Chaka and the AI University may have been built after the crash year.',
@@ -435,9 +443,9 @@ for t in ['Confirm the six site boundaries and entry gates.','Obtain AAFDRMC fir
 H('Annex A  Site fact sheets',1,True)
 para('One page per site: context, six hazard maps, risk matrix and first actions.',keep=True)
 for i,c in enumerate(code,1):
-    p=H(f'{i}  {reg[c]["name"]}',2,i>1); fig(f'24_factsheet_{i}_{c}.png',16.8 if i>1 else 15.6,f'Fact sheet, {name[c].replace("*"," (provisional)")}.',f'One-page fact sheet for {name[c]}',2100)
+    p=H(f'{i}  {reg[c]["name"]}',2,i>1); fig(f'24_factsheet_{i}_{c}.png',16.8 if i>1 else 15.6,f'Fact sheet, {name[c]}.',f'One-page fact sheet for {name[c]}',2100)
 H('Annex B  Site context maps',1,True)
-for i,c in enumerate(code,1): fig(f'21_context_{i}_{c}.png',12.6,f'Site context, {name[c].replace("*"," (provisional)")}.',f'Context map of {name[c]} with roads, buildings and facilities',1700)
+for i,c in enumerate(code,1): fig(f'21_context_{i}_{c}.png',12.6,f'Site context, {name[c]}.',f'Context map of {name[c]} with roads, buildings and facilities',1700)
 H('Annex C  Data and sources',1,True)
 table(['Data','Source and date','Licence'],[
  ['Crashes','Supplied file, 22,741 records, 2015 E.C.','Owner’s terms'],['Roads, facilities, boundaries, light rail','OpenStreetMap, December 2026','ODbL'],['Buildings','Google Open Buildings v3','CC BY 4.0 / ODbL'],['Population','WorldPop 2025, 100 m','CC BY 4.0'],['Surface temperature','Landsat 8 and 9, Collection 2 Level 2, USGS','Public domain'],['Land cover','ESA WorldCover 2021','CC BY 4.0'],['Vegetation index','Sentinel-2, 29 October 2026','Copernicus'],['Elevation','Copernicus DEM GLO-30','Copernicus'],['Weather','ERA5 via Open-Meteo, November 2021 to 2025','CC BY 4.0'],['NO2','Sentinel-5P, November 2022 to 2025','Copernicus'],['PM2.5 surface','ACAG V6.GL.02.02, Washington University, 2022','CC BY 4.0'],['PM2.5 monitor','OpenAQ location 9714','See OpenAQ'],['Flood inputs','Listed in section 8, Data used','See section 8'],['Fire hot spots','VIIRS, NASA FIRMS, 2022 to 2025','Open']],[5,8.4,3.6],'Datasets used')

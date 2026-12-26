@@ -605,6 +605,13 @@ map when it cannot.
 fixed line weights, the hotels with full details on click and a search box, and the two new flood
 products (runoff and vulnerability) with their hotspot hexagons.
 
+**Branding.** The sidebar opens with a navy band carrying the AAFDRMC crest and the COP32
+Ethiopia logo, the commission's name and a live link to `www.addisfire.gov.et`, and the same
+credit closes the About section. Both logos are embedded as data URIs, so the single HTML file
+still works with no internet. They come from `web/logo_aafdrmc.png` and `web/logo_cop32.png`,
+which `R/15_interactive_map.R` inlines; to change either, replace the PNG and re-run the script.
+The Word report carries the same two logos on its cover, drawn by `report/make_docx.py`.
+
 **Publishing.** The Google layers use Google's public tile address without a key. Google's terms
 allow its tiles only through its official APIs, and the address can be stopped at any time. Before
 an official release, either get a Google Maps Platform key and use the Map Tiles API, or remove the
