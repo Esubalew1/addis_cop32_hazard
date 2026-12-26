@@ -1,7 +1,7 @@
-"id","code","name","confidence","area_ha","buffer_area_ha","lon","lat"
-1,"AAICC","Addis Africa Int'l Convention Center","High: beside CMC roundabout, digitised from Sentinel-2 (Oct 2026)",20.8,514.4,38.85069,9.02376
-2,"ADWA","Adwa Memorial Museum","High: OpenStreetMap relation 20780702",1.9,371.3,38.75245,9.03461
-3,"AIU","Medemer University of AI","PROVISIONAL: Bole Shubu Ejersa area; exact campus not published",11.8,459.3,38.83536,8.95262
-4,"STADIUM","Aday Ababa Sports Complex","High: OpenStreetMap / Wikidata Q39059757",12.4,467.5,38.7908,9.0025
-5,"CHAKA","Chaka / New Palace Project","Medium: extent digitised from Sentinel-2 (Oct 2026)",436.2,1530.4,38.80393,9.03908
-6,"MERKATO","Merkato Area","High: OpenStreetMap relation 21143260 (market area)",109.4,843,38.73867,9.02928
+"id","code","name","confidence","src_lon","src_lat","area_ha","buffer_area_ha","lon","lat"
+1,"AAICC","Addis Africa Int'l Convention Center","Outline from your 6_LOCATIONS file",38.850608,9.023625,19.5,509.6,38.85061,9.02363
+2,"ADWA","Adwa Memorial Museum","Outline from your 6_LOCATIONS file",38.752459,9.033607,5.8,424.7,38.75246,9.03361
+3,"AIU","Medemer University of AI (ICT Park)","Outline from your 6_LOCATIONS file (ICT Park, Bole); the campus itself is not yet published",38.838382,8.965448,193,1077.8,38.83838,8.96545
+4,"STADIUM","Aday Ababa Sports Complex","Outline from your 6_LOCATIONS file",38.793662,9.001626,71,726.7,38.79366,9.00163
+5,"CHAKA","Chaka / New Palace Project","Outline from your 6_LOCATIONS file (whole project area)",38.802412,9.038455,647.4,1981.1,38.80241,9.03846
+6,"MERKATO","Merkato Area","Outline from your 6_LOCATIONS file",38.737836,9.029793,228,1150.3,38.73784,9.02979

@@ -28,11 +28,11 @@ SITES_WKT <- data.frame(
   id = 1:6,
   code = c("AAICC","ADWA","AIU","STADIUM","CHAKA","MERKATO"),
   name = c("Addis Africa Int'l Convention Center","Adwa Memorial Museum",
-           "Medemer University of AI","Aday Ababa Sports Complex",
+           "Medemer University of AI (ICT Park)","Aday Ababa Sports Complex",
            "Chaka / New Palace Project","Merkato Area"),
   confidence = c("High: beside CMC roundabout, digitised from Sentinel-2 (Oct 2026)",
                  "High: OpenStreetMap relation 20780702",
-                 "PROVISIONAL: Bole Shubu Ejersa area; exact campus not published",
+                 "Your 6_LOCATIONS outline (ICT Park, Bole); the campus itself is not yet published",
                  "High: OpenStreetMap / Wikidata Q39059757",
                  "Medium: extent digitised from Sentinel-2 (Oct 2026)",
                  "High: OpenStreetMap relation 21143260 (market area)"),
@@ -47,11 +47,82 @@ sites_ll <- st_as_sf(SITES_WKT, wkt = "wkt", crs = 4326) |> st_set_geometry("geo
 if (file.exists(file.path(PRO, "sites.gpkg")))             # refined by 01_download
   sites_ll <- st_read(file.path(PRO, "sites.gpkg"), quiet = TRUE) |> st_transform(4326)
 sites    <- st_transform(sites_ll, CRS_M)
-buffers  <- st_buffer(sites, 1000)                         # 1 km buffer (section 2.3)
-site_pts <- st_centroid(sites) |> suppressWarnings()
 code_levels <- SITES_WKT$code
-site_label  <- setNames(c("AAICC","Adwa Museum","AI University*","Aday Ababa Stadium",
+site_label  <- setNames(c("AAICC","Adwa Museum","AI Univ. / ICT Park","Aday Ababa Stadium",
                           "Chaka / Palace","Merkato"), code_levels)
+
+# ---- The six sites as YOUR OWN shapefile draws them, when it is on the disk ------------------
+# 6_LocationsP.shp (the six priority locations). When it is found, its geometry replaces the
+# built-in polygons above and the 1 km buffers are cut around the official outlines.
+# The file carries no projection record, so the code decides from the coordinates: values over
+# 180 mean a projected system in metres, and UTM zone 37N is the only one used for Addis Ababa.
+LOC_CANDIDATES <- c(Sys.getenv("COP32_LOCATIONS_SHP", unset = NA),
+  "data/raw/boundary/locations.geojson",                 # 6_LOCATIONS from your ArcGIS project
+  "C:/Users/HP/Desktop/COP 32/Data/Cop__32_Edited/6_LocationsP.shp",
+  "C:/Users/HP/Desktop/COP 32/Data/Modified AOI/Modified AOI/Cop__32_Edited/6_LocationsP.shp",
+  "C:/Users/HP/Desktop/COP 32/Boundary/6_LocationsP.shp",
+  "data/raw/boundary/6_LocationsP.shp")
+loc_shp <- local({ p <- LOC_CANDIDATES[!is.na(LOC_CANDIDATES) & nzchar(LOC_CANDIDATES)]
+                   hit <- p[file.exists(p)]; if (length(hit)) hit[1] else NA_character_ })
+guess_crs <- function(d, datum = c("WGS84", "Adindan")) {
+  datum <- match.arg(datum)
+  if (!is.na(st_crs(d))) return(st_crs(d))
+  xy <- sf::st_coordinates(sf::st_geometry(d))
+  if (max(abs(xy[, 1:2])) < 180) return(st_crs(4326))            # looks like lon/lat degrees
+  if (datum == "Adindan") st_crs(20137) else st_crs(32637)       # else metres, UTM 37N
+}
+if (!is.na(loc_shp)) {
+  lp <- st_read(loc_shp, quiet = TRUE, stringsAsFactors = FALSE)
+  lp <- lp[!st_is_empty(lp), ]
+  lp <- st_transform(lp, guess_crs(lp)) |> st_transform(CRS_M)
+  # match by name when the file carries one (your field is Name), otherwise by nearest centre
+  nm  <- names(lp)[tolower(names(lp)) %in% c("name", "site", "location", "loc_name", "layer")]
+  key <- if (length(nm)) tolower(trimws(as.character(lp[[nm[1]]]))) else rep(NA_character_, nrow(lp))
+  pat <- c(AAICC = "aaicc|convention", ADWA = "adwa", AIU = "ict|ai |artificial|university",
+           STADIUM = "stadium|adey|aday", CHAKA = "chaka|palace", MERKATO = "merkato|mercat")
+  hit0 <- vapply(key, function(k) { if (is.na(k)) NA_integer_
+    w <- which(vapply(pat, function(p) grepl(p, k), logical(1)))
+    if (length(w)) match(code_levels[w[1]], code_levels) else NA_integer_ }, integer(1))
+  dd  <- as.matrix(st_distance(suppressWarnings(st_centroid(st_geometry(lp))), st_geometry(sites)))
+  hit <- ifelse(is.na(hit0), apply(dd, 1, which.min), hit0)   # name first, distance as the fallback
+  off <- dd[cbind(seq_len(nrow(lp)), hit)]
+  keep <- !duplicated(hit)
+  if (sum(keep) == length(code_levels)) {              # one point per site: use them
+    ord <- order(hit[keep]); lp <- lp[keep, ][ord, ]
+    off_m <- round(off[keep][ord])
+    sites <- st_set_geometry(sites, st_geometry(lp)) |> st_transform(CRS_M)
+    ll  <- st_coordinates(suppressWarnings(st_centroid(st_transform(sites, 4326))))
+    sites$src_lon <- round(ll[, 1], 6); sites$src_lat <- round(ll[, 2], 6)
+    # names and notes follow your file, so no map or table still calls a site "provisional"
+    nm2 <- c(AAICC = "Addis Africa Int'l Convention Center", ADWA = "Adwa Memorial Museum",
+             AIU = "Medemer University of AI (ICT Park)", STADIUM = "Aday Ababa Sports Complex",
+             CHAKA = "Chaka / New Palace Project", MERKATO = "Merkato Area")
+    cf2 <- c(AAICC = "Outline from your 6_LOCATIONS file", ADWA = "Outline from your 6_LOCATIONS file",
+             AIU = "Outline from your 6_LOCATIONS file (ICT Park, Bole); the campus itself is not yet published",
+             STADIUM = "Outline from your 6_LOCATIONS file", CHAKA = "Outline from your 6_LOCATIONS file (whole project area)",
+             MERKATO = "Outline from your 6_LOCATIONS file")
+    if ("name" %in% names(sites))       sites$name       <- unname(nm2[sites$code])
+    if ("confidence" %in% names(sites)) sites$confidence <- unname(cf2[sites$code])
+    st_write(st_transform(sites, 4326), file.path(PRO, "sites_official.gpkg"), delete_dsn = TRUE, quiet = TRUE)
+    st_write(st_transform(sites, 4326), file.path(PRO, "sites.gpkg"), delete_dsn = TRUE, quiet = TRUE)
+    message("sites: outlines taken from ", basename(loc_shp), " (", paste(code_levels, collapse = "/"),
+            "); centres moved ", paste(sprintf("%s %.0f m", code_levels, off_m), collapse = ", "))
+  } else {
+    message("sites: ", basename(loc_shp), " gave ", sum(keep), " distinct locations for ",
+            length(code_levels), " sites, so the built-in outlines are kept. ",
+            "Check that the file is the six-location file, then run R/12_admin_boundaries.R.")
+  }
+}
+# 1 km buffer (section 2.3). "polygon" measures 1 km out from the site boundary, which is the
+# usual meaning; set COP32_BUFFER_FROM="centroid" for a 1 km circle around each centre instead.
+BUFFER_FROM <- tolower(Sys.getenv("COP32_BUFFER_FROM", unset = "polygon"))
+buffers <- if (BUFFER_FROM == "centroid") st_buffer(suppressWarnings(st_centroid(st_geometry(sites))), 1000) else st_buffer(sites, 1000)
+site_pts <- st_centroid(sites) |> suppressWarnings()
+
+# ---- Line weights of the three boundary levels, in one place -----------------
+# 3 for the city, 2 for sub-cities, 1 for woredas: the same ratio on paper and on the web map.
+LWD_ADMIN <- c(city = 3, subcity = 2, woreda = 1)
+lwd_mm    <- function(level) unname(LWD_ADMIN[level]) / 3.5   # ggplot linewidth is in mm
 
 # ---- Map helpers -------------------------------------------------------------
 theme_map <- function(base = 11) theme_void(base_size = base) +

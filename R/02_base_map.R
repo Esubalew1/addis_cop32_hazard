@@ -26,7 +26,8 @@ p <- ggplot() +
   site_layer(3.4, "#D95F02") + map_furniture(bb) + view(bb) + theme_map() +
   labs(title = "Study area: six COP32 priority sites with 1 km buffers",
        subtitle = "Red line: city boundary   |   Purple dashes: light rail   |   Red triangles: fire stations mapped in OpenStreetMap",
-       caption = "* AI University position is provisional (Bole Shubu Ejersa area); the exact campus is not published. Chaka extent digitised from Sentinel-2.\nData: OpenStreetMap contributors (ODbL), Copernicus DEM GLO-30. UTM 37N.")
+       caption = paste0("All six outlines, and the 1 km buffer around each, come from your own 6_LOCATIONS file",
+                        " (AI University = ICT Park; Chaka = the whole project area).\nData: OpenStreetMap contributors (ODbL), Copernicus DEM GLO-30. UTM 37N."))
 save_map(p, "01_study_area_six_sites.png")
 st_drop_geometry(sites) |> mutate(area_ha = round(as.numeric(st_area(sites)) / 1e4, 1),
   buffer_area_ha = round(as.numeric(st_area(buffers)) / 1e4, 1),

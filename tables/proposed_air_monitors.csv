@@ -1,13 +1,13 @@
 "id","code","role","lon","lat"
 "M1","AAICC","Roadside / arrival",38.85245,9.02092
-"M2","AAICC","Upwind background",38.86019,9.02409
+"M2","AAICC","Upwind background",38.86018,9.0259
 "M3","ADWA","Roadside / arrival",38.75237,9.03578
 "M4","ADWA","Upwind background",38.76011,9.03217
-"M5","AIU","Roadside / arrival",38.83429,8.95491
-"M6","AIU","Upwind background",38.84475,8.95085
-"M7","STADIUM","Roadside / arrival",38.79378,9.00507
-"M8","STADIUM","Upwind background",38.79924,9.00733
-"M9","CHAKA","Roadside / arrival",38.8106,9.0322
-"M10","CHAKA","Upwind background",38.8247,9.03854
-"M11","MERKATO","Roadside / arrival",38.73328,9.02085
+"M5","AIU","Roadside / arrival",38.83291,8.97616
+"M6","AIU","Upwind background",38.85202,8.9626
+"M7","STADIUM","Roadside / arrival",38.80015,9.00326
+"M8","STADIUM","Upwind background",38.80698,9.00146
+"M9","CHAKA","Roadside / arrival",38.78786,9.02993
+"M10","CHAKA","Upwind background",38.8247,9.03809
+"M11","MERKATO","Roadside / arrival",38.73328,9.0204
 "M12","MERKATO","Upwind background",38.7492,9.02448

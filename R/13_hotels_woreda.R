@@ -72,10 +72,16 @@ pts_m <- st_transform(pts, CRS_M)
 
 # ---- 2. Woreda boundaries ----------------------------------------------------------------
 wd <- st_read(file.path(PRO, "admin.gpkg"), layer = "woreda", quiet = TRUE)   # made by 12_admin_boundaries.R
-wd$woreda <- sprintf("%02d", as.integer(wd$woreda))
+# woreda codes arrive as "W12" from your own file and as "12" from the fallback; keep both readable
+wcn <- trimws(as.character(wd$woreda))
+wd$woreda <- ifelse(grepl("^[0-9]+$", wcn), sprintf("%02d", as.integer(wcn)), wcn)
 wd$wid    <- paste(wd$sub_city, wd$woreda)
 wd <- wd[, c("sub_city", "woreda", "wid")]
-stopifnot(all(st_is_valid(wd)), !any(duplicated(wd$wid)))
+if (!all(st_is_valid(wd))) {                       # your file has one self-intersecting woreda
+  said("repairing ", sum(!st_is_valid(wd)), " self-intersecting woreda polygon(s)")
+  wd <- st_make_valid(wd)
+}
+stopifnot(!any(duplicated(wd$wid)))
 wd_m <- st_transform(wd, CRS_M)
 city_m <- st_union(wd_m)
 said(nrow(wd), " woredas, ", round(as.numeric(st_area(st_union(wd_m))) / 1e6, 1), " km2, all valid")

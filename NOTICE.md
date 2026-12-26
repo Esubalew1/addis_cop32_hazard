@@ -21,6 +21,9 @@ The **data** are not ours to license; each source keeps its own terms.
 * **OpenAQ** station 9714 — see OpenAQ terms.
 * **Agza 2026**, *Hydrology* 14(1):1-14 — CC BY 4.0 (design rain).
 * **Addis Ababa City Administration woreda boundaries**, published through HDX — public domain (CC0).
+* **Your own boundary and location layers** (`Addis_Ababa`, `AA_subcities`, `AA_Woreda_Boundary`,
+  `6_LocationsP`), supplied by the user — the owner's terms. The GeoJSON exports are in
+  `data/raw/boundary/`.
 * **Leaflet 1.9.4** (BSD-2-Clause) is bundled in the interactive map.
 
 ## Non-commercial restriction

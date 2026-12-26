@@ -76,4 +76,4 @@ for (i in 1:6) { bf <- buffers[i, ]; bi <- bl[bf, ]; ki <- ks[bf, ]; ri <- suppr
 write.csv(tab, file.path(TAB, "site_fire.csv"), row.names = FALSE); print(tab)
 pl[1:5] <- lapply(pl[1:5], \(p) p + theme(legend.position = "none"))      # Merkato has every class, so it supplies the legend
 save_map(wrap_plots(pl, ncol = 3, guides = "collect") + plot_annotation(title = "Fire: exposed buildings, assets and access inside each 1 km buffer", subtitle = "Blue outline: site. Dark lines: main roads wide enough for engines. Hydrants are not in any open dataset", theme = theme_map(13),
-  caption = "Google Open Buildings v3, OpenStreetMap (ODbL), WorldPop 2025. Assets are only those mapped in OpenStreetMap. * AI University position provisional; building footprints predate the new campus."), "13_fire_assets_six_sites.png", 14, 10)
+  caption = "Google Open Buildings v3, OpenStreetMap (ODbL), WorldPop 2025. Assets are only those mapped in OpenStreetMap. Site outlines from your own 6_LOCATIONS file (AI University = ICT Park); building footprints predate the new campus."), "13_fire_assets_six_sites.png", 14, 10)

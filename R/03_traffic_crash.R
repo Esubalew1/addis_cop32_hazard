@@ -225,4 +225,4 @@ for (i in 1:6) {
 write.csv(site_tab, file.path(TAB, "site_traffic.csv"), row.names = FALSE); print(site_tab)
 pl[1:5] <- lapply(pl[1:5], \(p) p + theme(legend.position = "none"))
 save_map(wrap_plots(pl, ncol = 3, guides = "collect") + plot_annotation(title = "Crash hazard inside each 1 km site buffer", subtitle = "Purple: site footprint",
-  caption = paste0(CRED, "\n* AI University position provisional. Many roads near Chaka and the AI University may have been built after this crash year."), theme = theme_map(13)), "08_crash_hazard_six_sites.png", 14, 10)
+  caption = paste0(CRED, "\nSite outlines from your own 6_LOCATIONS file (AI University = ICT Park). Many roads near Chaka and the AI University may have been built after this crash year."), theme = theme_map(13)), "08_crash_hazard_six_sites.png", 14, 10)

@@ -1,195 +1,195 @@
 "no","name","star","phone","email","website","sub_city","woreda","nearest_site","nearest_km","in_1km","in_2km","lon","lat","duplicate","note"
-184,"Yodjamee Hotel",,"+251 911 527 410",,"https://yodejamehotel.com","Akaki Kality","06","Aday Ababa Stadium",5.64,,,38.765934,8.957847,,"no star level given"
-246,"Eestkrim Hotel",,"+251 911 207 969","extream.hotel.et@gmail.com",,"Arada","01","Adwa Museum",0.87,"Adwa Museum","Adwa Museum, Merkato",38.748341,9.027905,,"star level written in Amharic (unreadable); woreda in the file (#7) differs from the boundary file"
-107,"Mbilta Hotel",3,"+251 911 219 421","embiltahotel@yhao.com",,"Arada","04","Merkato",2.21,,,38.73681854,9.049181111,,"woreda in the file (#9) differs from the boundary file"
-103,"Sareem Interenashnal Hotel",4,"+251 911 625 595","info@sareminternationalhotel.com","https://WWW.saremhotel.com","Arada","04","Adwa Museum",2.17,,,38.7436332,9.052172078,,
-234,"F.B Addis Hotel",3,"+251 941 171 717",,,"Arada","06","Adwa Museum",0.99,"Adwa Museum","Adwa Museum",38.75688919,9.042393063,,
-81,"Bi Ee Ji Way Hotel Na Rizort",,"+251 911 103 222",,,"Bole","02","Aday Ababa Stadium",1.78,,"Aday Ababa Stadium",38.787479,8.986775,,"no star level given"
-228,"Lakiwila Reezdeenshal Hotel",,"+251 911 270 211",,"Airbnblaquila (as given, not a link)","Bole","02","Aday Ababa Stadium",1.66,,"Aday Ababa Stadium",38.788716,8.987643,,"no star level given"
-169,"Tong Da Eelpiji Hotel",4,"+251 961 868 880",,,"Bole","02","Aday Ababa Stadium",1.74,,"Aday Ababa Stadium",38.78097,8.990145,,"woreda in the file (#4) differs from the boundary file"
-162,"Yomeer Hotel",,"+251 955 403 690","hotelyomer@gmail.com","https://www.eyomerhotel.com","Bole","02","Aday Ababa Stadium",1.63,,"Aday Ababa Stadium",38.785518,8.988703,,"star level written in Amharic (unreadable); woreda in the file (#3) differs from the boundary file"
-95,"Addis Vil Eportment Hotel",,"+251 994 455 555","info@addisvilleappartmnt.com","https://addisvilleappartmnt.com","Bole","03","Aday Ababa Stadium",1.01,,"Aday Ababa Stadium",38.781637,9.001795,"possible duplicate of #232","possible duplicate of #232; no star level given"
-232,"Addis Vil Eportment Hotel",,"+251 994 455 555","info@addisvilleappartmnt.com","https://addisvilleappartmnt.com","Bole","03","Aday Ababa Stadium",1.02,,"Aday Ababa Stadium",38.781545,9.001953,"possible duplicate of #95","possible duplicate of #95; no star level given"
-122,"Addisiniya Hotel",3,"+251 911 511 570","addisaahotel@gmail.com",,"Bole","03","Aday Ababa Stadium",0.28,"Aday Ababa Stadium","Aday Ababa Stadium",38.78903,9.004334,,
-204,"Beez Ethiopia International Hotel",3,"+251 929 500 050","baseethiopia@gmail.com","www.info@baseethiopiainternationalhotel..com (as given, not a link)","Bole","03","Aday Ababa Stadium",1.17,,"Aday Ababa Stadium",38.780453,9.004812,,
-72,"Best Western Hotel",4,"+251 911 063 705",,"https://www.bwplusaddisababa.com","Bole","03","Aday Ababa Stadium",0.82,"Aday Ababa Stadium","Aday Ababa Stadium",38.78604199,8.996778635,,
-170,"Bonanza Hotel",3,"+251 901 226 622",,,"Bole","03","Aday Ababa Stadium",1.02,,"Aday Ababa Stadium",38.785497,8.99495,,
-202,"Damat Hotel",4,"+251 11 663 8470","gm@damat.com","https://www.damathotel..com","Bole","03","Aday Ababa Stadium",0.75,"Aday Ababa Stadium","Aday Ababa Stadium",38.785485,8.9983,,
-171,"Daymend Hotel",,"947564537939227272 (as given)","dimondhoteladdiseabba@gmail.com",,"Bole","03","Aday Ababa Stadium",1.51,,"Aday Ababa Stadium",38.78169693,8.992210569,,"no star level given"
-176,"Debl Tri Bay Hilten Hotel",,"47515555",,,"Bole","03","Aday Ababa Stadium",1.29,,"Aday Ababa Stadium",38.792842,8.991,,"star level written in Amharic (unreadable)"
-195,"Deeyzi Hotel",3,"+251 908 338 888","info@daisyhoteladdis.com","https://www.daisyhoteladdis..com","Bole","03","Aday Ababa Stadium",0.61,"Aday Ababa Stadium","Aday Ababa Stadium",38.786959,8.998568,,
-123,"Ebegaz Hotel",,"+251 911 210 696",,,"Bole","03","Aday Ababa Stadium",0.47,"Aday Ababa Stadium","Aday Ababa Stadium",38.788951,9.006342,,"star level written in Amharic (unreadable)"
-112,"Ebisidiyan Hotel",,"+251 911 519 008",,,"Bole","03","Aday Ababa Stadium",0.71,"Aday Ababa Stadium","Aday Ababa Stadium",38.788078,9.008292,,"star level written in Amharic (unreadable)"
-71,"Edolee Addis Hotel",3,"+251 986 303 030",,"https://www.adoleaddis.com","Bole","03","Aday Ababa Stadium",1.37,,"Aday Ababa Stadium",38.77865458,8.99972548,,
-133,"Elsada Hotel",,"+251 988 808 880",,,"Bole","03","Aday Ababa Stadium",0.75,"Aday Ababa Stadium","Aday Ababa Stadium",38.784323,9.00465,,"star level written in Amharic (unreadable)"
-163,"Embasader Hotel",3,"+251 945 012 345","info@ambassadorhotelethiopia.com",,"Bole","03","Aday Ababa Stadium",1.19,,"Aday Ababa Stadium",38.788308,8.991984,,
-110,"Endromeeda Hotel",1,"+251 921 796 029","contact@anderomedahotel.com","https://WWW.anderomedahotel.et","Bole","03","Aday Ababa Stadium",0.53,"Aday Ababa Stadium","Aday Ababa Stadium",38.787826,9.006321,,
-203,"Etlas International Hotel",,"+251 922 577 737","atlasinternationalhotel@gmail.com",,"Bole","03","Aday Ababa Stadium",1.13,,"Aday Ababa Stadium",38.780542,9.003664,,"no star level given"
-187,"Ezeman Hotel",4,"+251 918 785 052","opration@azzemanhotel.com","https://www.azzemanhotel.com","Bole","03","Aday Ababa Stadium",0.98,"Aday Ababa Stadium","Aday Ababa Stadium",38.781901,9.001662,,
-192,"Freendship Hotel",3,"+251 912 341 335","nm@friendshiphotel.com.et","https://www.friendshiphotel.com.et","Bole","03","Aday Ababa Stadium",1.15,,"Aday Ababa Stadium",38.784746,8.993987,,
-174,"Freendshp Hotel",4,"+251 912 341 335","marketing@freindshiphotel.com.et",,"Bole","03","Aday Ababa Stadium",1.15,,"Aday Ababa Stadium",38.784746,8.993987,,
-70,"Garden Eportment",3,"+251 911 511 602","info@gardeninapartment.com","https://www.gardeninn.com","Bole","03","Aday Ababa Stadium",0.93,"Aday Ababa Stadium","Aday Ababa Stadium",38.786372,8.995345,,
-190,"Goh Addis Hotel",3,"+251 911 203 220","goheaddis21@gmail.com",,"Bole","03","Aday Ababa Stadium",1.36,,"Aday Ababa Stadium",38.779014,8.9987,,
-67,"Golden Tulip Addis Ababa Hotel",5,"+251 941 626 367","sales@goldentulipaddisababa.com","https://www.goldentulipaddisababa.com","Bole","03","Aday Ababa Stadium",0.89,"Aday Ababa Stadium","Aday Ababa Stadium",38.78711747,8.995366967,,
-69,"Hageree Hotel Eportment",3,"+251 963 575 700","betretapportment@gmail.com","https://aportments.dreamhouse.et.com","Bole","03","Aday Ababa Stadium",1.1,,"Aday Ababa Stadium",38.782858,8.996387,,
-191,"Hanom Hotel",,"+251 911 237 277","INFO@HANONEHOTEL.COM","https://WWW.hanomhotel.com","Bole","03","Aday Ababa Stadium",0.79,"Aday Ababa Stadium","Aday Ababa Stadium",38.785408,8.997714,,"no star level given"
-201,"Harmoni Hotel",4,"+251 911 233 934","gm@harmonyhotelethiopia.com","https://www.harmonyhotelethiopia.com","Bole","03","Aday Ababa Stadium",0.89,"Aday Ababa Stadium","Aday Ababa Stadium",38.786115,8.995954,,
-114,"Holiwd Hotel",3,"+251 911 201 874",,,"Bole","03","Aday Ababa Stadium",0.58,"Aday Ababa Stadium","Aday Ababa Stadium",38.789044,9.007479,,
-118,"Jano Hotel",,"+251 911 524 938","jm@janohotel.com",,"Bole","03","Aday Ababa Stadium",0.46,"Aday Ababa Stadium","Aday Ababa Stadium",38.79032,9.006632,,"star level written in Amharic (unreadable)"
-161,"Jupiter Hotel",4,"+251 911 437 431","info@jupiterinternationalhotel.com","https://www.jupiterinternationalhotel.com","Bole","03","Aday Ababa Stadium",1.57,,"Aday Ababa Stadium",38.785508,8.98929,,"woreda in the file (#2) differs from the boundary file"
-200,"Kaleeb Hotel",3,"+251 911 642 097","gm@kalebhotels.com","https://www.kalebhotel..com","Bole","03","Aday Ababa Stadium",0.93,"Aday Ababa Stadium","Aday Ababa Stadium",38.785874,8.9957,,
-172,"Kasopiya Hotel",4,"+251 962 005 335","info@hotelcassiopeia.com","https://www.hotelcassiopeia.com","Bole","03","Aday Ababa Stadium",0.91,"Aday Ababa Stadium","Aday Ababa Stadium",38.786453,8.995474,,
-175,"Kee Zeed Hotel",3,"+251 11 662 1681",,,"Bole","03","Aday Ababa Stadium",1.53,,"Aday Ababa Stadium",38.781783,8.991994,,
-226,"Kee.ee.een.way.ee Biznes Haa/yete/yeg/ma(beest Western Primiyem Plas Perl Addis)",3,"+251 930 939 393","gm@bwppearladdis.com","https://bwppearladdis.com","Bole","03","Aday Ababa Stadium",1.17,,"Aday Ababa Stadium",38.780453,9.004812,,
-225,"Loft Hotel Epartment",,"+251 911 218 180","lofthotelapartement@gmail.com","https://www.lofthotelapartement.com","Bole","03","Aday Ababa Stadium",1.16,,"Aday Ababa Stadium",38.786429,8.992978,,"no star level given"
-223,"Mado Hotel",4,"+251 901 222 842","salesandmarketingmanager@madohotels.com","https://www.madohotel.com","Bole","03","Aday Ababa Stadium",0.87,"Aday Ababa Stadium","Aday Ababa Stadium",38.783138,9.000395,,
-227,"Magnoziya Hotel",4,"+251 991 026 297","oprations@magnoliaddisl.com","https://w.w.wmagnaliaaddis.com","Bole","03","Aday Ababa Stadium",1.19,,"Aday Ababa Stadium",38.791648,8.991748,,
-96,"Meedal Hotel",,"+251 921 603 572",,,"Bole","03","Aday Ababa Stadium",0.87,"Aday Ababa Stadium","Aday Ababa Stadium",38.784435,8.997827,"possible duplicate of #233","possible duplicate of #233; no star level given"
-233,"Meedal Hotel",,"+251 921 603 572",,,"Bole","03","Aday Ababa Stadium",0.85,"Aday Ababa Stadium","Aday Ababa Stadium",38.784673,8.997874,"possible duplicate of #96","possible duplicate of #96; no star level given"
-221,"Mesay Hotel",,"+251 935 409 251","gm@messayhotel.com","https://messayhotel.com","Bole","03","Aday Ababa Stadium",0.9,"Aday Ababa Stadium","Aday Ababa Stadium",38.785167,8.996531,,"no star level given"
-160,"Momona Hotel",3,"+251 938 210 000","resevation@momonahotel.com","https://www.momonahotrel.com","Bole","03","Aday Ababa Stadium",1.44,,"Aday Ababa Stadium",38.785125,8.990728,,
-135,"Munlayt Addis Hotel",,"+251 977 737 373","moonlightaddis@gmail.com",,"Bole","03","Aday Ababa Stadium",0.84,"Aday Ababa Stadium","Aday Ababa Stadium",38.785725,9.008239,,"star level written in Amharic (unreadable)"
-222,"Oya Hotel",4,"+251 908 824 444","salesmarketing@oyaaaddishotel.com","https://www.0yaaddishotel.com","Bole","03","Aday Ababa Stadium",0.97,"Aday Ababa Stadium","Aday Ababa Stadium",38.782641,8.999241,,
-94,"Porkleen Hotel",,"+251 929 140 930","info@parklaneaddis.com","https://www.porklaneaddis.com/tgkebede29@gmail.com","Bole","03","Aday Ababa Stadium",1.27,,"Aday Ababa Stadium",38.779289,9.002282,"possible duplicate of #231","possible duplicate of #231; no star level given"
-231,"Porkleen Hotel",,"+251 929 140 930","info@parklaneaddis.com","https://www.porklaneaddis.com/tgkebede29@gmail.com","Bole","03","Aday Ababa Stadium",1.16,,"Aday Ababa Stadium",38.780206,9.002766,"possible duplicate of #94","possible duplicate of #94; no star level given"
-188,"Preezedanshal Hotel",4,"+251 924 372 919","presidentialaddis@gmail.com","https://www.presidentialaddis.com","Bole","03","Aday Ababa Stadium",1.34,,"Aday Ababa Stadium",38.779492,8.997959,,
-159,"Ramada Addis Hotel",4,"+251 944 731 951",,,"Bole","03","Aday Ababa Stadium",1.46,,"Aday Ababa Stadium",38.7828434,8.9918894,,
-165,"Riliyans Hotel Epartment",2,"09116822070944724141 (as given)","info@reliancehotelapartment.com","https://www.reliancehotelapartment.com","Bole","03","Aday Ababa Stadium",1.25,,"Aday Ababa Stadium",38.787909,8.99153,,
-68,"Royal Hotel",,"+251 943 172 522","shegerroyal@gmail.com",,"Bole","03","Aday Ababa Stadium",0.93,"Aday Ababa Stadium","Aday Ababa Stadium",38.78337901,8.99841369,,"no star level given"
-166,"Rozeeta Rizidens (eleeksander) Hotel",,"922561498903183322 (as given)","rosssaalexxa@gmail.com",,"Bole","03","Aday Ababa Stadium",1.13,,"Aday Ababa Stadium",38.788495,8.99251,,"no star level given"
-220,"Safayer Addis Hotel",4,"+251 910 302 591","Gm@sapphiroaddishotel.com","https://www.sappireaddishotel.com","Bole","03","Aday Ababa Stadium",0.87,"Aday Ababa Stadium","Aday Ababa Stadium",38.783258,9.000142,,
-193,"Saro Mariya Hotel",4,"+251 912 506 628","salesmarketing1@saromariahotel.com","https://www.saromariahotel..com","Bole","03","Aday Ababa Stadium",1.11,,"Aday Ababa Stadium",38.78505,8.994231,,
-219,"Sawuz Geet Hotel Ortment",,"+251 965 035 589","southgatehotelapartment@gmail.com","https://www.southgatehotelapartment.com","Bole","03","Aday Ababa Stadium",0.65,"Aday Ababa Stadium","Aday Ababa Stadium",38.786549,8.99838,,"no star level given"
-93,"Sawzern Addis Hotel",3,"09600455570911005234 (as given)","info@southernaddishotel.com","https://www.southernaddishotel.com","Bole","03","Aday Ababa Stadium",0.86,"Aday Ababa Stadium","Aday Ababa Stadium",38.783225,9.004284,"possible duplicate of #230","possible duplicate of #230"
-230,"Sawzern Addis Hotel",3,"09600455570911005234 (as given)","info@southernaddishotel.com","https://www.southernaddishotel.com","Bole","03","Aday Ababa Stadium",0.86,"Aday Ababa Stadium","Aday Ababa Stadium",38.783212,9.004431,"possible duplicate of #93","possible duplicate of #93"
-241,"Suba Hotel",,"+251 987 203 376",,,"Bole","03","Aday Ababa Stadium",1.17,,"Aday Ababa Stadium",38.782985,9.009671,,"star level written in Amharic (unreadable); woreda in the file (#4) differs from the boundary file"
-116,"Tripl I Hotel and Spa",3,"+251 933 444 442","triplehotel&spa@gmail.com",,"Bole","03","Aday Ababa Stadium",0.72,"Aday Ababa Stadium","Aday Ababa Stadium",38.787715,9.008291,,
-224,"Veeniviyan Hotel",3,"+251 911 764 828","venetianaddis@yahoo.com",,"Bole","03","Aday Ababa Stadium",1.15,,"Aday Ababa Stadium",38.785748,8.993374,,
-168,"Wasamar Hotel",3,"+251 991 259 811","info@wassamarhotel.com",,"Bole","03","Aday Ababa Stadium",1.57,,"Aday Ababa Stadium",38.781925,8.991342,,
-198,"Waythawus Hotel",3,"+251 946 069 934","whitehouseaddis@gmail.com","https://www.whitehouseaddis..com","Bole","03","Aday Ababa Stadium",1.15,,"Aday Ababa Stadium",38.794496,8.992789,,
-92,"Yelow Epl Hotel",,"09112339920911607862 (as given)","yellowapplehotel@gmail.com",,"Bole","03","Aday Ababa Stadium",0.37,"Aday Ababa Stadium","Aday Ababa Stadium",38.787622,9.001315,"possible duplicate of #229","possible duplicate of #229; no star level given"
-229,"Yelow Epl Hotel",,"09112339920911607862 (as given)","yellowapplehotel@gmail.com",,"Bole","03","Aday Ababa Stadium",0.38,"Aday Ababa Stadium","Aday Ababa Stadium",38.78757,9.001321,"possible duplicate of #92","possible duplicate of #92; no star level given"
-173,"Yuber Hotel",3,"+251 933 021 310","yoberhotel2009@gmail.com","https://www.yoberhotel.com","Bole","03","Aday Ababa Stadium",1.02,,"Aday Ababa Stadium",38.785698,8.994771,,
-194,"Ze Hab Hotel",4,"+251 973 646 464","info@thehubaddis.com","https://www.thehubaddis..com","Bole","03","Aday Ababa Stadium",0.88,"Aday Ababa Stadium","Aday Ababa Stadium",38.793579,8.995075,,
-177,"Ze Meelu Hotel",,"+251 988 780 188","info@zemilohotelappgmail.com",,"Bole","03","Aday Ababa Stadium",1.26,,"Aday Ababa Stadium",38.788205,8.991435,,"no star level given"
-111,"Zeneest Hotel",,"+251 901 574 444","hailagod@gmail.com",,"Bole","03","Aday Ababa Stadium",0.45,"Aday Ababa Stadium","Aday Ababa Stadium",38.788996,9.00617,"possible duplicate of #217","possible duplicate of #217; star level written in Amharic (unreadable)"
-217,"Zeneest Hotel",3,"+251 912 168 772","hailagod@gmail.com","https://www.nestaddishotel.com","Bole","03","Aday Ababa Stadium",0.45,"Aday Ababa Stadium","Aday Ababa Stadium",38.789033,9.006202,"possible duplicate of #111","possible duplicate of #111"
-164,"Zerow Rezidenshiyal Hotel Epartama",,"+251 911 986 916",,,"Bole","03","Aday Ababa Stadium",1.13,,"Aday Ababa Stadium",38.788517,8.992519,,"star level written in Amharic (unreadable)"
-132,"Zmama Hotel",,"+251 930 362 251","info@zimamahotel.com","https://www.zimamahotel.com","Bole","03","Aday Ababa Stadium",0.9,"Aday Ababa Stadium","Aday Ababa Stadium",38.784581,9.007793,,"star level written in Amharic (unreadable)"
-121,"Beqelech Hotel",,"+251 911 601 357",,,"Bole","04","Aday Ababa Stadium",1.49,,"Aday Ababa Stadium",38.783234,9.013712,,"star level written in Amharic (unreadable)"
-115,"Cheekin Hotel",4,"+251 911 219 579","info@chhacinhotel.com",,"Bole","04","Aday Ababa Stadium",1.14,,"Aday Ababa Stadium",38.781545,9.00708,,"woreda in the file (#3) differs from the boundary file"
-240,"Elif Hotel",,"+251 930 034 911","mershashiferaw@gmail.com",,"Bole","04","Aday Ababa Stadium",1.53,,"Aday Ababa Stadium",38.793563,9.016037,,"star level written in Amharic (unreadable)"
-242,"Hotel Teerago",,"+251 911 229 585",,,"Bole","04","Aday Ababa Stadium",1.47,,"Aday Ababa Stadium",38.779997,9.010409,,"star level written in Amharic (unreadable)"
-131,"Karavan Hotel",3,"+251 929 248 488",,,"Bole","04","Aday Ababa Stadium",1.28,,"Aday Ababa Stadium",38.782134,9.010174,,"woreda in the file (#3) differs from the boundary file"
-244,"Komfort Zon Hotel",,"+251 911 236 486",,,"Bole","04","Aday Ababa Stadium",1.31,,"Aday Ababa Stadium",38.780832,9.009014,,"star level written in Amharic (unreadable)"
-236,"Maeziki Addis Hotel",,"+251 913 838 433","manager@mzekihotel.com","https://www.mazkinhotel.com","Bole","04","Aday Ababa Stadium",1.62,,"Aday Ababa Stadium",38.779802,9.012216,,"no star level given"
-128,"Marken Addis Hotel",,"+251 922 402 464","info@markenaddishotel.com",,"Bole","04","Aday Ababa Stadium",1.35,,"Aday Ababa Stadium",38.781472,9.010461,,"star level written in Amharic (unreadable)"
-136,"Maykra Hotel",,"+251 911 766 906",,,"Bole","04","Aday Ababa Stadium",0.67,"Aday Ababa Stadium","Aday Ababa Stadium",38.789943,9.008481,,"no star level given; woreda in the file (#3) differs from the boundary file"
-134,"Meetas Hotel",3,"+251 911 202 914","metasehotel&spa@gmail.com",,"Bole","04","Aday Ababa Stadium",1.05,,"Aday Ababa Stadium",38.785105,9.010118,,"woreda in the file (#3) differs from the boundary file"
-113,"Niwdey Hotel",3,"+251 993 821 442","info@newdayhotels.com",,"Bole","04","Aday Ababa Stadium",1.02,,"Aday Ababa Stadium",38.78778,9.011259,,
-261,"Osis Epartment Hotel",,"+251 911 618 735",,"www.osishotelappartment.@gmail.com (as given, not a link)","Bole","04","Aday Ababa Stadium",1,"Aday Ababa Stadium","Aday Ababa Stadium",38.785909,9.010114,,"no star level given; woreda in the file (#3) differs from the boundary file"
-238,"Poynt Seetntral Hotel",3,"+251 972 230 827","info@pointcentralhotels.com",,"Bole","04","Aday Ababa Stadium",1.41,,"Aday Ababa Stadium",38.789335,9.015204,,
-124,"Samiveegas Hotel",,"+251 936 725 967",,,"Bole","04","Aday Ababa Stadium",0.72,"Aday Ababa Stadium","Aday Ababa Stadium",38.789932,9.008952,,"star level written in Amharic (unreadable); woreda in the file (#3) differs from the boundary file"
-237,"Seef Addis Hotel Na Spa",,"+251 904 222 221","safeaddis@gmail.com",,"Bole","04","Aday Ababa Stadium",1.52,,"Aday Ababa Stadium",38.780451,9.011671,,"no star level given"
-126,"Sesrideeys International Hotel",1,"+251 911 205 213","info@3daysinternationalhotel.com","https://www.3daysinternationalhotel.com","Bole","04","Aday Ababa Stadium",1.43,,"Aday Ababa Stadium",38.781405,9.01145,,
-127,"Sifen Addis Hotel",1,"+251 911 687 692","info@cfunaddishotel.com",,"Bole","04","Aday Ababa Stadium",1.43,,"Aday Ababa Stadium",38.784409,9.013771,,
-211,"Bluskay Hotel",2,"+251 912 935 154","blueskyaddis@gmail.com",,"Bole","05","Aday Ababa Stadium",0.93,"Aday Ababa Stadium","Aday Ababa Stadium",38.79812,9.006778,,
-129,"Eel Ee Hotel",3,"9696001510","lahotelandspa@gmail.com",,"Bole","05","Aday Ababa Stadium",1.42,,"Aday Ababa Stadium",38.801595,9.009618,,"woreda in the file (#3) differs from the boundary file"
-130,"Meelodi Hotel",,"+251 912 507 444",,,"Bole","05","Aday Ababa Stadium",0.9,"Aday Ababa Stadium","Aday Ababa Stadium",38.797911,9.00656,,"star level written in Amharic (unreadable)"
-125,"Qot/eveeri Hotel",,"+251 911 201 961",,,"Bole","05","Aday Ababa Stadium",1.3,,"Aday Ababa Stadium",38.798934,9.010991,,"star level written in Amharic (unreadable)"
-209,"Sidra International Hotel",3,"+251 911 259 007","info@sidrahotel.com","https://www.sidrahotel.com","Bole","05","Aday Ababa Stadium",1.34,,"Aday Ababa Stadium",38.796147,9.013411,,
-214,"Vaybs Hotel",3,"+251 11 659 1007",,,"Bole","05","Aday Ababa Stadium",0.84,"Aday Ababa Stadium","Aday Ababa Stadium",38.798446,9.0017993,,
-141,"Ze Perl Epartama",,"9112051028",,"//thepearlluxuryapartment.com (as given, not a link)","Bole","06","Aday Ababa Stadium",2.26,,,38.80686,9.015323,,"star level written in Amharic (unreadable)"
-259,"Seentmeeri Kidanmhret Hotel",,"+251 911 622 344",,,"Bole","08","AAICC",1.09,,"AAICC",38.851163,9.013956,,"no star level given"
-260,"Debliw Bi Internasnal Hotel",,"+251 912 105 545",,,"Bole","10","AAICC",4.49,,,38.888985,9.009537,,"no star level given; woreda in the file (#3) differs from the boundary file"
-258,"Haaleetaw Ha Hotel",,"+251 911 357 506",,,"Bole","10","AAICC",0.88,"AAICC","AAICC",38.852795,9.016067,,"no star level given"
-254,"Ozon Hotel",,"+251 911 471 199",,,"Bole","10","AAICC",2.6,,,38.872636,9.015095,,"star level written in Amharic (unreadable); woreda in the file (#3) differs from the boundary file"
-253,"Tesfu Molna Hotel",,"+251 911 098 830",,,"Bole","10","AAICC",2.56,,,38.873345,9.018575,,"star level written in Amharic (unreadable)"
-197,"Foyat Hotel",3,"+251 929 041 788","reservation@feyathotel.com",,"Bole","13","Aday Ababa Stadium",1.28,,"Aday Ababa Stadium",38.794245,8.991398,,"woreda in the file (#3) differs from the boundary file"
-199,"Vamos Addis Hotel Epartment",,"+251 911 247 346","booking@vamosaddis.com","https://www.vamosaddis..com","Bole","13","Aday Ababa Stadium",1.22,,"Aday Ababa Stadium",38.794398,8.992094,,"no star level given; woreda in the file (#3) differs from the boundary file"
-106,"Norz Addis Hotel",,"+251 911 245 109","gm@northadisshotel.com","https://WWW.northddishotel.com","Gulele","04","Adwa Museum",1.75,,"Adwa Museum",38.75005208,9.050285363,,"star level written in Amharic (unreadable)"
-99,"Eesjiees Hotel",,"+251 916 886 934","sgshotel@gmail.com",,"Gulele","07","Adwa Museum",2.85,,,38.74037905,9.057421055,,"star level written in Amharic (unreadable)"
-98,"Grin Perl Hotel",,"+251 911 538 981",,"https://WWW.greanpearlhotel.com","Gulele","07","Adwa Museum",3.35,,,38.7384736,9.061573017,,"star level written in Amharic (unreadable)"
-109,"Nahusenay Hotel",,"+251 911 209 649",,,"Gulele","07","Adwa Museum",2.98,,,38.73832296,9.05762495,,"star level written in Amharic (unreadable); woreda in the file (#8) differs from the boundary file"
-105,"Senland Hotel",,"+251 987 001 112","sunlandinternationalhotel06@gmail.com","https://WWW.sunlandinternationalhotel.com","Gulele","07","Adwa Museum",3.27,,,38.73688494,9.059774556,,"star level written in Amharic (unreadable); woreda in the file (#8) differs from the boundary file"
-101,"Soliyaz Hotel",3,"+251 911 225 356","hotelsoliaz@gmail.com","https://WWW.soliazhotel.com","Gulele","07","Adwa Museum",4.11,,,38.73616155,9.068059844,,
-100,"Steey Izi Plas Hotel",4,"+251 981 252 525","gm@stayeasyplus.com","https://WWW.stayeasyplushotel.com","Gulele","07","Adwa Museum",4.02,,,38.73256,9.065165022,,"woreda in the file (#8) differs from the boundary file"
-97,"Yna Hotel",,"+251 911 231 421","yenakebe@gmail.com","https://WWW.yenahotel.com","Gulele","07","Adwa Museum",2.91,,,38.74178676,9.058671256,,"star level written in Amharic (unreadable)"
-102,"Garalay Hotel",3,"+251 930 098 783","reservation@garalayhoteladisababa.com",,"Gulele","08","Adwa Museum",4.2,,,38.73458693,9.068150535,,
-104,"Mebeet Hotel",,"+251 911 745 287",,,"Gulele","08","Merkato",3.8,,,38.73114893,9.06279935,,"star level written in Amharic (unreadable)"
-108,"Emadu Hotel",,"+251 930 075 770","abshero27@gmail.com","https://WWW.amdohotel.com","Gulele","10","Merkato",3.55,,,38.71929904,9.054966594,,"star level written in Amharic (unreadable)"
-91,"Deestni Hotel",3,"+251 911 202 904","reservation@destinyaddis.com","https://www.destinyaddis.com","Kirkos","01","Aday Ababa Stadium",1.99,,"Aday Ababa Stadium",38.77272598,9.004093635,,
-82,"Maryut Eeksikiyutiv Eportment Hotel",5,"+251 929 907 973","tewedage.mulugojam@marriwwot.com","https://www.meaaaddisababa.com","Kirkos","01","Aday Ababa Stadium",2.95,,,38.76513584,9.010458504,,
-80,"Blakhors Hotel Eportment",,"+251 921 235 171","info@blackhorsehotelapartment.com","https://www.blackhorsehotelapartment.com","Kirkos","02","Aday Ababa Stadium",2.45,,,38.76905783,8.997588575,,"no star level given"
-86,"Drimlayn Hotel",4,"+251 912 877 476","rservation@dreamlinerhotel.com","https://www.dreamlinerhotel.com","Kirkos","02","Aday Ababa Stadium",2.76,,,38.76684641,8.995156284,,
-79,"Edotina Hotel",2,"+251 11 467 3939","adottinahotel@gmail.com","https://www.adottinhotel.com","Kirkos","02","Aday Ababa Stadium",2.89,,,38.76699911,8.991388819,,
-78,"Eelmos Hotel",4,"+251 911 540 645",,,"Kirkos","02","Aday Ababa Stadium",2.98,,,38.76512803,8.993882339,,
-73,"Ethiopia Hotel Qutr 2",3,"+251 923 549 180","ethiopiahotelno2@gmail.com",,"Kirkos","02","Aday Ababa Stadium",3.56,,,38.75974605,8.9933948,,
-76,"Iyana Hotel",,"+251 921 029 553","hoteleyanao@gmail.com","https://www.eyanahotel.com","Kirkos","02","Aday Ababa Stadium",2.72,,,38.76660139,8.997401163,,"no star level given"
-89,"Leego Hotel",3,"+251 916 245 802","reservation@legostarhotel.com","https://www.legostarhotel.com","Kirkos","02","Aday Ababa Stadium",2.77,,,38.76611647,8.997332284,,
-75,"Marda Hotel Eportment",,"+251 911 514 756","solkit71@gmail.comw","https://www.mardahotelapartment.com","Kirkos","02","Aday Ababa Stadium",2.54,,,38.76784468,8.999520818,,"no star level given"
-85,"Mirakl Hotel",3,"+251 973 211 912","info@miracleaddis.com","https://miricleaddis.com","Kirkos","02","Aday Ababa Stadium",2.8,,,38.76831226,8.99058976,,
-77,"Mosi Hotel",,"+251 911 248 921","mosyhotel@gmail.com",,"Kirkos","02","Aday Ababa Stadium",2.73,,,38.76684883,8.995801902,,"no star level given"
-88,"Nazra Hotel",,"+251 912 501 474","reservation@nazrahotel.com","https://www.nazrahotel.com","Kirkos","02","Aday Ababa Stadium",2.88,,,38.76629904,8.993274668,,"no star level given"
-90,"Tulip Olompiya Hotel",4,"+251 949 292 929","fom@tolipolympiahotel.com","https://www.tolipolympiahotel.com","Kirkos","02","Aday Ababa Stadium",3.03,,,38.76576911,8.990974507,,
-87,"Zigzag Hotel",3,"+251 944 999 393","zigzaghotelandspa@gmail.com","https://www.zigzaghotelandspa.com","Kirkos","02","Aday Ababa Stadium",2.93,,,38.76548995,8.994210448,,
-74,"Hera Addis Hotel",1,"+251 911 252 668","heraaddishotel@gmail.com","https://www.heraaddishotel.com","Kirkos","04","Aday Ababa Stadium",4.27,,,38.75385599,8.990591785,,
-189,"Desaleny Hotel",2,"+251 911 897 722","info@desalegnhotel.com","https://www.desalegnhotel.com","Kirkos","05","Merkato",4.4,,,38.751061,8.991416,,"woreda in the file (#3) differs from the boundary file"
-196,"Washngten Hotel",4,"+251 931 728 294","gm@washingtonaddis.com","https://www.washingtonaddis..com","Kirkos","05","Merkato",4.4,,,38.751061,8.991416,,"woreda in the file (#3) differs from the boundary file"
-186,"Eleekeeb Hotel",3,"+251 904 777 766","info@alekebhotel.gmail.com",,"Kirkos","06","Merkato",3.63,,,38.74355229,8.996803961,,"woreda in the file (#5) differs from the boundary file"
-185,"Elsalvatorhaa/yete/yeg/ma Kings Hotel",3,"+251 966 334 388","kings27au@gmail.com","https://www.kingshotelethiopia.com","Kirkos","06","Merkato",3.43,,,38.73985428,8.998285821,,"woreda in the file (#5) differs from the boundary file"
-182,"Yuneen Hotel Epartment",,"+251 935 987 890","unionhotelapt@gmail.com","https://unionhotel.et","Kirkos","06","Merkato",3.65,,,38.74403707,8.996707501,,"no star level given; woreda in the file (#5) differs from the boundary file"
-205,"Sheraton Addis Hotel",5,"+251 911 200 028","kifle.midksa@luxurycollection.com","https://mariot.com","Kirkos","07","Adwa Museum",1.77,,"Adwa Museum",38.75998124,9.020462633,,
-84,"Deeliopol Internashna Hotel Haa/yete/yeg/mahber",4,"+251 911 655 359","info@hoteldeleopolimt.com",,"Kirkos","08","Aday Ababa Stadium",2.17,,,38.77253515,9.009861851,,"woreda in the file (#1) differs from the boundary file"
-210,"Efrodayt International Hotel",3,"+251 911 222 933","info@afroditeaddis.com","https://www.afroditeaddis.com","Kirkos","08","Aday Ababa Stadium",2.67,,,38.76923976,9.013710925,,
-218,"Hilton Addis Ababa",5,"+251 911 208 883",,,"Kirkos","08","Adwa Museum",2.2,,,38.76465224,9.018878023,,
-213,"Ilili International Hotel",5,"+251 911 205 900","info@ellilyhotel.com","https://www.ellilyhotel.com","Kirkos","08","Aday Ababa Stadium",2.73,,,38.7691232,9.014475934,,
-208,"Interleegzheri Hotel",5,"+251 911 207 551",,"https://www.interluxury.com","Kirkos","08","Aday Ababa Stadium",2.72,,,38.76977667,9.015457043,,
-216,"Jupiter Internashl Hotel",4,"+251 11 552 7333","info@jupiterinternationalhotell.com","https://www.jupiterinternationalhote.com","Kirkos","08","Adwa Museum",2.63,,,38.76786016,9.016419698,,
-215,"Ngst Tawers Hotel Epartment",3,"+251 11 550 9770","info@nigisttowers.com","https://www.nigisttowers.com","Kirkos","08","Aday Ababa Stadium",2.68,,,38.76926961,9.013902007,,
-207,"Radisson Blu Hotel",5,"+251 11 517 0400",,"https://www.radissonblu..com","Kirkos","08","Adwa Museum",2.63,,,38.76779841,9.01637366,,
-212,"Ze Grand Palas Hotel",4,"+251 11 518 1616","reservation@grandpalaceaddis.com",,"Kirkos","08","Aday Ababa Stadium",2.61,,,38.76901182,9.011826575,,
-83,"Estara Hotel",,"+251 911 255 980",,,"Kirkos","09","Adwa Museum",3.55,,,38.75833062,9.003065022,,"no star level given; woreda in the file (#11) differs from the boundary file"
-245,"Mesfn Harer Hotel",,"+251 911 703 697",,,"Kolfe Keranyo","09","Merkato",3.1,,,38.71932,9.008817,,"no star level given"
-248,"Binaw Hotel",,"+251 913 050 572",,,"Lideta","04","Merkato",2.2,,,38.729796,9.011476,,"no star level given; woreda in the file (#1) differs from the boundary file"
-249,"Hotel Di-efrika",,"+251 911 239 013","diafric1120@gmail.com",,"Lideta","09","Merkato",1.81,,"Merkato",38.744793,9.014102,,"no star level given"
-178,"Beela Eds Hotel",1,"+251 947 385 297",,,"Nefas - Silk Lafto","01","Merkato",8.86,,,38.716032,8.952352,,
-180,"Eelgel Hotel and Sepa",4,"+251 903 014 814","info@eleglehote.com","https://www.elegelhotelandspa.l.com","Nefas - Silk Lafto","02","Merkato",5.63,,,38.72208,8.981105,,
-247,"Mena Hotel",,"9110036126",,,"Nefas - Silk Lafto","03","Merkato",5.06,,,38.726332,8.985209,,"star level written in Amharic (unreadable); woreda in the file (#8) differs from the boundary file"
-251,"Ylma Hotel",,"+251 911 698 782",,,"Nefas - Silk Lafto","03","Merkato",5.22,,,38.731032,8.982688,,"star level written in Amharic (unreadable); woreda in the file (#8) differs from the boundary file"
-183,"Beeleta Hotel Epartment",,"+251 926 100 976",,,"Nefas - Silk Lafto","09","Aday Ababa Stadium",5.45,,,38.765291,8.960267,,"no star level given"
-179,"Heydeey Hotel",3,"+251 914 621 916","heydayhotel16@gmail.com","https://www.heydayhotel.l.com","Nefas - Silk Lafto","09","Aday Ababa Stadium",5.41,,,38.77009,8.958141,,
-181,"Nega Bonger Hotel",,"+251 912 032 839","info@negabonger.com","https://www.negabonger..com","Nefas - Silk Lafto","10","Aday Ababa Stadium",6.44,,,38.761121,8.952274,,"no star level given; woreda in the file (#6) differs from the boundary file"
-145,"Beeliviw Hotel and Spa",4,"1166676700","hello@reallygreatsite.com",,"Yeka","05","Chaka / Palace",1.91,,"Chaka / Palace",38.802976,9.021792,,
-151,"Garden Hils Hotel",4,"+251 904 945 555","gm@gardenhillshotel.com","???.gardenhillshotel.com (as given, not a link)","Yeka","05","Chaka / Palace",1.74,,"Chaka / Palace",38.791815,9.028968,,
-140,"Debredamo Hotel",4,"+251 911 666 289","reservation@debredamohotel.com","https://www.deberedamohotel.com","Yeka","07","Aday Ababa Stadium",1.55,,"Aday Ababa Stadium",38.785189,9.0154,,
-156,"Eksum Hotel",2,"+251 11 161 3916",,,"Yeka","07","Aday Ababa Stadium",1.59,,"Aday Ababa Stadium",38.784099,9.015274,,
-119,"Geetfam Hotel",5,"+251 935 402 055","reservation@getefamhotel.com","https://WWW.gatefamhotel.com","Yeka","07","Aday Ababa Stadium",1.53,,"Aday Ababa Stadium",38.78393,9.014552,,"woreda in the file (#4) differs from the boundary file"
-250,"Heyz Hotel",,"+251 961 355 555",,"https://www.haysaddishotel.com","Yeka","07","Aday Ababa Stadium",1.96,,"Aday Ababa Stadium",38.781473,9.017655,,"no star level given; woreda in the file (#5) differs from the boundary file"
-157,"Holideey Hotel",,"+251 11 661 2627","holidayhoteladdis@gmail.com",,"Yeka","07","Aday Ababa Stadium",1.68,,"Aday Ababa Stadium",38.781559,9.014593,,"star level written in Amharic (unreadable)"
-117,"Leekses Kiros Treeding(katal Hotel)",5,"+251 930 100 720","info@capitalhotelandspa.com","https://WWW.capitalhotelandspa.com","Yeka","07","Aday Ababa Stadium",1.68,,"Aday Ababa Stadium",38.779851,9.013133,,"woreda in the file (#4) differs from the boundary file"
-243,"Plaza Hotel",,"+251 912 020 053","plazaaddis@gmail.com",,"Yeka","07","Aday Ababa Stadium",1.8,,"Aday Ababa Stadium",38.777763,9.012295,,"star level written in Amharic (unreadable); woreda in the file (#4) differs from the boundary file"
-239,"Blu Berds Hotel",,"+251 943 606 060","bluebirdshotel@gmail.com","https://bluebirdshotel.com","Yeka","08","Aday Ababa Stadium",1.43,,"Aday Ababa Stadium",38.788681,9.015303,,"no star level given; woreda in the file (#4) differs from the boundary file"
-138,"Eeji Palas Hotel",1,"1166220463",,,"Yeka","08","Aday Ababa Stadium",1.73,,"Aday Ababa Stadium",38.791406,9.018174,,
-137,"Efropolitan Hotel",,"+251 11 667 9301","hotelafropolitan@gmail.com",,"Yeka","08","Aday Ababa Stadium",1.72,,"Aday Ababa Stadium",38.79013,9.018036,,"star level written in Amharic (unreadable)"
-148,"Hay Fild Hotel",,"+251 900 482 537","hailem707@gmail.com","https://www.highfieldhotel.com","Yeka","08","Aday Ababa Stadium",2,,"Aday Ababa Stadium",38.794818,9.020128,,"star level written in Amharic (unreadable)"
-139,"Luvr Hotel",2,"+251 911 919 382","tbtcga@gmail.com",,"Yeka","08","Chaka / Palace",2.45,,,38.78682,9.024945,,
-206,"Platiniyem Hotel",4,"+251 910 806 939","info@platinumhoteladdis.com","https://www.platinumhoteladdis..com","Yeka","08","Aday Ababa Stadium",1.81,,"Aday Ababa Stadium",38.796546,9.017823,,"woreda in the file (#5) differs from the boundary file"
-120,"Platiniym Hotel",4,"+251 910 806 939","info@platiniumhoteladis.com","https://WWW.platiniumhoteladis.com","Yeka","08","Aday Ababa Stadium",1.78,,"Aday Ababa Stadium",38.79665824,9.017515354,,"woreda in the file (#4) differs from the boundary file"
-144,"Beerlot Hotel",3,"+251 925 090 124","berlottuehotel@gmail.com","https://www.berlottuehotel.com","Yeka","09","Chaka / Palace",2.65,,,38.823287,9.024754,,
-143,"Erarat Hotel",3,"+251 911 002 477",,,"Yeka","09","Chaka / Palace",2.26,,,38.819126,9.025356,,"woreda in the file (#6) differs from the boundary file"
-154,"Erchi Hotel",,"+251 911 220 793","yemihalu@yahoo.com",,"Yeka","09","AAICC",2.77,,,38.825498,9.023984,,"no star level given"
-147,"Haylee Grand Addis Ebeba Hotel",5,"+251 11 667 0000","reservationaadis@haileresorts.com","https://www.hailehotelsandresorts.com","Yeka","09","Chaka / Palace",2.26,,,38.817634,9.023894,,
-153,"Jentl Hotel",,"+251 11 673 4206","gentlehoteladdis@gmail.com",,"Yeka","09","Chaka / Palace",2.49,,,38.819939,9.023156,,"no star level given"
-150,"Manrashwa Hotel",3,"+251 938 131 415",,"https://www.manrashiwahotel.com","Yeka","09","Chaka / Palace",2.2,,,38.813573,9.021642,,
-152,"Opal Ston Hotl",,"+251 911 472 654",,,"Yeka","09","Chaka / Palace",2.24,,,38.81358,9.02121,,"no star level given"
-142,"Pasfik Hotel",,"+251 948 999 954","pacifichoteladdisababa@gmail.com","https://www.pacifichotel.com","Yeka","09","Chaka / Palace",2.45,,,38.81955,9.023283,,"star level written in Amharic (unreadable)"
-235,"Shampiyon Hotel",,"+251 977 319 128",,,"Yeka","09","AAICC",2.4,,,38.829124,9.026945,,"no star level given"
-155,"Top Teen Hotel",3,"+251 11 646 0266","info@topotenhoteladdis.com","https://www.toptenhoteladdis.com","Yeka","09","Chaka / Palace",2.96,,,38.821857,9.019141,,
-252,"Destaw Hotel",,"+251 911 246 036",,,"Yeka","11","AAICC",1.41,,"AAICC",38.839968,9.030776,,"no star level given; woreda in the file (#13) differs from the boundary file"
-158,"Dilayt Hotel",,"+251 911 215 154",,,"Yeka","11","AAICC",2.3,,,38.83029,9.028288,,"no star level given; woreda in the file (#9) differs from the boundary file"
-146,"Eselefech Merga Hotel and Spa",3,"+251 11 668 0650","am@aselefechmeregahotel.com","https://www.aselefechmeregahotel.com","Yeka","11","AAICC",1.4,,"AAICC",38.840174,9.030884,,"woreda in the file (#13) differs from the boundary file"
-257,"Florish International Hotel",,"98000006",,,"Yeka","11","AAICC",0.89,"AAICC","AAICC",38.842796,9.021774,,"no star level given; woreda in the file (#13) differs from the boundary file"
-255,"Goldstar Hotel",,,,,"Yeka","11","AAICC",1.32,,"AAICC",38.838747,9.022256,,"no star level given; woreda in the file (#13) differs from the boundary file"
-256,"Seven Bi Hotel",,"+251 901 020 000",,,"Yeka","11","AAICC",0.89,"AAICC","AAICC",38.842635,9.023042,,"no star level given; woreda in the file (#13) differs from the boundary file"
-149,"Eeldad Addis Hotel Na Spa",,"+251 952 505 152","eldadaddishotel@gmail.com",,"Yeka","12","AAICC",1.21,,"AAICC",38.844955,9.033116,,"star level written in Amharic (unreadable); woreda in the file (#13) differs from the boundary file"
+181,"Nega Bonger Hotel",,"+251 912 032 839","info@negabonger.com","https://www.negabonger..com","Akaki Kality","W6","Aday Ababa Stadium",6.52,,,38.761121,8.952274,,"no star level given; NA"
+184,"Yodjamee Hotel",,"+251 911 527 410",,"https://yodejamehotel.com","Akaki Kality","W6","Aday Ababa Stadium",5.72,,,38.765934,8.957847,,"no star level given; NA"
+103,"Sareem Interenashnal Hotel",4,"+251 911 625 595","info@sareminternationalhotel.com","https://WWW.saremhotel.com","Arada","W4","Adwa Museum",2.27,,,38.7436332,9.052172078,,"NA"
+234,"F.B Addis Hotel",3,"+251 941 171 717",,,"Arada","W6","Adwa Museum",1.09,,"Adwa Museum",38.75688919,9.042393063,,"NA"
+81,"Bi Ee Ji Way Hotel Na Rizort",,"+251 911 103 222",,,"Bole","W2","Aday Ababa Stadium",1.78,,"Aday Ababa Stadium",38.787479,8.986775,,"no star level given"
+161,"Jupiter Hotel",4,"+251 911 437 431","info@jupiterinternationalhotel.com","https://www.jupiterinternationalhotel.com","Bole","W2","Aday Ababa Stadium",1.63,,"Aday Ababa Stadium",38.785508,8.98929,,"NA"
+228,"Lakiwila Reezdeenshal Hotel",,"+251 911 270 211",,"Airbnblaquila (as given, not a link)","Bole","W2","Aday Ababa Stadium",1.64,,"Aday Ababa Stadium",38.788716,8.987643,,"no star level given; NA"
+169,"Tong Da Eelpiji Hotel",4,"+251 961 868 880",,,"Bole","W2","Aday Ababa Stadium",1.89,,"Aday Ababa Stadium",38.78097,8.990145,,"NA"
+168,"Wasamar Hotel",3,"+251 991 259 811","info@wassamarhotel.com",,"Bole","W2","Aday Ababa Stadium",1.72,,"Aday Ababa Stadium",38.781925,8.991342,,"NA"
+162,"Yomeer Hotel",,"+251 955 403 690","hotelyomer@gmail.com","https://www.eyomerhotel.com","Bole","W2","Aday Ababa Stadium",1.69,,"Aday Ababa Stadium",38.785518,8.988703,,"star level written in Amharic (unreadable); NA"
+95,"Addis Vil Eportment Hotel",,"+251 994 455 555","info@addisvilleappartmnt.com","https://addisvilleappartmnt.com","Bole","W3","Aday Ababa Stadium",1.32,,"Aday Ababa Stadium",38.781637,9.001795,"possible duplicate of #232","possible duplicate of #232; no star level given; NA"
+232,"Addis Vil Eportment Hotel",,"+251 994 455 555","info@addisvilleappartmnt.com","https://addisvilleappartmnt.com","Bole","W3","Aday Ababa Stadium",1.33,,"Aday Ababa Stadium",38.781545,9.001953,"possible duplicate of #95","possible duplicate of #95; no star level given; NA"
+72,"Best Western Hotel",4,"+251 911 063 705",,"https://www.bwplusaddisababa.com","Bole","W3","Aday Ababa Stadium",0.99,"Aday Ababa Stadium","Aday Ababa Stadium",38.78604199,8.996778635,,"NA"
+170,"Bonanza Hotel",3,"+251 901 226 622",,,"Bole","W3","Aday Ababa Stadium",1.16,,"Aday Ababa Stadium",38.785497,8.99495,,"NA"
+202,"Damat Hotel",4,"+251 11 663 8470","gm@damat.com","https://www.damathotel..com","Bole","W3","Aday Ababa Stadium",0.97,"Aday Ababa Stadium","Aday Ababa Stadium",38.785485,8.9983,,"NA"
+171,"Daymend Hotel",,"947564537939227272 (as given)","dimondhoteladdiseabba@gmail.com",,"Bole","W3","Aday Ababa Stadium",1.68,,"Aday Ababa Stadium",38.78169693,8.992210569,,"no star level given"
+176,"Debl Tri Bay Hilten Hotel",,"47515555",,,"Bole","W3","Aday Ababa Stadium",1.18,,"Aday Ababa Stadium",38.792842,8.991,,"star level written in Amharic (unreadable); NA"
+195,"Deeyzi Hotel",3,"+251 908 338 888","info@daisyhoteladdis.com","https://www.daisyhoteladdis..com","Bole","W3","Aday Ababa Stadium",0.81,"Aday Ababa Stadium","Aday Ababa Stadium",38.786959,8.998568,,"NA"
+71,"Edolee Addis Hotel",3,"+251 986 303 030",,"https://www.adoleaddis.com","Bole","W3","Aday Ababa Stadium",1.66,,"Aday Ababa Stadium",38.77865458,8.99972548,,"NA"
+163,"Embasader Hotel",3,"+251 945 012 345","info@ambassadorhotelethiopia.com",,"Bole","W3","Aday Ababa Stadium",1.22,,"Aday Ababa Stadium",38.788308,8.991984,,"NA"
+203,"Etlas International Hotel",,"+251 922 577 737","atlasinternationalhotel@gmail.com",,"Bole","W3","Aday Ababa Stadium",1.46,,"Aday Ababa Stadium",38.780542,9.003664,,"no star level given; NA"
+187,"Ezeman Hotel",4,"+251 918 785 052","opration@azzemanhotel.com","https://www.azzemanhotel.com","Bole","W3","Aday Ababa Stadium",1.29,,"Aday Ababa Stadium",38.781901,9.001662,,"NA"
+197,"Foyat Hotel",3,"+251 929 041 788","reservation@feyathotel.com",,"Bole","W3","Aday Ababa Stadium",1.13,,"Aday Ababa Stadium",38.794245,8.991398,,"NA"
+192,"Freendship Hotel",3,"+251 912 341 335","nm@friendshiphotel.com.et","https://www.friendshiphotel.com.et","Bole","W3","Aday Ababa Stadium",1.29,,"Aday Ababa Stadium",38.784746,8.993987,,"NA"
+174,"Freendshp Hotel",4,"+251 912 341 335","marketing@freindshiphotel.com.et",,"Bole","W3","Aday Ababa Stadium",1.29,,"Aday Ababa Stadium",38.784746,8.993987,,"NA"
+70,"Garden Eportment",3,"+251 911 511 602","info@gardeninapartment.com","https://www.gardeninn.com","Bole","W3","Aday Ababa Stadium",1.06,,"Aday Ababa Stadium",38.786372,8.995345,,"NA"
+190,"Goh Addis Hotel",3,"+251 911 203 220","goheaddis21@gmail.com",,"Bole","W3","Aday Ababa Stadium",1.64,,"Aday Ababa Stadium",38.779014,8.9987,,"NA"
+67,"Golden Tulip Addis Ababa Hotel",5,"+251 941 626 367","sales@goldentulipaddisababa.com","https://www.goldentulipaddisababa.com","Bole","W3","Aday Ababa Stadium",1,"Aday Ababa Stadium","Aday Ababa Stadium",38.78711747,8.995366967,,"NA"
+69,"Hageree Hotel Eportment",3,"+251 963 575 700","betretapportment@gmail.com","https://aportments.dreamhouse.et.com","Bole","W3","Aday Ababa Stadium",1.32,,"Aday Ababa Stadium",38.782858,8.996387,,"NA"
+191,"Hanom Hotel",,"+251 911 237 277","INFO@HANONEHOTEL.COM","https://WWW.hanomhotel.com","Bole","W3","Aday Ababa Stadium",1.01,,"Aday Ababa Stadium",38.785408,8.997714,,"no star level given; NA"
+201,"Harmoni Hotel",4,"+251 911 233 934","gm@harmonyhotelethiopia.com","https://www.harmonyhotelethiopia.com","Bole","W3","Aday Ababa Stadium",1.04,,"Aday Ababa Stadium",38.786115,8.995954,,"NA"
+200,"Kaleeb Hotel",3,"+251 911 642 097","gm@kalebhotels.com","https://www.kalebhotel..com","Bole","W3","Aday Ababa Stadium",1.08,,"Aday Ababa Stadium",38.785874,8.9957,,"NA"
+172,"Kasopiya Hotel",4,"+251 962 005 335","info@hotelcassiopeia.com","https://www.hotelcassiopeia.com","Bole","W3","Aday Ababa Stadium",1.04,,"Aday Ababa Stadium",38.786453,8.995474,,"NA"
+175,"Kee Zeed Hotel",3,"+251 11 662 1681",,,"Bole","W3","Aday Ababa Stadium",1.68,,"Aday Ababa Stadium",38.781783,8.991994,,"NA"
+225,"Loft Hotel Epartment",,"+251 911 218 180","lofthotelapartement@gmail.com","https://www.lofthotelapartement.com","Bole","W3","Aday Ababa Stadium",1.24,,"Aday Ababa Stadium",38.786429,8.992978,,"no star level given; NA"
+223,"Mado Hotel",4,"+251 901 222 842","salesandmarketingmanager@madohotels.com","https://www.madohotel.com","Bole","W3","Aday Ababa Stadium",1.16,,"Aday Ababa Stadium",38.783138,9.000395,,"NA"
+227,"Magnoziya Hotel",4,"+251 991 026 297","oprations@magnoliaddisl.com","https://w.w.wmagnaliaaddis.com","Bole","W3","Aday Ababa Stadium",1.11,,"Aday Ababa Stadium",38.791648,8.991748,,"NA"
+96,"Meedal Hotel",,"+251 921 603 572",,,"Bole","W3","Aday Ababa Stadium",1.1,,"Aday Ababa Stadium",38.784435,8.997827,"possible duplicate of #233","possible duplicate of #233; no star level given; NA"
+233,"Meedal Hotel",,"+251 921 603 572",,,"Bole","W3","Aday Ababa Stadium",1.07,,"Aday Ababa Stadium",38.784673,8.997874,"possible duplicate of #96","possible duplicate of #96; no star level given; NA"
+221,"Mesay Hotel",,"+251 935 409 251","gm@messayhotel.com","https://messayhotel.com","Bole","W3","Aday Ababa Stadium",1.09,,"Aday Ababa Stadium",38.785167,8.996531,,"no star level given; NA"
+160,"Momona Hotel",3,"+251 938 210 000","resevation@momonahotel.com","https://www.momonahotrel.com","Bole","W3","Aday Ababa Stadium",1.53,,"Aday Ababa Stadium",38.785125,8.990728,,"NA"
+222,"Oya Hotel",4,"+251 908 824 444","salesmarketing@oyaaaddishotel.com","https://www.0yaaddishotel.com","Bole","W3","Aday Ababa Stadium",1.24,,"Aday Ababa Stadium",38.782641,8.999241,,"NA"
+94,"Porkleen Hotel",,"+251 929 140 930","info@parklaneaddis.com","https://www.porklaneaddis.com/tgkebede29@gmail.com","Bole","W3","Aday Ababa Stadium",1.58,,"Aday Ababa Stadium",38.779289,9.002282,"possible duplicate of #231","possible duplicate of #231; no star level given; NA"
+231,"Porkleen Hotel",,"+251 929 140 930","info@parklaneaddis.com","https://www.porklaneaddis.com/tgkebede29@gmail.com","Bole","W3","Aday Ababa Stadium",1.48,,"Aday Ababa Stadium",38.780206,9.002766,"possible duplicate of #94","possible duplicate of #94; no star level given; NA"
+188,"Preezedanshal Hotel",4,"+251 924 372 919","presidentialaddis@gmail.com","https://www.presidentialaddis.com","Bole","W3","Aday Ababa Stadium",1.61,,"Aday Ababa Stadium",38.779492,8.997959,,"NA"
+159,"Ramada Addis Hotel",4,"+251 944 731 951",,,"Bole","W3","Aday Ababa Stadium",1.6,,"Aday Ababa Stadium",38.7828434,8.9918894,,"NA"
+165,"Riliyans Hotel Epartment",2,"09116822070944724141 (as given)","info@reliancehotelapartment.com","https://www.reliancehotelapartment.com","Bole","W3","Aday Ababa Stadium",1.28,,"Aday Ababa Stadium",38.787909,8.99153,,"NA"
+68,"Royal Hotel",,"+251 943 172 522","shegerroyal@gmail.com",,"Bole","W3","Aday Ababa Stadium",1.18,,"Aday Ababa Stadium",38.78337901,8.99841369,,"no star level given; NA"
+166,"Rozeeta Rizidens (eleeksander) Hotel",,"922561498903183322 (as given)","rosssaalexxa@gmail.com",,"Bole","W3","Aday Ababa Stadium",1.16,,"Aday Ababa Stadium",38.788495,8.99251,,"no star level given"
+220,"Safayer Addis Hotel",4,"+251 910 302 591","Gm@sapphiroaddishotel.com","https://www.sappireaddishotel.com","Bole","W3","Aday Ababa Stadium",1.16,,"Aday Ababa Stadium",38.783258,9.000142,,"NA"
+193,"Saro Mariya Hotel",4,"+251 912 506 628","salesmarketing1@saromariahotel.com","https://www.saromariahotel..com","Bole","W3","Aday Ababa Stadium",1.25,,"Aday Ababa Stadium",38.78505,8.994231,,"NA"
+219,"Sawuz Geet Hotel Ortment",,"+251 965 035 589","southgatehotelapartment@gmail.com","https://www.southgatehotelapartment.com","Bole","W3","Aday Ababa Stadium",0.86,"Aday Ababa Stadium","Aday Ababa Stadium",38.786549,8.99838,,"no star level given; NA"
+93,"Sawzern Addis Hotel",3,"09600455570911005234 (as given)","info@southernaddishotel.com","https://www.southernaddishotel.com","Bole","W3","Aday Ababa Stadium",1.18,,"Aday Ababa Stadium",38.783225,9.004284,"possible duplicate of #230","possible duplicate of #230"
+230,"Sawzern Addis Hotel",3,"09600455570911005234 (as given)","info@southernaddishotel.com","https://www.southernaddishotel.com","Bole","W3","Aday Ababa Stadium",1.19,,"Aday Ababa Stadium",38.783212,9.004431,"possible duplicate of #93","possible duplicate of #93"
+199,"Vamos Addis Hotel Epartment",,"+251 911 247 346","booking@vamosaddis.com","https://www.vamosaddis..com","Bole","W3","Aday Ababa Stadium",1.06,,"Aday Ababa Stadium",38.794398,8.992094,,"no star level given; NA"
+224,"Veeniviyan Hotel",3,"+251 911 764 828","venetianaddis@yahoo.com",,"Bole","W3","Aday Ababa Stadium",1.26,,"Aday Ababa Stadium",38.785748,8.993374,,"NA"
+198,"Waythawus Hotel",3,"+251 946 069 934","whitehouseaddis@gmail.com","https://www.whitehouseaddis..com","Bole","W3","Aday Ababa Stadium",0.98,"Aday Ababa Stadium","Aday Ababa Stadium",38.794496,8.992789,,"NA"
+173,"Yuber Hotel",3,"+251 933 021 310","yoberhotel2009@gmail.com","https://www.yoberhotel.com","Bole","W3","Aday Ababa Stadium",1.16,,"Aday Ababa Stadium",38.785698,8.994771,,"NA"
+194,"Ze Hab Hotel",4,"+251 973 646 464","info@thehubaddis.com","https://www.thehubaddis..com","Bole","W3","Aday Ababa Stadium",0.72,"Aday Ababa Stadium","Aday Ababa Stadium",38.793579,8.995075,,"NA"
+177,"Ze Meelu Hotel",,"+251 988 780 188","info@zemilohotelappgmail.com",,"Bole","W3","Aday Ababa Stadium",1.28,,"Aday Ababa Stadium",38.788205,8.991435,,"no star level given; NA"
+164,"Zerow Rezidenshiyal Hotel Epartama",,"+251 911 986 916",,,"Bole","W3","Aday Ababa Stadium",1.15,,"Aday Ababa Stadium",38.788517,8.992519,,"star level written in Amharic (unreadable); NA"
+122,"Addisiniya Hotel",3,"+251 911 511 570","addisaahotel@gmail.com",,"Bole","W4","Aday Ababa Stadium",0.59,"Aday Ababa Stadium","Aday Ababa Stadium",38.78903,9.004334,,"NA"
+204,"Beez Ethiopia International Hotel",3,"+251 929 500 050","baseethiopia@gmail.com","www.info@baseethiopiainternationalhotel..com (as given, not a link)","Bole","W4","Aday Ababa Stadium",1.49,,"Aday Ababa Stadium",38.780453,9.004812,,"NA"
+121,"Beqelech Hotel",,"+251 911 601 357",,,"Bole","W4","Aday Ababa Stadium",1.76,,"Aday Ababa Stadium",38.783234,9.013712,,"star level written in Amharic (unreadable); NA"
+239,"Blu Berds Hotel",,"+251 943 606 060","bluebirdshotel@gmail.com","https://bluebirdshotel.com","Bole","W4","Aday Ababa Stadium",1.61,,"Aday Ababa Stadium",38.788681,9.015303,,"no star level given; NA"
+115,"Cheekin Hotel",4,"+251 911 219 579","info@chhacinhotel.com",,"Bole","W4","Aday Ababa Stadium",1.46,,"Aday Ababa Stadium",38.781545,9.00708,,"NA"
+123,"Ebegaz Hotel",,"+251 911 210 696",,,"Bole","W4","Aday Ababa Stadium",0.73,"Aday Ababa Stadium","Aday Ababa Stadium",38.788951,9.006342,,"star level written in Amharic (unreadable); NA"
+112,"Ebisidiyan Hotel",,"+251 911 519 008",,,"Bole","W4","Aday Ababa Stadium",0.96,"Aday Ababa Stadium","Aday Ababa Stadium",38.788078,9.008292,,"star level written in Amharic (unreadable); NA"
+133,"Elsada Hotel",,"+251 988 808 880",,,"Bole","W4","Aday Ababa Stadium",1.08,,"Aday Ababa Stadium",38.784323,9.00465,,"star level written in Amharic (unreadable); NA"
+110,"Endromeeda Hotel",1,"+251 921 796 029","contact@anderomedahotel.com","https://WWW.anderomedahotel.et","Bole","W4","Aday Ababa Stadium",0.83,"Aday Ababa Stadium","Aday Ababa Stadium",38.787826,9.006321,,"NA"
+119,"Geetfam Hotel",5,"+251 935 402 055","reservation@getefamhotel.com","https://WWW.gatefamhotel.com","Bole","W4","Aday Ababa Stadium",1.79,,"Aday Ababa Stadium",38.78393,9.014552,,"NA"
+114,"Holiwd Hotel",3,"+251 911 201 874",,,"Bole","W4","Aday Ababa Stadium",0.82,"Aday Ababa Stadium","Aday Ababa Stadium",38.789044,9.007479,,"NA"
+242,"Hotel Teerago",,"+251 911 229 585",,,"Bole","W4","Aday Ababa Stadium",1.79,,"Aday Ababa Stadium",38.779997,9.010409,,"star level written in Amharic (unreadable); NA"
+118,"Jano Hotel",,"+251 911 524 938","jm@janohotel.com",,"Bole","W4","Aday Ababa Stadium",0.66,"Aday Ababa Stadium","Aday Ababa Stadium",38.79032,9.006632,,"star level written in Amharic (unreadable); NA"
+131,"Karavan Hotel",3,"+251 929 248 488",,,"Bole","W4","Aday Ababa Stadium",1.58,,"Aday Ababa Stadium",38.782134,9.010174,,"NA"
+226,"Kee.ee.een.way.ee Biznes Haa/yete/yeg/ma(beest Western Primiyem Plas Perl Addis)",3,"+251 930 939 393","gm@bwppearladdis.com","https://bwppearladdis.com","Bole","W4","Aday Ababa Stadium",1.49,,"Aday Ababa Stadium",38.780453,9.004812,,"NA"
+244,"Komfort Zon Hotel",,"+251 911 236 486",,,"Bole","W4","Aday Ababa Stadium",1.63,,"Aday Ababa Stadium",38.780832,9.009014,,"star level written in Amharic (unreadable); NA"
+117,"Leekses Kiros Treeding(katal Hotel)",5,"+251 930 100 720","info@capitalhotelandspa.com","https://WWW.capitalhotelandspa.com","Bole","W4","Aday Ababa Stadium",1.98,,"Aday Ababa Stadium",38.779851,9.013133,,"NA"
+236,"Maeziki Addis Hotel",,"+251 913 838 433","manager@mzekihotel.com","https://www.mazkinhotel.com","Bole","W4","Aday Ababa Stadium",1.92,,"Aday Ababa Stadium",38.779802,9.012216,,"no star level given; NA"
+128,"Marken Addis Hotel",,"+251 922 402 464","info@markenaddishotel.com",,"Bole","W4","Aday Ababa Stadium",1.66,,"Aday Ababa Stadium",38.781472,9.010461,,"star level written in Amharic (unreadable); NA"
+136,"Maykra Hotel",,"+251 911 766 906",,,"Bole","W4","Aday Ababa Stadium",0.86,"Aday Ababa Stadium","Aday Ababa Stadium",38.789943,9.008481,,"no star level given; NA"
+134,"Meetas Hotel",3,"+251 911 202 914","metasehotel&spa@gmail.com",,"Bole","W4","Aday Ababa Stadium",1.33,,"Aday Ababa Stadium",38.785105,9.010118,,"NA"
+135,"Munlayt Addis Hotel",,"+251 977 737 373","moonlightaddis@gmail.com",,"Bole","W4","Aday Ababa Stadium",1.14,,"Aday Ababa Stadium",38.785725,9.008239,,"star level written in Amharic (unreadable); NA"
+113,"Niwdey Hotel",3,"+251 993 821 442","info@newdayhotels.com",,"Bole","W4","Aday Ababa Stadium",1.25,,"Aday Ababa Stadium",38.78778,9.011259,,"NA"
+261,"Osis Epartment Hotel",,"+251 911 618 735",,"www.osishotelappartment.@gmail.com (as given, not a link)","Bole","W4","Aday Ababa Stadium",1.27,,"Aday Ababa Stadium",38.785909,9.010114,,"no star level given; NA"
+243,"Plaza Hotel",,"+251 912 020 053","plazaaddis@gmail.com",,"Bole","W4","Aday Ababa Stadium",2.11,,,38.777763,9.012295,,"star level written in Amharic (unreadable); NA"
+238,"Poynt Seetntral Hotel",3,"+251 972 230 827","info@pointcentralhotels.com",,"Bole","W4","Aday Ababa Stadium",1.57,,"Aday Ababa Stadium",38.789335,9.015204,,"NA"
+124,"Samiveegas Hotel",,"+251 936 725 967",,,"Bole","W4","Aday Ababa Stadium",0.91,"Aday Ababa Stadium","Aday Ababa Stadium",38.789932,9.008952,,"star level written in Amharic (unreadable); NA"
+237,"Seef Addis Hotel Na Spa",,"+251 904 222 221","safeaddis@gmail.com",,"Bole","W4","Aday Ababa Stadium",1.83,,"Aday Ababa Stadium",38.780451,9.011671,,"no star level given; NA"
+126,"Sesrideeys International Hotel",1,"+251 911 205 213","info@3daysinternationalhotel.com","https://www.3daysinternationalhotel.com","Bole","W4","Aday Ababa Stadium",1.73,,"Aday Ababa Stadium",38.781405,9.01145,,"NA"
+127,"Sifen Addis Hotel",1,"+251 911 687 692","info@cfunaddishotel.com",,"Bole","W4","Aday Ababa Stadium",1.68,,"Aday Ababa Stadium",38.784409,9.013771,,"NA"
+241,"Suba Hotel",,"+251 987 203 376",,,"Bole","W4","Aday Ababa Stadium",1.47,,"Aday Ababa Stadium",38.782985,9.009671,,"star level written in Amharic (unreadable); NA"
+116,"Tripl I Hotel and Spa",3,"+251 933 444 442","triplehotel&spa@gmail.com",,"Bole","W4","Aday Ababa Stadium",0.98,"Aday Ababa Stadium","Aday Ababa Stadium",38.787715,9.008291,,"NA"
+214,"Vaybs Hotel",3,"+251 11 659 1007",,,"Bole","W4","Aday Ababa Stadium",0.53,"Aday Ababa Stadium","Aday Ababa Stadium",38.798446,9.0017993,,"NA"
+92,"Yelow Epl Hotel",,"09112339920911607862 (as given)","yellowapplehotel@gmail.com",,"Bole","W4","Aday Ababa Stadium",0.66,"Aday Ababa Stadium","Aday Ababa Stadium",38.787622,9.001315,"possible duplicate of #229","possible duplicate of #229; no star level given; NA"
+229,"Yelow Epl Hotel",,"09112339920911607862 (as given)","yellowapplehotel@gmail.com",,"Bole","W4","Aday Ababa Stadium",0.67,"Aday Ababa Stadium","Aday Ababa Stadium",38.78757,9.001321,"possible duplicate of #92","possible duplicate of #92; no star level given; NA"
+111,"Zeneest Hotel",,"+251 901 574 444","hailagod@gmail.com",,"Bole","W4","Aday Ababa Stadium",0.72,"Aday Ababa Stadium","Aday Ababa Stadium",38.788996,9.00617,"possible duplicate of #217","possible duplicate of #217; star level written in Amharic (unreadable); NA"
+217,"Zeneest Hotel",3,"+251 912 168 772","hailagod@gmail.com","https://www.nestaddishotel.com","Bole","W4","Aday Ababa Stadium",0.72,"Aday Ababa Stadium","Aday Ababa Stadium",38.789033,9.006202,"possible duplicate of #111","possible duplicate of #111; NA"
+132,"Zmama Hotel",,"+251 930 362 251","info@zimamahotel.com","https://www.zimamahotel.com","Bole","W4","Aday Ababa Stadium",1.21,,"Aday Ababa Stadium",38.784581,9.007793,,"star level written in Amharic (unreadable); NA"
+211,"Bluskay Hotel",2,"+251 912 935 154","blueskyaddis@gmail.com",,"Bole","W5","Aday Ababa Stadium",0.75,"Aday Ababa Stadium","Aday Ababa Stadium",38.79812,9.006778,,"NA"
+129,"Eel Ee Hotel",3,"9696001510","lahotelandspa@gmail.com",,"Bole","W5","Aday Ababa Stadium",1.24,,"Aday Ababa Stadium",38.801595,9.009618,,"NA"
+240,"Elif Hotel",,"+251 930 034 911","mershashiferaw@gmail.com",,"Bole","W5","Aday Ababa Stadium",1.59,,"Aday Ababa Stadium",38.793563,9.016037,,"star level written in Amharic (unreadable); NA"
+130,"Meelodi Hotel",,"+251 912 507 444",,,"Bole","W5","Aday Ababa Stadium",0.72,"Aday Ababa Stadium","Aday Ababa Stadium",38.797911,9.00656,,"star level written in Amharic (unreadable); NA"
+206,"Platiniyem Hotel",4,"+251 910 806 939","info@platinumhoteladdis.com","https://www.platinumhoteladdis..com","Bole","W5","Aday Ababa Stadium",1.82,,"Aday Ababa Stadium",38.796546,9.017823,,"NA"
+120,"Platiniym Hotel",4,"+251 910 806 939","info@platiniumhoteladis.com","https://WWW.platiniumhoteladis.com","Bole","W5","Aday Ababa Stadium",1.79,,"Aday Ababa Stadium",38.79665824,9.017515354,,"NA"
+125,"Qot/eveeri Hotel",,"+251 911 201 961",,,"Bole","W5","Aday Ababa Stadium",1.19,,"Aday Ababa Stadium",38.798934,9.010991,,"star level written in Amharic (unreadable); NA"
+209,"Sidra International Hotel",3,"+251 911 259 007","info@sidrahotel.com","https://www.sidrahotel.com","Bole","W5","Aday Ababa Stadium",1.33,,"Aday Ababa Stadium",38.796147,9.013411,,"NA"
+141,"Ze Perl Epartama",,"9112051028",,"//thepearlluxuryapartment.com (as given, not a link)","Bole","W6","Aday Ababa Stadium",2.1,,,38.80686,9.015323,,"star level written in Amharic (unreadable); NA"
+108,"Emadu Hotel",,"+251 930 075 770","abshero27@gmail.com","https://WWW.amdohotel.com","Gulele","W10","Merkato",3.45,,,38.71929904,9.054966594,,"star level written in Amharic (unreadable); NA"
+106,"Norz Addis Hotel",,"+251 911 245 109","gm@northadisshotel.com","https://WWW.northddishotel.com","Gulele","W4","Adwa Museum",1.86,,"Adwa Museum",38.75005208,9.050285363,,"star level written in Amharic (unreadable); NA"
+99,"Eesjiees Hotel",,"+251 916 886 934","sgshotel@gmail.com",,"Gulele","W7","Adwa Museum",2.95,,,38.74037905,9.057421055,,"star level written in Amharic (unreadable); NA"
+98,"Grin Perl Hotel",,"+251 911 538 981",,"https://WWW.greanpearlhotel.com","Gulele","W7","Adwa Museum",3.45,,,38.7384736,9.061573017,,"star level written in Amharic (unreadable); NA"
+101,"Soliyaz Hotel",3,"+251 911 225 356","hotelsoliaz@gmail.com","https://WWW.soliazhotel.com","Gulele","W7","Adwa Museum",4.21,,,38.73616155,9.068059844,,"NA"
+97,"Yna Hotel",,"+251 911 231 421","yenakebe@gmail.com","https://WWW.yenahotel.com","Gulele","W7","Adwa Museum",3.01,,,38.74178676,9.058671256,,"star level written in Amharic (unreadable); NA"
+102,"Garalay Hotel",3,"+251 930 098 783","reservation@garalayhoteladisababa.com",,"Gulele","W8","Merkato",4.26,,,38.73458693,9.068150535,,"NA"
+104,"Mebeet Hotel",,"+251 911 745 287",,,"Gulele","W8","Merkato",3.72,,,38.73114893,9.06279935,,"star level written in Amharic (unreadable); NA"
+109,"Nahusenay Hotel",,"+251 911 209 649",,,"Gulele","W8","Adwa Museum",3.08,,,38.73832296,9.05762495,,"star level written in Amharic (unreadable); NA"
+105,"Senland Hotel",,"+251 987 001 112","sunlandinternationalhotel06@gmail.com","https://WWW.sunlandinternationalhotel.com","Gulele","W8","Merkato",3.32,,,38.73688494,9.059774556,,"star level written in Amharic (unreadable); NA"
+100,"Steey Izi Plas Hotel",4,"+251 981 252 525","gm@stayeasyplus.com","https://WWW.stayeasyplushotel.com","Gulele","W8","Merkato",3.95,,,38.73256,9.065165022,,"NA"
+107,"Mbilta Hotel",3,"+251 911 219 421","embiltahotel@yhao.com",,"Gulele","W9","Merkato",2.15,,,38.73681854,9.049181111,,"NA"
+84,"Deeliopol Internashna Hotel Haa/yete/yeg/mahber",4,"+251 911 655 359","info@hoteldeleopolimt.com",,"Kirkos","W1","Aday Ababa Stadium",2.49,,,38.77253515,9.009861851,,"NA"
+91,"Deestni Hotel",3,"+251 911 202 904","reservation@destinyaddis.com","https://www.destinyaddis.com","Kirkos","W1","Aday Ababa Stadium",2.32,,,38.77272598,9.004093635,,"NA"
+82,"Maryut Eeksikiyutiv Eportment Hotel",5,"+251 929 907 973","tewedage.mulugojam@marriwwot.com","https://www.meaaaddisababa.com","Kirkos","W1","Adwa Museum",2.91,,,38.76513584,9.010458504,,
+83,"Estara Hotel",,"+251 911 255 980",,,"Kirkos","W11","Adwa Museum",3.44,,,38.75833062,9.003065022,,"no star level given; NA"
+80,"Blakhors Hotel Eportment",,"+251 921 235 171","info@blackhorsehotelapartment.com","https://www.blackhorsehotelapartment.com","Kirkos","W2","Aday Ababa Stadium",2.74,,,38.76905783,8.997588575,,"no star level given; NA"
+86,"Drimlayn Hotel",4,"+251 912 877 476","rservation@dreamlinerhotel.com","https://www.dreamlinerhotel.com","Kirkos","W2","Aday Ababa Stadium",3.03,,,38.76684641,8.995156284,,"NA"
+79,"Edotina Hotel",2,"+251 11 467 3939","adottinahotel@gmail.com","https://www.adottinhotel.com","Kirkos","W2","Aday Ababa Stadium",3.14,,,38.76699911,8.991388819,,"NA"
+78,"Eelmos Hotel",4,"+251 911 540 645",,,"Kirkos","W2","Aday Ababa Stadium",3.25,,,38.76512803,8.993882339,,"NA"
+73,"Ethiopia Hotel Qutr 2",3,"+251 923 549 180","ethiopiahotelno2@gmail.com",,"Kirkos","W2","Aday Ababa Stadium",3.84,,,38.75974605,8.9933948,,"NA"
+76,"Iyana Hotel",,"+251 921 029 553","hoteleyanao@gmail.com","https://www.eyanahotel.com","Kirkos","W2","Aday Ababa Stadium",3.01,,,38.76660139,8.997401163,,"no star level given; NA"
+89,"Leego Hotel",3,"+251 916 245 802","reservation@legostarhotel.com","https://www.legostarhotel.com","Kirkos","W2","Aday Ababa Stadium",3.06,,,38.76611647,8.997332284,,"NA"
+75,"Marda Hotel Eportment",,"+251 911 514 756","solkit71@gmail.comw","https://www.mardahotelapartment.com","Kirkos","W2","Aday Ababa Stadium",2.85,,,38.76784468,8.999520818,,"no star level given; NA"
+85,"Mirakl Hotel",3,"+251 973 211 912","info@miracleaddis.com","https://miricleaddis.com","Kirkos","W2","Aday Ababa Stadium",3.04,,,38.76831226,8.99058976,,"NA"
+77,"Mosi Hotel",,"+251 911 248 921","mosyhotel@gmail.com",,"Kirkos","W2","Aday Ababa Stadium",3.02,,,38.76684883,8.995801902,,"no star level given; NA"
+88,"Nazra Hotel",,"+251 912 501 474","reservation@nazrahotel.com","https://www.nazrahotel.com","Kirkos","W2","Aday Ababa Stadium",3.15,,,38.76629904,8.993274668,,"no star level given; NA"
+90,"Tulip Olompiya Hotel",4,"+251 949 292 929","fom@tolipolympiahotel.com","https://www.tolipolympiahotel.com","Kirkos","W2","Aday Ababa Stadium",3.28,,,38.76576911,8.990974507,,"NA"
+87,"Zigzag Hotel",3,"+251 944 999 393","zigzaghotelandspa@gmail.com","https://www.zigzaghotelandspa.com","Kirkos","W2","Aday Ababa Stadium",3.2,,,38.76548995,8.994210448,,"NA"
+189,"Desaleny Hotel",2,"+251 911 897 722","info@desalegnhotel.com","https://www.desalegnhotel.com","Kirkos","W4","Merkato",4.48,,,38.751061,8.991416,,"NA"
+74,"Hera Addis Hotel",1,"+251 911 252 668","heraaddishotel@gmail.com","https://www.heraaddishotel.com","Kirkos","W4","Aday Ababa Stadium",4.54,,,38.75385599,8.990591785,,"NA"
+196,"Washngten Hotel",4,"+251 931 728 294","gm@washingtonaddis.com","https://www.washingtonaddis..com","Kirkos","W4","Merkato",4.48,,,38.751061,8.991416,,"NA"
+186,"Eleekeeb Hotel",3,"+251 904 777 766","info@alekebhotel.gmail.com",,"Kirkos","W5","Merkato",3.7,,,38.74355229,8.996803961,,"NA"
+185,"Elsalvatorhaa/yete/yeg/ma Kings Hotel",3,"+251 966 334 388","kings27au@gmail.com","https://www.kingshotelethiopia.com","Kirkos","W5","Merkato",3.49,,,38.73985428,8.998285821,,"NA"
+182,"Yuneen Hotel Epartment",,"+251 935 987 890","unionhotelapt@gmail.com","https://unionhotel.et","Kirkos","W5","Merkato",3.72,,,38.74403707,8.996707501,,"no star level given; NA"
+205,"Sheraton Addis Hotel",5,"+251 911 200 028","kifle.midksa@luxurycollection.com","https://mariot.com","Kirkos","W7","Adwa Museum",1.67,,"Adwa Museum",38.75998124,9.020462633,,
+210,"Efrodayt International Hotel",3,"+251 911 222 933","info@afroditeaddis.com","https://www.afroditeaddis.com","Kirkos","W8","Adwa Museum",2.87,,,38.76923976,9.013710925,,"NA"
+218,"Hilton Addis Ababa",5,"+251 911 208 883",,,"Kirkos","W8","Adwa Museum",2.11,,,38.76465224,9.018878023,,
+213,"Ilili International Hotel",5,"+251 911 205 900","info@ellilyhotel.com","https://www.ellilyhotel.com","Kirkos","W8","Adwa Museum",2.8,,,38.7691232,9.014475934,,"NA"
+208,"Interleegzheri Hotel",5,"+251 911 207 551",,"https://www.interluxury.com","Kirkos","W8","Adwa Museum",2.77,,,38.76977667,9.015457043,,"NA"
+216,"Jupiter Internashl Hotel",4,"+251 11 552 7333","info@jupiterinternationalhotell.com","https://www.jupiterinternationalhote.com","Kirkos","W8","Adwa Museum",2.54,,,38.76786016,9.016419698,,"NA"
+215,"Ngst Tawers Hotel Epartment",3,"+251 11 550 9770","info@nigisttowers.com","https://www.nigisttowers.com","Kirkos","W8","Adwa Museum",2.86,,,38.76926961,9.013902007,,"NA"
+207,"Radisson Blu Hotel",5,"+251 11 517 0400",,"https://www.radissonblu..com","Kirkos","W8","Adwa Museum",2.54,,,38.76779841,9.01637366,,"NA"
+212,"Ze Grand Palas Hotel",4,"+251 11 518 1616","reservation@grandpalaceaddis.com",,"Kirkos","W8","Aday Ababa Stadium",2.93,,,38.76901182,9.011826575,,"NA"
+245,"Mesfn Harer Hotel",,"+251 911 703 697",,,"Kolfe Keranio","W9","Merkato",3.09,,,38.71932,9.008817,,"no star level given; NA"
+258,"Haaleetaw Ha Hotel",,"+251 911 357 506",,,"Lemi Kura","W10","AAICC",0.87,"AAICC","AAICC",38.852795,9.016067,,"no star level given; NA"
+253,"Tesfu Molna Hotel",,"+251 911 098 830",,,"Lemi Kura","W10","AAICC",2.56,,,38.873345,9.018575,,"star level written in Amharic (unreadable); NA"
+252,"Destaw Hotel",,"+251 911 246 036",,,"Lemi Kura","W13","AAICC",1.41,,"AAICC",38.839968,9.030776,,"no star level given; NA"
+149,"Eeldad Addis Hotel Na Spa",,"+251 952 505 152","eldadaddishotel@gmail.com",,"Lemi Kura","W13","AAICC",1.22,,"AAICC",38.844955,9.033116,,"star level written in Amharic (unreadable); NA"
+146,"Eselefech Merga Hotel and Spa",3,"+251 11 668 0650","am@aselefechmeregahotel.com","https://www.aselefechmeregahotel.com","Lemi Kura","W13","AAICC",1.4,,"AAICC",38.840174,9.030884,,"NA"
+257,"Florish International Hotel",,"98000006",,,"Lemi Kura","W13","AAICC",0.88,"AAICC","AAICC",38.842796,9.021774,,"no star level given; NA"
+255,"Goldstar Hotel",,,,,"Lemi Kura","W13","AAICC",1.31,,"AAICC",38.838747,9.022256,,"no star level given; NA"
+256,"Seven Bi Hotel",,"+251 901 020 000",,,"Lemi Kura","W13","AAICC",0.88,"AAICC","AAICC",38.842635,9.023042,,"no star level given; NA"
+260,"Debliw Bi Internasnal Hotel",,"+251 912 105 545",,,"Lemi Kura","W3","AAICC",4.5,,,38.888985,9.009537,,"no star level given; NA"
+254,"Ozon Hotel",,"+251 911 471 199",,,"Lemi Kura","W3","AAICC",2.6,,,38.872636,9.015095,,"star level written in Amharic (unreadable); NA"
+259,"Seentmeeri Kidanmhret Hotel",,"+251 911 622 344",,,"Lemi Kura","W8","AAICC",1.07,,"AAICC",38.851163,9.013956,,"no star level given; NA"
+248,"Binaw Hotel",,"+251 913 050 572",,,"Lideta","W1","Merkato",2.21,,,38.729796,9.011476,,"no star level given; NA"
+246,"Eestkrim Hotel",,"+251 911 207 969","extream.hotel.et@gmail.com",,"Lideta","W7","Adwa Museum",0.78,"Adwa Museum","Adwa Museum, Merkato",38.748341,9.027905,,"star level written in Amharic (unreadable); NA"
+247,"Mena Hotel",,"9110036126",,,"Lideta","W8","Merkato",5.09,,,38.726332,8.985209,,"star level written in Amharic (unreadable); NA"
+251,"Ylma Hotel",,"+251 911 698 782",,,"Lideta","W8","Merkato",5.26,,,38.731032,8.982688,,"star level written in Amharic (unreadable); NA"
+249,"Hotel Di-efrika",,"+251 911 239 013","diafric1120@gmail.com",,"Lideta","W9","Merkato",1.9,,"Merkato",38.744793,9.014102,,"no star level given; NA"
+178,"Beela Eds Hotel",1,"+251 947 385 297",,,"Nefas Silk Lafto","W1","Merkato",8.89,,,38.716032,8.952352,,"NA"
+180,"Eelgel Hotel and Sepa",4,"+251 903 014 814","info@eleglehote.com","https://www.elegelhotelandspa.l.com","Nefas Silk Lafto","W2","Merkato",5.65,,,38.72208,8.981105,,"NA"
+183,"Beeleta Hotel Epartment",,"+251 926 100 976",,,"Nefas Silk Lafto","W9","Aday Ababa Stadium",5.53,,,38.765291,8.960267,,"no star level given; NA"
+179,"Heydeey Hotel",3,"+251 914 621 916","heydayhotel16@gmail.com","https://www.heydayhotel.l.com","Nefas Silk Lafto","W9","Aday Ababa Stadium",5.46,,,38.77009,8.958141,,"NA"
+145,"Beeliviw Hotel and Spa",4,"1166676700","hello@reallygreatsite.com",,"Yeka","W5","Chaka / Palace",1.84,,"Chaka / Palace",38.802976,9.021792,,"NA"
+151,"Garden Hils Hotel",4,"+251 904 945 555","gm@gardenhillshotel.com","???.gardenhillshotel.com (as given, not a link)","Yeka","W5","Chaka / Palace",1.57,,"Chaka / Palace",38.791815,9.028968,,"NA"
+140,"Debredamo Hotel",4,"+251 911 666 289","reservation@debredamohotel.com","https://www.deberedamohotel.com","Yeka","W7","Aday Ababa Stadium",1.78,,"Aday Ababa Stadium",38.785189,9.0154,,"NA"
+156,"Eksum Hotel",2,"+251 11 161 3916",,,"Yeka","W7","Aday Ababa Stadium",1.84,,"Aday Ababa Stadium",38.784099,9.015274,,"NA"
+250,"Heyz Hotel",,"+251 961 355 555",,"https://www.haysaddishotel.com","Yeka","W7","Aday Ababa Stadium",2.22,,,38.781473,9.017655,,"no star level given; NA"
+157,"Holideey Hotel",,"+251 11 661 2627","holidayhoteladdis@gmail.com",,"Yeka","W7","Aday Ababa Stadium",1.96,,"Aday Ababa Stadium",38.781559,9.014593,,"star level written in Amharic (unreadable); NA"
+138,"Eeji Palas Hotel",1,"1166220463",,,"Yeka","W8","Aday Ababa Stadium",1.85,,"Aday Ababa Stadium",38.791406,9.018174,,"NA"
+137,"Efropolitan Hotel",,"+251 11 667 9301","hotelafropolitan@gmail.com",,"Yeka","W8","Aday Ababa Stadium",1.86,,"Aday Ababa Stadium",38.79013,9.018036,,"star level written in Amharic (unreadable); NA"
+148,"Hay Fild Hotel",,"+251 900 482 537","hailem707@gmail.com","https://www.highfieldhotel.com","Yeka","W8","Aday Ababa Stadium",2.05,,,38.794818,9.020128,,"star level written in Amharic (unreadable); NA"
+139,"Luvr Hotel",2,"+251 911 919 382","tbtcga@gmail.com",,"Yeka","W8","Chaka / Palace",2.27,,,38.78682,9.024945,,"NA"
+144,"Beerlot Hotel",3,"+251 925 090 124","berlottuehotel@gmail.com","https://www.berlottuehotel.com","Yeka","W9","Chaka / Palace",2.75,,,38.823287,9.024754,,"NA"
+158,"Dilayt Hotel",,"+251 911 215 154",,,"Yeka","W9","AAICC",2.29,,,38.83029,9.028288,,"no star level given; NA"
+143,"Erarat Hotel",3,"+251 911 002 477",,,"Yeka","W9","Chaka / Palace",2.34,,,38.819126,9.025356,,"NA"
+154,"Erchi Hotel",,"+251 911 220 793","yemihalu@yahoo.com",,"Yeka","W9","AAICC",2.76,,,38.825498,9.023984,,"no star level given; NA"
+147,"Haylee Grand Addis Ebeba Hotel",5,"+251 11 667 0000","reservationaadis@haileresorts.com","https://www.hailehotelsandresorts.com","Yeka","W9","Chaka / Palace",2.32,,,38.817634,9.023894,,"NA"
+153,"Jentl Hotel",,"+251 11 673 4206","gentlehoteladdis@gmail.com",,"Yeka","W9","Chaka / Palace",2.56,,,38.819939,9.023156,,"no star level given; NA"
+150,"Manrashwa Hotel",3,"+251 938 131 415",,"https://www.manrashiwahotel.com","Yeka","W9","Chaka / Palace",2.23,,,38.813573,9.021642,,"NA"
+152,"Opal Ston Hotl",,"+251 911 472 654",,,"Yeka","W9","Chaka / Palace",2.27,,,38.81358,9.02121,,"no star level given; NA"
+142,"Pasfik Hotel",,"+251 948 999 954","pacifichoteladdisababa@gmail.com","https://www.pacifichotel.com","Yeka","W9","Chaka / Palace",2.52,,,38.81955,9.023283,,"star level written in Amharic (unreadable); NA"
+235,"Shampiyon Hotel",,"+251 977 319 128",,,"Yeka","W9","AAICC",2.39,,,38.829124,9.026945,,"no star level given; NA"
+155,"Top Teen Hotel",3,"+251 11 646 0266","info@topotenhoteladdis.com","https://www.toptenhoteladdis.com","Yeka","W9","Chaka / Palace",3.02,,,38.821857,9.019141,,"NA"

@@ -1,127 +1,128 @@
 "level","zone","area_ha","mean_runoff_mm","mean_coefficient","runoff_million_m3"
-"woreda","Bole, woreda 11",2713,44.3,0.634,1228.68
-"woreda","Akaki Kality, woreda 02",1326,44.1,0.631,572.82
-"woreda","Akaki Kality, woreda 10",1278,43.7,0.625,572.07
-"woreda","Bole, woreda 10",2752,43.6,0.623,1218.27
-"woreda","Bole, woreda 12",2458,43.1,0.617,1085.48
-"woreda","Yeka, woreda 12",1471,42.8,0.613,645.2
-"woreda","Akaki Kality, woreda 09",2846,42.6,0.609,1216.07
-"woreda","Akaki Kality, woreda 04",1326,42.6,0.609,572.58
-"woreda","Arada, woreda 08",108,42.4,0.607,49.7
-"woreda","Nefas - Silk Lafto, woreda 01",2593,42.3,0.605,1067.79
-"woreda","Kolfe Keranyo, woreda 10",183,42.3,0.605,81.84
-"woreda","Akaki Kality, woreda 05",735,42.3,0.605,322.22
-"sub-city","Akaki Kaliti",12707,42.2,0.604,5416.75
-"sub-city","Bole",12764,42.2,0.603,5430.87
-"woreda","Kolfe Keranyo, woreda 02",618,42.1,0.602,259.28
-"woreda","Kolfe Keranyo, woreda 08",778,42.1,0.602,340.04
-"woreda","Yeka, woreda 13",1439,42,0.601,618.73
-"woreda","Lideta, woreda 06",31,41.9,0.599,15.01
-"woreda","Akaki Kality, woreda 07",780,41.8,0.598,336.02
-"woreda","Kolfe Keranyo, woreda 11",416,41.6,0.595,182.03
-"woreda","Akaki Kality, woreda 01",601,41.4,0.593,259.42
-"woreda","Akaki Kality, woreda 08",596,41.3,0.591,256.93
-"woreda","Kolfe Keranyo, woreda 03",1350,41.2,0.59,538.47
-"woreda","Akaki Kality, woreda 11",2310,41.3,0.59,970.8
-"woreda","Kolfe Keranyo, woreda 05",383,41.1,0.589,164.75
-"woreda","Kolfe Keranyo, woreda 09",253,41.2,0.589,112.28
-"woreda","Yeka, woreda 02",615,41.1,0.588,248.92
-"woreda","Bole, woreda 13",413,41.1,0.588,177.95
-"woreda","Lideta, woreda 01",274,40.8,0.584,117.6
-"sub-city","Nefas Silk",5833,40.6,0.581,2403.85
-"woreda","Yeka, woreda 04",108,40.5,0.58,47.84
-"woreda","Kolfe Keranyo, woreda 07",361,40.3,0.577,153.35
-"woreda","Kirkos, woreda 07",188,40.2,0.576,80.84
-"woreda","Gulele, woreda 02",190,40.3,0.576,81.99
-"woreda","Bole, woreda 09",656,40.3,0.576,273.52
-"woreda","Kolfe Keranyo, woreda 06",304,40.2,0.575,129.18
-"woreda","Kolfe Keranyo, woreda 14",222,40.1,0.574,96.37
-"woreda","Arada, woreda 09",100,40.1,0.574,43.25
-"sub-city","Kolfe Keranio",6541,39.9,0.572,2652.59
-"woreda","Akaki Kality, woreda 03",236,40,0.572,100.83
-"woreda","Nefas - Silk Lafto, woreda 04",108,39.9,0.571,47.99
-"woreda","Nefas - Silk Lafto, woreda 06",313,39.9,0.571,132.28
-"woreda","Nefas - Silk Lafto, woreda 10",189,39.8,0.57,80.34
-"woreda","Lideta, woreda 02",116,39.8,0.57,51.24
-"woreda","Gulele, woreda 04",75,39.8,0.57,32.59
-"woreda","Nefas - Silk Lafto, woreda 02",666,39.8,0.569,276.42
-"woreda","Kolfe Keranyo, woreda 13",301,39.8,0.569,126.55
-"sub-city","Lideta",1099,39.6,0.567,450.51
-"woreda","Nefas - Silk Lafto, woreda 11",709,39.6,0.567,291.59
-"woreda","Gulele, woreda 03",92,39.6,0.566,40.9
-"woreda","Kirkos, woreda 08",164,39.5,0.565,69.17
-"woreda","Lideta, woreda 07",49,39.4,0.564,21.59
-"woreda","Nefas - Silk Lafto, woreda 03",442,39.3,0.563,181.07
-"woreda","Nefas - Silk Lafto, woreda 07",176,39.4,0.563,75
-"woreda","Arada, woreda 01",150,39.4,0.563,64.35
-"woreda","Arada, woreda 06",91,39.3,0.563,39.06
-"woreda","Yeka, woreda 09",504,39.3,0.562,207
-"woreda","Kolfe Keranyo, woreda 01",311,39.2,0.561,129.84
-"sub-city","Yeka",8550,39.1,0.56,3380.78
-"woreda","Nefas - Silk Lafto, woreda 05",196,39.1,0.56,82.12
-"woreda","Lideta, woreda 10",99,39.2,0.56,41.8
-"woreda","Kirkos, woreda 11",71,39.2,0.56,30.86
-"woreda","Bole, woreda 06",242,39,0.558,99.33
-"woreda","Arada, woreda 03",66,38.9,0.557,27.89
-"woreda","Addis Ketema, woreda 10",125,38.9,0.556,53.38
-"woreda","Bole, woreda 08",386,38.9,0.556,155.61
-"sub-city","Arada",950,38.8,0.555,381.33
-"woreda","Addis Ketema, woreda 05",126,38.7,0.554,53.68
-"woreda","Akaki Kality, woreda 06",309,38.6,0.553,126.33
-"woreda","Nefas - Silk Lafto, woreda 08",106,38.6,0.552,44.3
-"woreda","Nefas - Silk Lafto, woreda 09",178,38.5,0.551,73.81
-"woreda","Kolfe Keranyo, woreda 04",308,38.5,0.551,126.68
-"woreda","Nefas - Silk Lafto, woreda 12",200,38.4,0.549,82.24
-"woreda","Addis Ketema, woreda 03",89,38.3,0.548,37.37
-"woreda","Bole, woreda 03",408,38.2,0.547,162.67
-"sub-city","Kirkos",1464,38.2,0.546,573.17
-"woreda","Kirkos, woreda 06",118,38.2,0.546,49.34
-"woreda","Bole, woreda 01",828,38.1,0.546,330.61
-"woreda","Lideta, woreda 09",84,38.1,0.545,35.81
-"woreda","Bole, woreda 04",194,38.1,0.545,80.59
-"woreda","Kirkos, woreda 03",132,38,0.544,54.47
-"woreda","Yeka, woreda 07",172,38,0.543,71.19
-"woreda","Addis Ketema, woreda 04",120,37.8,0.54,48.73
-"woreda","Yeka, woreda 10",1442,37.7,0.54,557.25
-"woreda","Kolfe Keranyo, woreda 12",71,37.7,0.539,29.13
-"woreda","Arada, woreda 07",132,37.7,0.539,53.39
-"woreda","Lideta, woreda 04",88,37.6,0.538,36.73
-"woreda","Bole, woreda 05",153,37.6,0.538,61.21
-"woreda","Bole, woreda 07",350,37.6,0.538,138.11
-"woreda","Kirkos, woreda 01",139,37.5,0.537,57.7
-"woreda","Lideta, woreda 08",76,37.5,0.536,30.9
-"woreda","Bole, woreda 02",117,37.5,0.536,47.91
-"woreda","Gulele, woreda 09",197,37.4,0.535,78.6
-"woreda","Arada, woreda 05",95,37.4,0.535,38.9
-"woreda","Arada, woreda 10",40,37.4,0.535,17.18
-"woreda","Yeka, woreda 06",101,37.3,0.534,41.83
-"woreda","Kirkos, woreda 02",195,37.3,0.534,78.5
-"woreda","Bole, woreda 14",180,37.3,0.534,72.05
-"woreda","Kirkos, woreda 09",105,37.2,0.533,42.02
-"sub-city","Addis Ketema",739,37.2,0.532,285.35
-"woreda","Yeka, woreda 01",394,37.2,0.532,154.42
-"woreda","Kirkos, woreda 05",122,37.1,0.531,49.23
-"woreda","Arada, woreda 04",111,36.9,0.528,44.06
-"woreda","Kirkos, woreda 04",162,36.8,0.527,63.91
-"woreda","Yeka, woreda 11",787,36.8,0.526,300.38
-"woreda","Lideta, woreda 03",58,36.8,0.526,24.14
-"woreda","Addis Ketema, woreda 06",62,36.7,0.525,25.56
-"woreda","Addis Ketema, woreda 01",77,36.7,0.524,31.2
-"woreda","Yeka, woreda 08",148,36.6,0.524,57.8
-"woreda","Addis Ketema, woreda 09",78,36.5,0.523,31.2
-"woreda","Arada, woreda 02",58,36.6,0.523,24.14
-"woreda","Addis Ketema, woreda 07",49,36.5,0.522,20.79
-"woreda","Kirkos, woreda 10",68,36.5,0.522,27.15
-"woreda","Addis Ketema, woreda 02",38,36.5,0.521,15.23
-"woreda","Lideta, woreda 05",44,36.4,0.521,17.95
-"woreda","Addis Ketema, woreda 08",100,36.4,0.52,39.23
-"woreda","Gulele, woreda 05",137,36.2,0.518,54.65
-"woreda","Yeka, woreda 03",350,33.6,0.481,124.86
-"woreda","Yeka, woreda 05",681,33.5,0.479,236.24
-"woreda","Gulele, woreda 08",312,33,0.473,110.46
-"sub-city","Gulale",3145,31.4,0.449,1004.19
-"woreda","Gulele, woreda 07",471,30.3,0.434,150.16
-"woreda","Kolfe Keranyo, woreda 15",492,29.3,0.419,149.55
-"woreda","Gulele, woreda 01",760,29,0.414,227.75
-"woreda","Gulele, woreda 10",535,28.6,0.409,158.7
-"woreda","Gulele, woreda 06",349,27.6,0.395,103.05
+"woreda","Lemi Kura, woreda W5",675,45.5,0.65,315.35
+"woreda","Lemi Kura, woreda W14",914,45.1,0.645,423.45
+"woreda","Lemi Kura, woreda W6",1638,44.5,0.637,746.06
+"woreda","Bole, woreda W11",1066,44,0.629,485.54
+"woreda","Lemi Kura, woreda W4",789,44,0.629,357.89
+"woreda","Bole, woreda W12",2109,43.6,0.623,942.49
+"sub-city","Lemi Kura",7861,43,0.616,3428.62
+"woreda","Lemi Kura, woreda W2",783,43,0.615,347.76
+"woreda","Akaki Kality, woreda W1",678,42.8,0.613,301.16
+"woreda","Kolfe Keranio, woreda W11",203,42.7,0.611,92.38
+"woreda","Akaki Kality, woreda W2",237,42.5,0.609,105.84
+"woreda","Kolfe Keranio, woreda W2",470,42.5,0.608,208.54
+"woreda","Akaki Kality, woreda W5",698,42.2,0.604,305.17
+"woreda","Akaki Kality, woreda W9",1907,42.3,0.604,824.61
+"woreda","Lemi Kura, woreda W3",892,42.1,0.602,385.61
+"woreda","Akaki Kality, woreda W4",664,42,0.6,289.79
+"sub-city","Akaki Kality",6644,41.8,0.598,2812.14
+"woreda","Akaki Kality, woreda W7",837,41.7,0.596,358.96
+"woreda","Nefas Silk Lafto, woreda W14",754,41.7,0.596,323.04
+"woreda","Kolfe Keranio, woreda W7",389,41.6,0.595,164.96
+"woreda","Kolfe Keranio, woreda W5",357,41.6,0.595,155.62
+"woreda","Akaki Kality, woreda W8",576,41.4,0.592,248.56
+"woreda","Kolfe Keranio, woreda W8",190,41.4,0.592,85.08
+"woreda","Lideta, woreda W1",259,41.4,0.592,112.42
+"woreda","Arada, woreda W8",94,41.3,0.59,42.82
+"sub-city","Bole",6384,41.2,0.589,2665.66
+"woreda","Kolfe Keranio, woreda W6",305,41.1,0.588,132.48
+"woreda","Arada, woreda W9",141,41,0.587,62.98
+"woreda","Kolfe Keranio, woreda W10",227,41,0.586,97.8
+"woreda","Lemi Kura, woreda W13",734,41,0.586,310.08
+"woreda","Nefas Silk Lafto, woreda W1",810,41,0.586,343.8
+"woreda","Kolfe Keranio, woreda W9",211,40.8,0.584,92.78
+"sub-city","Kolfe Keranio",3460,40.8,0.583,1432.22
+"woreda","Gulele, woreda W2",190,40.8,0.583,82.9
+"woreda","Bole, woreda W13",379,40.8,0.583,162.29
+"woreda","Kirkos, woreda W7",138,40.7,0.583,60.92
+"woreda","Addis Ketema, woreda W14",216,40.7,0.582,94.82
+"woreda","Akaki Kality, woreda W13",323,40.7,0.582,137.19
+"woreda","Lemi Kura, woreda W10",396,40.6,0.581,166.95
+"woreda","Yeka, woreda W2",627,40.6,0.581,241.2
+"woreda","Nefas Silk Lafto, woreda W2",261,40.4,0.578,112.27
+"woreda","Gulele, woreda W4",158,40.3,0.577,68.11
+"woreda","Akaki Kality, woreda W3",344,40.2,0.576,146.92
+"woreda","Lemi Kura, woreda W9",654,40.3,0.576,272.54
+"woreda","Nefas Silk Lafto, woreda W6",312,40.3,0.576,133.4
+"woreda","Nefas Silk Lafto, woreda W11",505,40.1,0.574,210.85
+"sub-city","Nefas Silk Lafto",4234,40.1,0.573,1725.88
+"woreda","Arada, woreda W6",134,40,0.573,58.08
+"woreda","Lideta, woreda W2",116,40,0.572,50.79
+"woreda","Lideta, woreda W4",108,40,0.572,48.05
+"woreda","Yeka, woreda W12",532,40,0.572,220.66
+"woreda","Addis Ketema, woreda W13",202,39.8,0.57,86.95
+"woreda","Addis Ketema, woreda W10",125,39.9,0.57,54.74
+"woreda","Kolfe Keranio, woreda W1",311,39.8,0.57,132.42
+"woreda","Nefas Silk Lafto, woreda W8",113,39.7,0.568,49.04
+"woreda","Lideta, woreda W5",89,39.6,0.567,38.33
+"woreda","Nefas Silk Lafto, woreda W13",355,39.6,0.567,150.1
+"woreda","Arada, woreda W1",145,39.4,0.564,61.28
+"woreda","Yeka, woreda W9",518,39.3,0.563,213.08
+"woreda","Yeka, woreda W4",83,39.3,0.563,36.19
+"woreda","Bole, woreda W1",1216,39.3,0.562,492.69
+"woreda","Kirkos, woreda W1",163,39.3,0.562,68.84
+"woreda","Kirkos, woreda W8",170,39.2,0.561,70.77
+"sub-city","Lideta",1501,39.1,0.56,605.46
+"woreda","Bole, woreda W6",242,39.2,0.56,99.4
+"woreda","Kolfe Keranio, woreda W3",485,39.1,0.56,198.93
+"sub-city","Arada",993,39.1,0.559,400.15
+"woreda","Akaki Kality, woreda W6",381,39.1,0.559,156.8
+"woreda","Lemi Kura, woreda W8",386,39.1,0.559,156.55
+"woreda","Nefas Silk Lafto, woreda W7",177,39,0.558,74.25
+"woreda","Addis Ketema, woreda W11",128,38.9,0.557,53.15
+"woreda","Nefas Silk Lafto, woreda W10",189,38.9,0.557,78.44
+"woreda","Nefas Silk Lafto, woreda W12",415,38.9,0.557,170.55
+"woreda","Arada, woreda W5",120,38.9,0.556,51.24
+"woreda","Kolfe Keranio, woreda W4",311,38.8,0.556,128.17
+"woreda","Gulele, woreda W3",110,38.7,0.554,46.59
+"woreda","Kirkos, woreda W3",153,38.7,0.554,64.84
+"woreda","Lideta, woreda W8",293,38.7,0.554,119.17
+"woreda","Nefas Silk Lafto, woreda W5",197,38.7,0.554,81.61
+"woreda","Lideta, woreda W6",177,38.6,0.552,73.89
+"woreda","Addis Ketema, woreda W5",117,38.5,0.551,49.53
+"sub-city","Addis Ketema",1607,38.4,0.549,634.05
+"sub-city","Kirkos",1476,38.2,0.547,576.89
+"woreda","Addis Ketema, woreda W12",197,38.2,0.547,80.95
+"woreda","Lideta, woreda W7",121,38.2,0.546,51.21
+"woreda","Lideta, woreda W10",112,38.2,0.546,46.06
+"woreda","Yeka, woreda W7",145,38.1,0.545,60.36
+"woreda","Bole, woreda W4",275,38,0.544,109.78
+"woreda","Arada, woreda W7",111,37.9,0.543,45.38
+"woreda","Nefas Silk Lafto, woreda W9",147,37.9,0.542,59.72
+"woreda","Arada, woreda W2",138,37.8,0.541,56.02
+"woreda","Bole, woreda W7",350,37.8,0.541,138.85
+"woreda","Kirkos, woreda W5",177,37.8,0.541,71.21
+"woreda","Kirkos, woreda W11",114,37.8,0.541,46.19
+"woreda","Yeka, woreda W10",1435,37.8,0.541,555.87
+"woreda","Yeka, woreda W6",122,37.8,0.541,50.07
+"woreda","Addis Ketema, woreda W4",122,37.7,0.54,49.89
+"woreda","Bole, woreda W3",252,37.7,0.54,100.61
+"sub-city","Yeka",5582,37.5,0.537,2101.45
+"woreda","Bole, woreda W14",179,37.5,0.536,72.2
+"woreda","Gulele, woreda W9",198,37.4,0.535,78.61
+"woreda","Kirkos, woreda W10",123,37.4,0.535,48.75
+"woreda","Lideta, woreda W3",110,37.2,0.533,43.95
+"woreda","Addis Ketema, woreda W3",126,37.2,0.532,50.84
+"woreda","Bole, woreda W5",198,37.2,0.532,77.62
+"woreda","Bole, woreda W2",118,37.2,0.532,47.62
+"woreda","Lideta, woreda W9",116,37.2,0.532,46.28
+"woreda","Kirkos, woreda W9",102,37,0.53,40.4
+"woreda","Addis Ketema, woreda W6",109,36.9,0.528,44.05
+"woreda","Addis Ketema, woreda W1",77,36.8,0.527,31.16
+"woreda","Arada, woreda W4",110,36.8,0.527,43.76
+"woreda","Kirkos, woreda W4",163,36.9,0.527,63.18
+"woreda","Yeka, woreda W11",628,36.8,0.527,241.05
+"woreda","Yeka, woreda W1",384,36.6,0.524,148.41
+"woreda","Addis Ketema, woreda W9",89,36.5,0.523,35.02
+"woreda","Kirkos, woreda W2",174,36.5,0.523,67.82
+"woreda","Yeka, woreda W8",146,36.6,0.523,56.67
+"woreda","Addis Ketema, woreda W8",99,36.2,0.518,39.24
+"woreda","Yeka, woreda W5",613,33.8,0.483,215.11
+"woreda","Yeka, woreda W3",350,33.6,0.48,124.65
+"woreda","Gulele, woreda W8",313,32.6,0.466,108.99
+"sub-city","Gulele",3540,30.9,0.442,1107.92
+"woreda","Gulele, woreda W7",475,30.6,0.438,151.77
+"woreda","Gulele, woreda W10",534,28.5,0.407,156.75
+"woreda","Gulele, woreda W1",705,28.3,0.405,206.62
+"woreda","Gulele, woreda W6",382,27.9,0.399,111.78
+"woreda","Gulele, woreda W5",475,27.6,0.395,133.95

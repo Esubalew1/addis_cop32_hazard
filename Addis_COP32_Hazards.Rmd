@@ -116,14 +116,23 @@ source("run_all.R")
 ## 1.3 The six sites
 
 ```{r sites}
-tab("site_register.csv", "The six priority sites. Positions marked PROVISIONAL or Medium confidence are the ones to confirm with AAFIRMC.")
+tab("site_register.csv", "The six priority sites. Every outline, and the 1 km buffer around it, comes from your own 6_LOCATIONS file (6_LOCATIONS.json / 6_LocationsP.shp).")
 ```
+
+The six outlines are not guessed: `6_LOCATIONS.shp` in your ArcGIS project supplies them, and the
+buffer is 1 km measured out from each outline, not from the centre, so a large site gets a
+correspondingly large buffer. Two of your outlines are much bigger than the earlier digitised
+versions, and the tables show that: Chaka covers the whole project area (647 ha) and its 1 km
+buffer comes to 19.8 km², Merkato is 228 ha and its buffer 11.5 km², while AAICC is 19.5 ha and
+its buffer 5.1 km². If you would rather measure 1 km from the centre of each site, set
+`Sys.setenv(COP32_BUFFER_FROM = "centroid")` before running — every table then follows the
+circles instead of the outlines.
 
 | Code | Site | Buffer | Why it matters for COP32 |
 |---|---|---|---|
 | AAICC | Addis Africa International Convention Center | 1 km | main venue candidate |
 | ADWA | Adwa Memorial Museum | 1 km | heads of state programme |
-| AIU | Medemer University of AI | 1 km | digital twin and AI programme (position provisional) |
+| AIU | Medemer University of AI (drawn as ICT Park) | 1 km | digital twin and AI programme; your file draws it at ICT Park, Bole |
 | STADIUM | Aday Ababa Sports Complex | 1 km | cultural and sports events |
 | CHAKA | Chaka / New Palace Project | 1 km | state functions |
 | MERKATO | Merkato area | 1 km | largest market in the region, fire history |
@@ -152,8 +161,8 @@ d <- data.frame(
              "FABDEM V1-2, University of Bristol, 30 m", "ISRIC SoilGrids 2.0",
              "Agza 2026, Hydrology 14(1), Table 2", "NOAA GHCN-Daily, Addis Ababa Bole",
              "VIIRS through NASA FIRMS, 2022-25",
-             "Addis Ababa City Administration, through HDX (or your three shapefiles)",
-             "OpenStreetMap (or your three shapefiles)", "Supplied by the user, 195 rows"),
+             "Your own AA_Woreda_Boundary layer (116 woredas)",
+             "Your own Addis_Ababa and AA_subcities layers (1 city, 11 sub-cities)", "Supplied by the user, 195 rows"),
   Licence = c("owner's terms", "ODbL", "CC BY 4.0 / ODbL", "CC BY 4.0", "public domain",
               "CC BY 4.0; Copernicus", "Copernicus", "CC BY 4.0", "Copernicus", "CC BY 4.0",
               "see OpenAQ", "CC BY-NC-SA 4.0, non-commercial", "CC BY 4.0", "CC BY 4.0",
@@ -167,25 +176,35 @@ theme that every script uses.
 
 # 3. Administrative boundaries (city, sub-city, woreda)
 
-The maps use three boundary levels with a fixed visual hierarchy: **city weight 5, sub-city
-weight 3, woreda weight 1.5**, in cool colours (dark navy, blue, cyan) with a white casing, so
-the hierarchy reads over satellite imagery as well as over a plain background.
+The maps use your own three boundary levels with a fixed visual hierarchy: **city weight 3,
+sub-city weight 2, woreda weight 1**, in cool colours (dark navy, blue, cyan). The city and
+sub-city lines get a thin white casing so they still read over satellite imagery; the woreda
+line is a single thin cyan line, because a casing at that width made the city unreadable.
+The same three weights are used on paper and on the interactive map, from `LWD_ADMIN` in
+`R/00_setup.R`.
 
-`R/12_admin_boundaries.R` reads **your own shapefiles** if they are there, and falls back to the
-open sources if they are not:
+`R/12_admin_boundaries.R` reads your own layers first, then your shapefiles if they are on the
+disk, and only falls back to open data if neither is there:
 
 ```{r admin-config, eval=FALSE}
-## Option A: your folder (Windows path, as you sent it)
-Sys.setenv(COP32_BOUNDARY_DIR = "C:/Users/HP/Desktop/COP 32/Boundary")
-source("R/12_admin_boundaries.R")
-## Option B: edit BND_DIR at the top of R/12_admin_boundaries.R
-## The three files must be named Addis_Ababa_city.shp, Subcity.shp and Woreda.shp
+## Option A, what this project uses: the GeoJSON exports of your layers
+##   data/raw/boundary/city.geojson       from  Addis_Ababa_cityP.json
+##   data/raw/boundary/subcity.geojson    from  AA_subcitiesP.json      (11 sub-cities, field Layer)
+##   data/raw/boundary/woreda.geojson     from  AA_Woreda_BoundaryP.json (116, fields Subcity, Woreda, Subcity_1)
+## Option B: your shapefiles, anywhere under the COP 32 folder
+Sys.setenv(COP32_ROOT = "C:/Users/HP/Desktop/COP 32"); source("R/12_admin_boundaries.R")
+## The script looks for Addis_Ababa(.shp), AA_subcities(.shp) or Subcity(.shp),
+## AA_Woreda_Boundary(.shp) or Woreda(.shp), in any sub-folder.
 ```
 
-The script does not assume column names. It looks for the usual spellings (`name`, `subcity`,
-`sub_city`, `woreda`, `woreda_name`), and if it finds none it uses the longest text column and
-reports what it chose. It writes `data/processed/admin.gpkg` with three layers, `city`,
-`subcity` and `woreda`, and `tables/admin_sources.csv` records which source was used.
+Your metadata files say the layers come from an ArcGIS 10.8 project: `Addis_Ababa` in WGS 1984
+UTM 37N, `AA_subcities` in **Adindan** UTM 37N, and the woreda layer from the same September 2022
+campaign. The code records that, reads a missing `.prj` from the coordinate values, and exposes
+`SHIFT_E` / `SHIFT_N` in `R/12_admin_boundaries.R` for a manual datum nudge if a level ever looks
+displaced against the imagery. Sub-city names are standardised on the way in (NifasSilk Lafto →
+Nefas Silk Lafto, Gullele → Gulele, Kolfe Keraniyo → Kolfe Keranio) so joins with the woreda file
+and the hotel list match. `data/processed/admin.gpkg` holds the three layers and
+`tables/admin_sources.csv` records the source, the counts and the line weights.
 
 ```{r admin-check}
 tab("admin_sources.csv", "Boundary levels, unit counts, source and the line weight used on every map.")
@@ -199,11 +218,11 @@ showmap("38_admin_boundaries.png")
 ## what the script does, in short
 al <- function(l) st_read("data/processed/admin.gpkg", layer = l, quiet = TRUE) |> st_transform(32637)
 city <- al("city"); sub <- al("subcity"); wor <- al("woreda")
-## line weights: 5 for the city, 3 for sub-cities, 1.5 for woredas
+## line weights: 3 for the city, 2 for sub-cities, 1 for woredas (LWD_ADMIN in 00_setup.R)
 ggplot() +
-  geom_sf(data = wor,  fill = NA, colour = "#00C8E0", linewidth = 1.5 / 2.845) +
-  geom_sf(data = sub,  fill = NA, colour = "#1565C0", linewidth = 3   / 2.845) +
-  geom_sf(data = city, fill = NA, colour = "#0A2A6B", linewidth = 5   / 2.845)
+  geom_sf(data = wor,  fill = NA, colour = "#00ACC1", linewidth = lwd_mm("woreda")) +
+  geom_sf(data = sub,  fill = NA, colour = "#1565C0", linewidth = lwd_mm("subcity")) +
+  geom_sf(data = city, fill = NA, colour = "#0A2A6B", linewidth = lwd_mm("city"))
 ```
 
 On the interactive map these three layers each have their own **on/off switch** under

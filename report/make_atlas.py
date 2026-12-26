@@ -2,7 +2,7 @@
 import glob,io,os,re,pymupdf
 from PIL import Image
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); m=sorted(glob.glob(R+'/maps/*.png')); n=lambda p:int(os.path.basename(p)[:2])
-order=[23,30,1,31,*range(2,9),32,9,10,11,33,12,13,34,14,15,16,35,17,18,19,29,25,26,27,28,20,22,24,21]
+order=[23,30,1,31,*range(2,9),32,9,10,11,33,12,13,34,14,15,16,35,17,18,19,29,25,26,27,28,20,22,24,21,36,37,38,41,42,39,40]
 files=[p for k in order for p in m if n(p)==k]; assert sorted(files)==m,set(m)-set(files)
 d=pymupdf.open(); toc=[]
 for f in files:

@@ -1,4 +1,4 @@
 "level","units","area_km2","source","folder","line_width_on_map"
-"city",1,538.3,"OpenStreetMap and Addis Ababa City Administration (via HDX)","open data, already downloaded",5
-"sub-city",10,538.5,"OpenStreetMap and Addis Ababa City Administration (via HDX)","open data, already downloaded",3
-"woreda",116,520.1,"OpenStreetMap and Addis Ababa City Administration (via HDX)","open data, already downloaded",1.5
+"city",1,433.1,"your own boundary layers (Addis_Ababa_city, AA_subcities, AA_Woreda_Boundary)","open data, already downloaded",3
+"sub-city",11,433.2,"your own boundary layers (Addis_Ababa_city, AA_subcities, AA_Woreda_Boundary)","open data, already downloaded",2
+"woreda",116,433,"your own boundary layers (Addis_Ababa_city, AA_subcities, AA_Woreda_Boundary)","open data, already downloaded",1

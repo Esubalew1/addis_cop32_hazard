@@ -29,12 +29,27 @@ R code, data, tables and maps for the SSGI / AAFDRMC concept note, plus flood, w
 | **Flood (added on request)**: hazard, depth, six sites | **25**, 26, 27 | site_flood, flood_city_exposure, flood_by_subcity | 09 |
 | Flood: rain and season, checks | 28 | flood_design_rain, flood_rain_season, flood_model_runs, flood_check, flood_reported_places | 09 |
 | **Data and methodology of every analysis** | **30** (overall), 31 traffic, 32 access, 33 fire, 34 heat, 35 air, 29 flood | report sections 2 to 10 | 11 |
-| **City, sub-city and woreda boundaries** (weights 5 / 3 / 1.5) | **38** | admin_sources | 12 |
+| **City, sub-city and woreda boundaries** (weights 3 / 2 / 1, 11 sub-cities, 116 woredas) | **38** | admin_sources | 12 |
 | **Urban storm water runoff** (share of the storm that runs off, volumes) | **41**, 42 | runoff_city, runoff_by_zone, site_runoff | 14 |
 | **Flood vulnerability hotspots** (index and Getis-Ord Gi\*) | **39**, 40 | flood_vulnerability_woredas, flood_vulnerability_top_cells, site_flood_vulnerability, flood_vulnerability_check | 14 |
 | **Hotels for COP32 guests, woreda boundaries** | **36**, 37 | hotels_clean, hotels_by_subcity, hotels_by_site, hotels_data_checks | 13 |
 | **The whole process, step by step with explanation** | `Addis_COP32_Hazards.Rmd` | all | all |
 | **Interactive map of all results** (`Addis_COP32_Interactive_Map.html`) | all layers | all site tables | 15, `web/template.html` |
+
+## Your own data in this build
+Your files drive the geometry; nothing is guessed on top of them.
+
+| Your file | Used for | Effect |
+|---|---|---|
+| `6_LocationsP.shp` / `6_LOCATIONS.json` | the six COP32 outlines and the 1 km buffer cut from each | site areas 19.5, 5.8, 193, 71, 647 and 228 ha; AI University is drawn as ICT Park; every site table follows your outlines |
+| `Addis_Ababa.shp` / `Addis_Ababa_cityP.json` | the city boundary | 433 km² |
+| `AA_subcities.shp` / `AA_subcitiesP.json` | 11 sub-cities | one more than the open fallback, because Lemi Kura is separate in your file |
+| `AA_Woreda_Boundary.shp` / `AA_Woreda_BoundaryP.json` | 116 woredas, codes W1-Wn | every woreda table, and the woreda lookup for each hotel |
+
+The ArcGIS metadata says `Addis_Ababa` is in WGS 1984 UTM 37N and `AA_subcities` in **Adindan**
+UTM 37N; the reader uses that, and `SHIFT_E` / `SHIFT_N` in `R/12_admin_boundaries.R` are there if a
+level ever needs a datum nudge. Buffers are 1 km measured out from each site outline — set
+`COP32_BUFFER_FROM="centroid"` for a 1 km circle around each centre instead.
 
 ## Interactive map
 Download `Addis_COP32_Interactive_Map.html` and open it in any modern browser while online, or run `python3 web/serve.py` and open `http://localhost:8080`. File previewers that block internet access show only the offline maps.
@@ -43,7 +58,7 @@ Download `Addis_COP32_Interactive_Map.html` and open it in any modern browser wh
 - **Offline base maps (6):** Light, Dark, Streets, Satellite, Satellite + roads, Terrain. Built into the file from OpenStreetMap, a Sentinel-2 image of 29 October 2026 (10 m) and the Copernicus DEM.
 - **Before publishing:** the Google layers use Google's public tile address without a key. Google's terms allow its tiles only through its official APIs, and the address can be blocked at any time. For a public or official website, get a Google Maps Platform key and use the Map Tiles API, or remove the Google layers (`ON` list in `web/template.html`). OpenStreetMap, OpenTopoMap and Esri also have usage terms for busy sites.
 
-- **Administrative boundaries:** city, sub-city and woreda, each with its own on/off switch, drawn with line weights 5, 3 and 1.5 in dark navy, blue and cyan over a white casing so the hierarchy reads on satellite imagery. The script reads your own `Addis_Ababa_city.shp`, `Subcity.shp` and `Woreda.shp` when they are on the disk, and falls back to open data when they are not (see `R/12_admin_boundaries.R`).
+- **Administrative boundaries:** city, sub-city and woreda from your own layers, each with its own on/off switch, drawn with line weights **3, 2 and 1** in dark navy, blue and cyan (thin white casing on the first two only, so the woreda level stays legible). `R/12_admin_boundaries.R` reads the GeoJSON exports in `data/raw/boundary/`, then your shapefiles anywhere under the COP 32 folder, and only then open data.
 - **Storm water and vulnerability:** runoff share and runoff depth for the 25-year storm, the flood vulnerability index, and the vulnerability hotspot hexagons that pass the Getis-Ord test. The site cards add runoff volume, deepest water and the vulnerability index for each buffer.
 - **Finding things:** a search box finds any hotel or site by name and jumps to it, and **Reset view** and **Clear layers** buttons undo a mess quickly.
 - **Hotels and boundaries:** 194 hotels for guests (purple, larger dot = more stars), each opening its name, star level, phone, email, website, sub-city, woreda, nearest site and straight-line distance. Filter by star level and sub-city. The 116 woreda boundaries can be switched on and off, and the woreda of any clicked point is named in the panel. The 1 km buffer and the site footprint each have their own on/off switch under **Sites**.
@@ -87,7 +102,7 @@ AAFDRMC flood-prone location list with coordinates; drain and culvert records; f
 |---|---|---|---|
 | Crashes | Supplied by user; 22,741 records | Owner's terms | crashes_clean.gpkg |
 | Hotels for guests | Supplied by user; 195 rows, 194 with coordinates | Owner's terms | hotels.gpkg |
-| City, sub-city and woreda boundaries | Your `Addis_Ababa_city.shp`, `Subcity.shp`, `Woreda.shp` when present; otherwise OpenStreetMap and HDX | ODbL / public domain | admin.gpkg |
+| City, sub-city and woreda boundaries | Your own `Addis_Ababa`, `AA_subcities` and `AA_Woreda_Boundary` layers (ArcGIS export, WGS84); otherwise OpenStreetMap and HDX | your own / ODbL / public domain | admin.gpkg |
 | Woreda boundaries, 116 units, fallback | Addis Ababa City Administration, published through HDX (data.humdata.org/dataset/ethiopia-addis-ababa-subcities-and-woredas), from the Ministry of Agriculture geoserver | Public domain (CC0) | woredas.gpkg |
 | Roads, facilities, boundaries, water, light rail | OpenStreetMap, Dec 2026 | ODbL | roads, facilities, boundaries, water .gpkg |
 | Buildings | Google Open Buildings v3 (confidence 0.664 or more) | CC BY 4.0 / ODbL | buildings.gpkg (site buffers), buildings_100m.tif (city) |
