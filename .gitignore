@@ -1,0 +1,29 @@
+# ---- heavy build outputs: rebuilt by run_all.R, not stored in git --------------
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.zip
+*.pdf
+*.docx
+*.html
+maps/*.png
+web/leaflet-1.9.4.js
+web/leaflet-1.9.4.css
+
+# ---- R and OS noise -----------------------------------------------------------
+.Rproj.user/
+.Rhistory
+.RData
+.Rapp.history
+*.Rcheck/
+.Ruserdata
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.aux.xml
+
+# To publish the maps, the HTML map, the Word report and the atlas as well,
+# delete the matching lines above and commit again. Each is under GitHub's
+# 100 MB file limit; the packaged .zip is not, so keep it out of git.

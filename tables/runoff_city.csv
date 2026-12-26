@@ -1,0 +1,4 @@
+"storm","return_period_y","rain_6h_mm","mean_runoff_mm","runoff_coefficient","runoff_million_m3"
+"rp5",5,54.1,25.8,0.297,13921.35
+"rp25",25,69.9,40.3,0.36,21800.65
+"rp100",100,82.9,52.6,0.396,28440.78

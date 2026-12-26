@@ -1,0 +1,26 @@
+"rank","subcity","roads","crashes","ksi","fatal","pedestrian","largest_stack","note","lon","lat"
+1,"Adis Ketema","Old Ambo Road",192,6,2,15,184,"Over half at one identical point: verify geocoding",38.69337,9.06572
+2,"Bole","Ring Road / BL_03_785 Av",185,8,0,8,180,"Over half at one identical point: verify geocoding",38.79994,9.00239
+3,"Nifas Silk Lafto","German Square / Guinea-Bissau street",114,2,0,6,5,"",38.73298,8.96456
+4,"Bole","Ring Road / Rwanda Street",101,7,2,6,37,"",38.77491,8.98073
+5,"Kirkos","Menelik II Avenue / Jomo Kenyatta Avenue",91,1,0,3,23,"",38.76274,9.01093
+6,"Lemi Kura","Yerer Goro to Jackros Road",89,10,2,8,50,"Over half at one identical point: verify geocoding",38.8299,8.99094
+7,"Nifas Silk Lafto","",84,8,2,17,5,"",38.71171,8.96021
+8,"Nifas Silk Lafto","NL_12_4201 Av / NL_12_3097 St.",84,10,1,12,7,"",38.74522,8.93585
+9,"Nifas Silk Lafto","Ring Road",78,3,1,5,5,"",38.72215,8.96894
+10,"Bole","Cameroon Street",78,5,1,6,45,"Over half at one identical point: verify geocoding",38.78845,8.99599
+11,"Kirkos","Dej Beyene Merid Street / Gofa Mazoria to Mebrathail",76,8,0,10,15,"",38.75033,8.9848
+12,"Lideta","Ras Mekonnen Avenue / Chad Street",75,4,1,1,20,"",38.74455,9.01043
+13,"Lemi Kura","20m / 30 meter",75,4,0,1,47,"Over half at one identical point: verify geocoding",38.85638,9.00978
+14,"Bole","Ghana Street / Mike Leyland Street",73,5,0,5,33,"",38.78013,9.00385
+15,"Lideta","Karl Square / Seychelles Street",70,1,0,0,11,"",38.73074,8.99761
+16,"Arada","John Melly Street getasew / Eden Street",70,12,0,9,12,"",38.75231,9.0359
+17,"Bole","Ring Road / Adwa Square",70,4,0,2,3,"",38.80169,9.01925
+18,"Kirkos","Haile Gebresellasie Avenue / Jomo Kenyatta Avenue",63,2,0,1,18,"",38.77473,9.01102
+19,"AkakiKality","Ring Road",62,4,0,6,11,"",38.76914,8.94493
+20,"Kirkos","Ras Mekonnen Avenue / Gambia Street",61,2,0,2,38,"Over half at one identical point: verify geocoding",38.7531,9.01175
+21,"Lideta","Smuts Av / Ring Road",60,11,2,6,20,"",38.72137,9.01172
+22,"Arada","Tewodros Square / Colsen Street",60,3,0,3,6,"",38.75175,9.02706
+23,"Nifas Silk Lafto","Debre Zeit Road",59,5,0,7,3,"",38.76391,8.95761
+24,"Gulele","Tunisia Av. / Gulele _07_1423 Street",58,3,2,3,11,"",38.73774,9.05928
+25,"Kirkos","Africa Avenue / Bole Road / Olympia square",58,2,0,2,38,"Over half at one identical point: verify geocoding",38.76816,9.00427

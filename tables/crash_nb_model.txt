@@ -1,0 +1,31 @@
+
+Call:
+MASS::glm.nb(formula = obs ~ log(total) + I(trunk/total) + I(primary/total) + 
+    I(secondary/total) + junctions + dist_c, data = st_drop_geometry(S), 
+    init.theta = 0.3769536549, link = log)
+
+Coefficients:
+                    Estimate Std. Error z value             Pr(>|z|)    
+(Intercept)        -4.001208   0.267754 -14.944 < 0.0000000000000002 ***
+log(total)          0.908287   0.046578  19.500 < 0.0000000000000002 ***
+I(trunk/total)      1.065970   0.114025   9.349 < 0.0000000000000002 ***
+I(primary/total)    1.508993   0.081755  18.458 < 0.0000000000000002 ***
+I(secondary/total)  0.372821   0.096908   3.847             0.000119 ***
+junctions           0.288869   0.049743   5.807        0.00000000635 ***
+dist_c             -0.122405   0.006912 -17.710 < 0.0000000000000002 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for Negative Binomial(0.377) family taken to be 1)
+
+    Null deviance: 5473.7  on 3922  degrees of freedom
+Residual deviance: 3640.9  on 3916  degrees of freedom
+AIC: 16914
+
+Number of Fisher Scoring iterations: 1
+
+
+              Theta:  0.3770 
+          Std. Err.:  0.0120 
+
+ 2 x log-likelihood:  -16898.4570 

@@ -1,0 +1,7 @@
+"code","elevation_m","lst_median_c","lst_minus_city_c","pct_over_3c_hotter","tree_pct","ndvi","few_trees_and_hot_pct_of_built","utci_sun_median_10_16h","utci_sun_p95","utci_shade_median","pct_10_16h_moderate_heat_sun","pct_10_16h_strong_heat_sun","utci_dawn_median"
+"AAICC",2396,33.9,0,2,4,0.23,46,26.6,30.7,17.4,59,0,7.1
+"ADWA",2456,35.6,1.8,21,8.9,0.19,71,26.2,30.3,16.9,52,0,6.7
+"AIU",2229,34.2,0.3,13,1.6,0.35,68,27.7,31.6,18.7,75,3,8.3
+"STADIUM",2340,35.2,1.3,6,2.4,0.16,75,27,31,17.9,65,1,7.5
+"CHAKA",2619,30,-3.9,1,42.9,0.45,31,25.1,29.4,15.7,38,0,5.6
+"MERKATO",2440,36.8,2.9,46,3.2,0.14,89,26.3,30.4,17.1,54,0,6.8

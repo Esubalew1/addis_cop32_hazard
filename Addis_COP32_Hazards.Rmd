@@ -1,0 +1,631 @@
+---
+title: "Multi-hazard assessment for six COP32 priority sites, Addis Ababa"
+subtitle: "Methods, data and code, step by step. SSGI / AAFDRMC concept note, with flood added on request."
+author: "Prepared for the Social Studies and Gender Institute and the Addis Ababa Fire and Disaster Risk Management Commission"
+date: "`r format(Sys.Date(), '%d %B %Y')`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    toc_depth: 3
+    number_sections: false
+    code_folding: show
+    theme: flatly
+  word_document:
+    toc: true
+    fig_caption: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE, fig.align = "center",
+                      fig.width = 9, fig.height = 7, dpi = 110, cache = FALSE)
+options(knitr.kable.NA = "", scipen = 999)
+
+## ---------------------------------------------------------------------------
+## Two ways to use this document
+##   1. Read it: every step explains the data, the method and the check, and
+##      prints the tables and maps that the pipeline has already produced.
+##   2. Run it: set RUN <- TRUE below and knit. The numbered scripts in R/ then
+##      run in order (about 7 minutes, or about 45 minutes if the flood model
+##      has to be recalculated) and everything in this document is rebuilt.
+## ---------------------------------------------------------------------------
+RUN <- FALSE          # <-- change to TRUE to re-run the whole analysis
+
+setwd_here <- function() {                     # knit from the project folder
+  if (!file.exists("run_all.R") && file.exists("../run_all.R")) setwd("..")
+}
+setwd_here()
+
+TAB <- "tables"; MAPS <- "maps"; PRO <- "data/processed"; RAW <- "data/raw"
+
+## libraries the document needs to show results; missing ones are skipped politely
+need <- c("sf", "terra", "ggplot2", "dplyr", "knitr")
+for (p in need) if (!requireNamespace(p, quietly = TRUE)) message("missing package: ", p)
+suppressPackageStartupMessages({library(sf); library(terra); library(ggplot2); library(dplyr)})
+sf_use_s2(FALSE)
+
+has  <- function(f) file.exists(file.path(TAB,  f))
+fig  <- function(f) file.exists(file.path(MAPS, f))
+knit_ok <- requireNamespace("knitr", quietly = TRUE)
+pretty <- function(x, caption = NULL) {
+  if (knit_ok) print(knitr::kable(x, caption = caption, row.names = FALSE)) else print(x)
+}
+showmap <- function(f) {
+  if (!fig(f)) { cat("\n*(map not built yet: ", f, ")*\n"); return(invisible(NULL)) }
+  if (knit_ok) knitr::include_graphics(file.path(MAPS, f)) else cat("\n[", f, "]\n")
+}
+tab  <- function(x, caption = NULL, digits = 2) {
+  if (is.character(x)) { if (!has(x)) return(invisible(NULL)); x <- read.csv(file.path(TAB, x)) }
+  x[] <- lapply(x, function(v) if (is.numeric(v)) round(v, digits) else v)
+  pretty(x, caption)
+}
+```
+
+# 1. What this document is, and what it produces
+
+This is the working record of a **site-level multi-hazard assessment** for six priority
+locations in Addis Ababa, written for the COP32 concept note, and extended with flood and
+urban storm water drainage at the request of the user. It is one R Markdown file that
+
+* documents **the data used** and **the method applied** for *every* hazard, not only flood;
+* prints the **results tables** the analysis produces;
+* shows the **maps** the analysis produces;
+* can **re-run the whole pipeline**, script by script, from the same folder.
+
+The six sites and their buffers are in `tables/site_register.csv`. Hazards are mapped one at a
+time and are **never added into a single opaque score**; the 5 × 5 matrices are
+likelihood × consequence, kept separate for each hazard.
+
+The products are:
+
+| Product | File |
+|---|---|
+| 52 analysis maps | `maps/01_*.png` to `maps/42_*.png` |
+| Report, editable | `Addis_COP32_Hazard_Report.docx` |
+| Atlas, all maps | `Addis_COP32_Hazard_Atlas.pdf` |
+| Interactive map of every result | `Addis_COP32_Interactive_Map.html` |
+| Tables used in the report | `tables/*.csv` |
+| Processed spatial data | `data/processed/*.gpkg`, `*.tif` |
+| Code, one script per step | `R/00_setup.R` … `R/15_interactive_map.R` |
+
+## 1.1 Requirements
+
+| Software | Version used | Note |
+|---|---|---|
+| R | 4.5.0 | any 4.3+ should do |
+| Packages | sf, terra, dplyr, ggplot2, tidyr, tibble, Rcpp, jsonlite, png, scales, patchwork, ggrepel, comf, igraph | install automatically |
+| C++ compiler | gcc / Rtools / Xcode | only for the 2D flood model, `R/flood2d.cpp` |
+| Python | 3.11+ with python-docx, Pillow, pymupdf | only to rebuild the Word report and the atlas |
+| Memory | 2 GB is enough | scripts run one R session per step to stay inside it |
+| Disk | about 1.5 GB | the building file alone streams 1.6 GB once |
+
+## 1.2 How to run everything
+
+```{r run-all, eval=FALSE}
+source("run_all.R")      # runs R/00 … R/15, one fresh R session per script
+```
+
+`run_all.R` runs the scripts in order and stops if one fails. To run one step by hand, use the
+same command the study used, for example `source("R/03_crash.R")`. Every script starts with a
+header that states its data, its method and its outputs.
+
+```{r run-guard, eval = RUN, include = FALSE}
+source("run_all.R")
+```
+
+## 1.3 The six sites
+
+```{r sites}
+tab("site_register.csv", "The six priority sites. Positions marked PROVISIONAL or Medium confidence are the ones to confirm with AAFIRMC.")
+```
+
+| Code | Site | Buffer | Why it matters for COP32 |
+|---|---|---|---|
+| AAICC | Addis Africa International Convention Center | 1 km | main venue candidate |
+| ADWA | Adwa Memorial Museum | 1 km | heads of state programme |
+| AIU | Medemer University of AI | 1 km | digital twin and AI programme (position provisional) |
+| STADIUM | Aday Ababa Sports Complex | 1 km | cultural and sports events |
+| CHAKA | Chaka / New Palace Project | 1 km | state functions |
+| MERKATO | Merkato area | 1 km | largest market in the region, fire history |
+
+# 2. Data used, and where each file comes from
+
+Everything below is either open data or supplied by the user. Licences matter for publication:
+FABDEM, used for the flood ground surface, is **non-commercial only**, and that restriction
+carries through to every flood layer built from it. Google tiles on the web map are not an
+official API; see section 15.
+
+```{r data-table, results = "asis"}
+d <- data.frame(
+  Data = c("Crashes", "Roads, facilities, boundaries, water, light rail", "Buildings",
+           "Population", "Surface temperature", "Land cover and NDVI", "Elevation",
+           "Weather (UTCI inputs)", "NO2", "PM2.5 surface", "PM2.5 monitor",
+           "Ground height for flood", "Soil texture", "Yearly highest daily rain",
+           "Daily rain gauge", "Fire hot spots", "Woreda boundaries",
+           "City and sub-city boundaries", "Hotels for guests"),
+  Source = c("Supplied by the user, 22,741 records", "OpenStreetMap, December 2026",
+             "Google Open Buildings v3, confidence 0.664 or more", "WorldPop 2025, 100 m",
+             "Landsat 8/9 Collection 2 Level 2, USGS, via Planetary Computer",
+             "ESA WorldCover 2021; Sentinel-2, 29 October 2026", "Copernicus DEM GLO-30",
+             "ERA5 through Open-Meteo, November 2021-2025", "Sentinel-5P OFFL, November 2022-25",
+             "ACAG V6.GL.02.02, 2022", "OpenAQ station 9714, November 2021-25",
+             "FABDEM V1-2, University of Bristol, 30 m", "ISRIC SoilGrids 2.0",
+             "Agza 2026, Hydrology 14(1), Table 2", "NOAA GHCN-Daily, Addis Ababa Bole",
+             "VIIRS through NASA FIRMS, 2022-25",
+             "Addis Ababa City Administration, through HDX (or your three shapefiles)",
+             "OpenStreetMap (or your three shapefiles)", "Supplied by the user, 195 rows"),
+  Licence = c("owner's terms", "ODbL", "CC BY 4.0 / ODbL", "CC BY 4.0", "public domain",
+              "CC BY 4.0; Copernicus", "Copernicus", "CC BY 4.0", "Copernicus", "CC BY 4.0",
+              "see OpenAQ", "CC BY-NC-SA 4.0, non-commercial", "CC BY 4.0", "CC BY 4.0",
+              "public domain", "open", "public domain (CC0)", "ODbL", "owner's terms"))
+pretty(d, "Data used, source and licence.")
+```
+
+All raster work is in **EPSG:32637**, UTM zone 37N, metres, so that a 1 km buffer is a
+kilometre and not a degree. `R/00_setup.R` holds the sites, the buffers, the colours and the map
+theme that every script uses.
+
+# 3. Administrative boundaries (city, sub-city, woreda)
+
+The maps use three boundary levels with a fixed visual hierarchy: **city weight 5, sub-city
+weight 3, woreda weight 1.5**, in cool colours (dark navy, blue, cyan) with a white casing, so
+the hierarchy reads over satellite imagery as well as over a plain background.
+
+`R/12_admin_boundaries.R` reads **your own shapefiles** if they are there, and falls back to the
+open sources if they are not:
+
+```{r admin-config, eval=FALSE}
+## Option A: your folder (Windows path, as you sent it)
+Sys.setenv(COP32_BOUNDARY_DIR = "C:/Users/HP/Desktop/COP 32/Boundary")
+source("R/12_admin_boundaries.R")
+## Option B: edit BND_DIR at the top of R/12_admin_boundaries.R
+## The three files must be named Addis_Ababa_city.shp, Subcity.shp and Woreda.shp
+```
+
+The script does not assume column names. It looks for the usual spellings (`name`, `subcity`,
+`sub_city`, `woreda`, `woreda_name`), and if it finds none it uses the longest text column and
+reports what it chose. It writes `data/processed/admin.gpkg` with three layers, `city`,
+`subcity` and `woreda`, and `tables/admin_sources.csv` records which source was used.
+
+```{r admin-check}
+tab("admin_sources.csv", "Boundary levels, unit counts, source and the line weight used on every map.")
+```
+
+```{r admin-map, fig.cap = "The three boundary levels drawn with the weights used throughout."}
+showmap("38_admin_boundaries.png")
+```
+
+```{r admin-layers, eval = FALSE}
+## what the script does, in short
+al <- function(l) st_read("data/processed/admin.gpkg", layer = l, quiet = TRUE) |> st_transform(32637)
+city <- al("city"); sub <- al("subcity"); wor <- al("woreda")
+## line weights: 5 for the city, 3 for sub-cities, 1.5 for woredas
+ggplot() +
+  geom_sf(data = wor,  fill = NA, colour = "#00C8E0", linewidth = 1.5 / 2.845) +
+  geom_sf(data = sub,  fill = NA, colour = "#1565C0", linewidth = 3   / 2.845) +
+  geom_sf(data = city, fill = NA, colour = "#0A2A6B", linewidth = 5   / 2.845)
+```
+
+On the interactive map these three layers each have their own **on/off switch** under
+"Background layers", so the user can show the city alone, the city and sub-cities, or all three.
+
+# 4. Traffic crashes: the accident map
+
+## 4.1 Data
+
+Police crash records for one Ethiopian year, 11 September 2022 to 10 September 2023:
+22,741 records with 164 fatal and 1,348 serious crashes. There are no traffic counts, so the
+work reports **crash frequency, never crash rates per vehicle**, and a hotspot is a place where
+crashes concentrate, **not** an inference about causes.
+
+```{r crash-quality}
+tab("crash_data_quality.csv", "What the crash file contains, and what is missing.")
+```
+
+## 4.2 Method
+
+1. **Clean and deduplicate.** Nine exact duplicates are kept, because the file does not say
+   whether they are recording errors; they are flagged instead.
+2. **Pattern: kernel density.** A 350 m Gaussian kernel turns the crash points into a surface
+   of crashes per km² per year (map 03).
+3. **Significance: Getis-Ord Gi\*** on 300 m hexagons, with 999 permutations and false-discovery
+   control. Only clusters that pass the test are called hotspots (map 04).
+4. **Hazard: Empirical Bayes.** Each 200 m road cell gets its own count blended with what a
+   negative-binomial model expects for that road class, length, junction count and distance from
+   the centre. Classes are fixed: under 1, 1-3, 3-8, 8-20, over 20 crashes a year (map 05).
+5. **Severity.** Fatal and serious crashes only (KSI) are mapped separately, because Kirkos
+   codes 79% of its crashes "Slight" against 4% elsewhere.
+
+```{r crash-stats}
+tab("crash_spatial_statistics.csv", "Spatial statistics. Moran's I on the crash counts, and the negative-binomial fit.")
+```
+
+```{r crash-maps, fig.cap = "Left: the traffic accident map. Right: the crash hazard map on the road network."}
+showmap("02_crash_points_severity.png")
+showmap("05_crash_hazard_map_roads.png")
+```
+
+```{r crash-code, eval = FALSE}
+## the spatial test, in short (script 03)
+x <- st_read("data/processed/crash_hotspots_gi.gpkg")
+sum(x$gi_all == "Hot spot 99%")                       # hexagons that pass at 99%
+moran <- ape::Moran.I(counts, listw)                  # global clustering, not shown
+```
+
+**What the numbers say.** 183 of 2,550 hexagons hold 29.0% of all crashes. Pedestrians are 8.0%
+of the records but **73.9% of the killed or seriously hurt**. Moran's I is 0.193 for all crashes
+and 0.196 for KSI. The top two junctions share one coordinate with more than 20 records, which
+suggests landmark geocoding rather than a true junction peak; they are flagged in
+`tables/top25_junction_hotspots.csv`.
+
+# 5. Access and congestion (a separate product from crashes)
+
+Crashes say where collisions happen; access says how hard it is to reach a place. They are
+modelled and reported apart.
+
+1. About 90,000 trips are sampled from the population surface and routed over the OpenStreetMap
+   road graph, at midday and at peak.
+2. Modelled trips per lane give a **pressure index** per road, ranked by length (map 09).
+3. **Emergency access** is modelled driving time to the nearest fire station and to a hospital,
+   anchored on one field study (Megenagna to CMC: 22.6 km/h midday, 10.6 km/h peak). Times for
+   AAICC, the AI University, the stadium and Chaka are **upper limits**, because two of the ten
+   known fire stations are not mapped (maps 10, 11).
+4. **Inter-site routes** give the fastest and an alternative route between every pair of sites,
+   with modelled daytime and peak times (map 10).
+
+```{r access}
+tab("site_access.csv", "Access figures per site: population within reach, fire-engine time, hospital time, pressure.")
+tab("intersite_routes.csv", "Fastest and alternative routes between the six sites (modelled).")
+```
+
+```{r access-map, fig.cap = "Access bottlenecks and modelled emergency driving time."}
+showmap("09_access_bottlenecks.png")
+showmap("11_emergency_access.png")
+```
+
+# 6. Fire
+
+No georeferenced fire-incident record is openly available for Addis Ababa, so fire is a
+**screening** of where a fire is likely to start, to spread and to be hard to reach, not a
+record of fires. The screen is built from five inputs and equal weights:
+
+1. built cover (Google Open Buildings),
+2. number of small structures, which spread fire easily,
+3. residents per hectare (WorldPop),
+4. fuel stations, markets and industrial land (OpenStreetMap, WorldCover),
+5. distance to the nearest main road, for response.
+
+The weights are tested: 500 random weight sets are drawn, and the median stability of the top
+fifth of cells is 86% (worst 5% of draws: 56%), which is reported rather than hidden.
+VIIRS detections 2022-25 (174 after dropping low confidence) are used only as a plausibility
+check, because they are city-scale.
+
+```{r fire}
+tab("site_fire.csv", "Fire screening results per site, with the inputs that drive them.")
+tab("fire_weight_sensitivity.csv", "How stable the ranking is under random re-weighting.")
+```
+
+```{r fire-map, fig.cap = "Fire-risk screening: ignition and spread, and difficulty of response."}
+showmap("12_fire_risk_screening.png")
+showmap("13_fire_assets_six_sites.png")
+```
+
+# 7. Heat and thermal comfort
+
+Two different things, reported separately, as the concept note requires:
+
+1. **Surface temperature** from Landsat 8/9 (18 November-season scenes, 2022-26), given as an
+   anomaly against the city median, because a roof at 45 °C is not the air a person breathes.
+2. **Thermal comfort** as UTCI from ERA5 (November 2021-25), with wind floored at 0.5 m/s,
+   because the reanalysis cell is too coarse for a street.
+
+The shade gap adds the trees and greenery that a built-up cell does not have. Air temperature is
+one value for the whole city: **one weather cell serves all six sites**, so the UTCI map cannot
+rank sites against each other.
+
+```{r heat}
+tab("site_heat.csv", "Surface temperature anomaly, shade gap and UTCI per site.")
+```
+
+```{r heat-maps, fig.cap = "Surface heat, the shade gap, and thermal comfort."}
+showmap("14_heat_surface_and_shade.png")
+showmap("15_thermal_comfort_utci.png")
+showmap("16_heat_six_sites.png")
+```
+
+# 8. Air quality
+
+1. **NO2** from Sentinel-5P, November average 2022-25. Cells are about 2 km, so this **cannot
+   rank streets or venues**; it ranks the districts the sites sit in.
+2. **PM2.5** from the ACAG satellite product, 2022 annual mean. It reads higher than the ground
+   monitor (25 against 17 µg/m³ at the same place), so it is used for pattern, not for exposure.
+3. **Ground truth**: OpenAQ station 9714. November 2022 is **excluded because all 720 values are
+   negative**, which is a sensor fault, not clean air. November means: 17.9 (2021), 14.3 (2023),
+   17.0 (2024), 20.7 µg/m³ (2025).
+4. **Monitor layout**: one roadside and one upwind background position per site, so that AAFDRMC
+   can measure the COP32 fortnight itself (map 19).
+
+```{r air}
+tab("site_air.csv", "NO2, PM2.5 and the near-road indicator per site.")
+tab("air_monitor_november.csv", "The reference monitor month by month, with the excluded month flagged.")
+```
+
+```{r air-map, fig.cap = "NO2, PM2.5, and the proposed monitor positions."}
+showmap("17_air_no2_pm25.png")
+showmap("18_air_pm25_monitor.png")
+showmap("19_air_monitor_layout.png")
+```
+
+# 9. Crowd and pedestrian exposure (Priority 2)
+
+Residents per hectare, gathering places (markets, stadium, universities) and the density of
+serious pedestrian crashes. **No delegate numbers are allocated to sites**: the note forbids it
+and no data supports it. The layer says where people already are, not how many guests will come.
+
+```{r crowd, fig.cap = "Crowd and pedestrian exposure."}
+showmap("20_crowd_pedestrian_exposure.png")
+```
+
+# 10. Flood: design rain, 2D model, exposure
+
+The concept note excludes flood; it is added here at the user's request, and every number below
+carries the caveat in section 10.4.
+
+## 10.1 Design rain
+
+Yearly maximum daily rain at the Addis Ababa Observatory, 1980-2018 (39 values) is fitted with a
+Gumbel distribution, the best of the fits tested. Shorter durations follow the Ethiopian Roads
+Authority relation $R_t = \frac{t(b+24)^n}{24(b+t)^n} R_{24}$ with $b = 0.3$, $n = 0.935$, and
+areal reduction follows Keers and Westcott (1977), 70% of point depth outside the city.
+
+```{r flood-rain}
+tab("flood_design_rain.csv", "Design rain depth for 1, 6 and 24 hours, with the 90% bootstrap band.")
+```
+
+## 10.2 Runoff and the 2D flow model
+
+1. **Curve numbers** (SCS, USDA TR-55) come from land cover and hydrologic soil group, with the
+   built-up share of each cell taken from Google Open Buildings.
+2. **Drains**: 8.6 mm/h in built-up areas and 1.8 mm/h elsewhere, **halved** because half of the
+   drains are assumed blocked. That is a documented assumption, not a measurement.
+3. **Terrain**: FABDEM 30 m, with flow steered onto mapped rivers. The catchment is the Akaki
+   catchment, 1,458 km², delineated automatically.
+4. **Flow**: `R/flood2d.cpp` solves the inertial shallow-water equations (Bates et al. 2010) on
+   the 30 m grid, four-neighbour routing, for each design storm. The set-up follows Carr et al.
+   (2024), who tested rain-on-grid modelling in the same catchment.
+5. **Exposure**: buildings and residents inside each flooded depth class.
+
+```{r flood-model}
+tab("flood_model_runs.csv", "Model runs, peaks at the Akaki outlet, and the run time. The uniform-rain case is kept as a test.")
+tab("flood_city_exposure.csv", "Buildings and residents exposed, by return period.")
+tab("flood_by_subcity.csv", "Share of each sub-city that the model floods.")
+```
+
+```{r flood-maps, fig.cap = "Flood hazard class, modelled depth, and flood inside each site buffer."}
+showmap("25_flood_hazard_map.png")
+showmap("26_flood_depth_5y_100y.png")
+showmap("27_flood_six_sites.png")
+```
+
+## 10.3 The check, and what it means
+
+```{r flood-check}
+tab("flood_check.csv", "Test against 18 flood places named in news reports.")
+tab("flood_reported_places.csv", "The places, with source and whether the model floods within 300 m.")
+```
+
+The model floods within 300 m of 9 of the 18 reported places (50%), against 38% of random
+main-road points. That difference could be chance ($p = 0.42$). The map is therefore a guide to
+**where to inspect**, and it is **not proof of safety anywhere it is blank**.
+
+## 10.4 Limits that matter for flood
+
+* No street drains, surveyed channels, walls or bridge decks are represented; only a uniform
+  drain abstraction.
+* Rain outside the city was cut to 70% after a first run gave river peaks above the published
+  ones (1,119 m³/s against 635-925). That makes the peaks **not an independent test**.
+* The final 100-year peak at Akaki is 991 m³/s, still a little above both published values
+  (635 and 925).
+* The flood hazard is a June-September hazard. It does not describe 8-19 November 2027.
+
+# 11. Urban storm water runoff
+
+**What this adds.** Flood depth answers "where does water stand". Runoff answers "how much of the
+storm leaves the ground it fell on, and where does that water come from". For a COP32 venue,
+that is the question of drainage capacity, of the water that arrives from streets above the site,
+and of which sub-city or woreda has to be asked to clear its drains.
+
+## 11.1 Method
+
+1. **Curve number per 30 m cell**: WorldCover land cover × hydrologic soil group (from
+   SoilGrids texture, clay and sand) gives a base CN from the USDA TR-55 table used in the flood
+   model.
+2. **Impervious adjustment**: the built-over share $f$ of the cell (Google Open Buildings) raises
+   the base CN toward a paved value:
+   $$CN = CN_b + 0.85\, f\,(98 - CN_b)$$
+3. **Storm rainfall** $P$ is the 6-hour depth for the 5, 25 and 100 year storms from section 10.1.
+4. **Drain abstraction**: $P_n = \max(0,\,P - D\,t)$ with $D = 8.6$ mm/h in built-up and
+   1.8 mm/h elsewhere, halved for blocked drains, over $t = 6$ h.
+5. **SCS runoff**:
+   $$Q = \frac{(P_n - 0.2S)^2}{P_n + 0.8S},\quad S = \frac{25400}{CN} - 254$$
+   with $Q = 0$ when $P_n \le 0.2S$. The **runoff coefficient** is $C = Q/P$.
+6. **Volumes** are summed per cell area for the city, every sub-city, every woreda and every site
+   buffer.
+
+## 11.2 Results
+
+```{r runoff-city}
+tab("runoff_city.csv", "Rain, mean runoff depth, runoff coefficient and total volume, city-wide, by return period.")
+```
+
+The city-wide runoff coefficient rises from **0.30** for the 5-year storm to **0.36** for the
+25-year and **0.40** for the 100-year storm: about 22 million m³ of runoff from the 25-year
+storm alone, over the 52,000 hectares inside the city boundary.
+
+```{r runoff-sites}
+tab("site_runoff.csv", "Runoff and flood depth inside each 1 km buffer, 25-year storm.")
+```
+
+The AI University buffer is the wettest of the six: 64% of the 25-year storm runs off, the
+deepest modelled water is 2.34 m and 7.7% of the buffer is flooded to 0.2 m.
+
+```{r runoff-woreda-table}
+z <- read.csv(file.path(TAB, "runoff_by_zone.csv"))
+pretty(head(z[z$level == "woreda", c("zone", "area_ha", "mean_coefficient", "runoff_million_m3")], 12),
+       "The twelve woredas with the highest runoff coefficient, and their runoff volume for the 25-year storm.")
+```
+
+```{r runoff-maps, fig.cap = "Runoff: where the storm runs off, and which woredas carry the most."}
+showmap("41_storm_runoff.png")
+showmap("42_runoff_by_woreda.png")
+```
+
+```{r runoff-code, eval = FALSE}
+## the calculation, in short (script 14)
+cn  <- lk[cbind(landcover_class, hydrologic_soil_group)]          # USDA TR-55
+cn  <- pmin(98, cn + (98 - cn) * 0.85 * built_share)              # impervious adjustment
+S   <- 25400 / cn - 254
+Pn  <- ifelse(drain * 6 < P, P - drain * 6, 0)                    # 8.6 / 1.8 mm/h, halved
+Q   <- ifelse(Pn > 0.2 * S, (Pn - 0.2 * S)^2 / (Pn + 0.8 * S), 0) # SCS curve number
+```
+
+# 12. Flood vulnerability hotspots
+
+## 12.1 Why a separate product
+
+Flood depth alone says where water stands. Vulnerability says **where that water meets people and
+buildings**, which is what an emergency plan needs to order its work. The index is deliberately
+simple and transparent.
+
+## 12.2 Method
+
+At 100 m resolution:
+
+* **Hazard** $H = \min(d_{25}, 1.5)/1.5$, where $d_{25}$ is the modelled 25-year flood depth.
+* **Exposure** $E = 0.5\,\min(\rho, 400)/400 + 0.5\,\min(f, 1)$, the residents per hectare $\rho$
+  (WorldPop 2025) blended equally with the built-over share $f$.
+* **Index** $V = 100\,H\,E$, a 0-100 screening index.
+* **Hotspot test**: Getis-Ord Gi\* on the index, 300 m hexagons, false discovery rate controlled
+  at $q = 0.1$. Significance uses the normal approximation to Gi\*, which is what ArcGIS Hot Spot
+  Analysis does; with 7,173 hexagons a 999-permutation test cannot reach the false-discovery
+  threshold at all. The permutation result is kept as a check.
+
+```{r vuln-check}
+tab("flood_vulnerability_check.csv", "The hotspot test, and the permutation check of the significance decisions.")
+```
+
+283 of 7,173 hexagons are hotspots, 0 are cold spots, and the analytic and permutation methods
+agree on the significant / not significant decision in **95%** of the 400 hexagons that were
+checked. This is a single-hazard index: it is not a risk score, and it is **not** added to the
+multi-hazard scores of section 13.
+
+```{r vuln-woreda}
+tab("flood_vulnerability_woredas.csv", "Woredas with the most cells in the top 200 of the vulnerability index.")
+tab("site_flood_vulnerability.csv", "The index inside each site buffer.")
+```
+
+```{r vuln-maps, fig.cap = "The vulnerability index and its statistically tested hotspots."}
+showmap("39_flood_vulnerability.png")
+showmap("40_flood_vulnerability_hotspots.png")
+```
+
+# 13. Risk summary: 5 × 5 matrices, never one number
+
+Each site gets a likelihood $L$ (1-5) and a consequence $C$ (1-5) for each hazard, from the rules
+in `tables/risk_matrix_rules.csv`, and the score is $L \times C$ (1-25). Bands: Low 1-4,
+Moderate 5-9, High 10-16, Extreme 17-25. **Hazards are never summed**, because a fire and a
+flood need different preparation.
+
+```{r risk}
+tab("risk_matrix_scores.csv", "Likelihood, consequence and score for every site and hazard, with the basis of each judgement.")
+tab("risk_matrix_rules.csv", "The rules that turn each hazard map into a likelihood and a consequence.")
+```
+
+```{r risk-map, fig.cap = "Multi-hazard summary and one 5 x 5 matrix per site.", out.width = "100%"}
+showmap("23_multi_hazard_summary.png")
+showmap("22_risk_matrices_six_sites.png")
+showmap("24_factsheet_1_AAICC.png")
+```
+
+# 14. Hotels for COP32 guests
+
+The hotel list supplied by the user (195 rows) is cleaned, placed on the woreda boundaries and
+joined to the six sites. Two things to know:
+
+* **The file has lost its Amharic.** Every Amharic character was replaced by "?" when the file was
+  saved, so the owner, place-name and sub-city columns cannot be read. Sub-city and woreda are
+  therefore taken from the boundary file; 39 star levels written in Amharic are marked
+  "not readable".
+* **Distances are straight-line** from the site centre, not driving distances, and the file has no
+  room or bed counts, so it cannot say how many guests a hotel can take.
+
+```{r hotels}
+tab("hotels_data_checks.csv", "What the hotel file contains, and what is missing or unreadable.")
+tab("hotels_by_subcity.csv", "Hotels by sub-city and star level.")
+tab("hotels_by_site.csv", "How many hotels sit within 1, 2 and 5 km of each site.")
+```
+
+```{r hotels-map, fig.cap = "Hotels and the woreda boundaries."}
+showmap("36_hotels_woreda.png")
+showmap("37_hotels_by_subcity.png")
+```
+
+# 15. The interactive map
+
+`Addis_COP32_Interactive_Map.html` is one self-contained file (about 10 MB) holding every layer,
+every table behind the popups, Leaflet itself and two sets of base maps.
+
+**Base maps.** Twelve online maps (Google Satellite, Hybrid, Streets, Terrain; OpenStreetMap;
+OpenTopoMap; Esri Satellite, Hybrid, Topographic, Streets, Light grey, Dark grey) and six maps
+built into the file (Light, Dark, Streets, Satellite, Satellite + roads, Terrain) for use with no
+internet. The page starts on Google Satellite when it can reach it, and falls back to the built-in
+map when it cannot.
+
+**Layers.** All hazards, their filters, the six sites with their 1 km buffers and footprints
+(each with an on/off switch), the three administrative levels with their on/off switches and
+fixed line weights, the hotels with full details on click and a search box, and the two new flood
+products (runoff and vulnerability) with their hotspot hexagons.
+
+**Publishing.** The Google layers use Google's public tile address without a key. Google's terms
+allow its tiles only through its official APIs, and the address can be stopped at any time. Before
+an official release, either get a Google Maps Platform key and use the Map Tiles API, or remove the
+four Google layers from the `ON` list in `web/template.html`.
+
+```{r map-code, eval = FALSE}
+## rebuild the map after any change to the results
+source("R/15_interactive_map.R")
+## or serve it live, which is the only way online tiles load from a browser preview
+system("python3 web/serve.py 8080")     # then open http://localhost:8080
+```
+
+# 16. Rebuilding the report, the atlas and the package
+
+```{r rebuild, eval = FALSE}
+source("run_all.R")
+system("python3 report/make_docx.py")   # Word report; run twice if page numbers change
+system("bash ~/.cache/render.sh")       # optional: PDF and page sheets
+system("python3 report/make_atlas.py")  # atlas of all maps
+```
+
+# 17. What is missing, and what to ask AAFDRMC for
+
+| Missing | Why it matters | Who has it |
+|---|---|---|
+| Official boundaries and gates of the six sites | all buffers and all site-level results | SSGI, city administration |
+| Fire incident log with coordinates | replaces the fire screening with a record | AAFDRMC |
+| Fire station and hydrant positions (10 stations, hydrants unknown) | turns upper-limit response times into real ones | AAFDRMC |
+| Flood-prone location list with coordinates, drain and culvert records | tests and improves the flood and runoff maps | AAFDRMC |
+| Two or more further years of crashes; traffic counts or probe speeds | rates, trends, and a real congestion measure | police, city transport |
+| On-site heat and PM2.5 readings for November | the satellite products are city-scale only | AAEPA, AAU |
+| The hotel list again as CSV UTF-8, with rooms, beds, hall capacity and star grades | the Amharic columns and capacity are needed for planning | the user |
+| The three boundary shapefiles in the project | makes the boundaries exactly the official ones | the user |
+
+# 18. Session information
+
+```{r session, echo = FALSE}
+sessionInfo()
+```
+
+```{r cleanup, include = FALSE}
+rm(list = ls()); invisible(gc())
+```

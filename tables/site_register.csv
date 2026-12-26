@@ -1,0 +1,7 @@
+"id","code","name","confidence","area_ha","buffer_area_ha","lon","lat"
+1,"AAICC","Addis Africa Int'l Convention Center","High: beside CMC roundabout, digitised from Sentinel-2 (Oct 2026)",20.8,514.4,38.85069,9.02376
+2,"ADWA","Adwa Memorial Museum","High: OpenStreetMap relation 20780702",1.9,371.3,38.75245,9.03461
+3,"AIU","Medemer University of AI","PROVISIONAL: Bole Shubu Ejersa area; exact campus not published",11.8,459.3,38.83536,8.95262
+4,"STADIUM","Aday Ababa Sports Complex","High: OpenStreetMap / Wikidata Q39059757",12.4,467.5,38.7908,9.0025
+5,"CHAKA","Chaka / New Palace Project","Medium: extent digitised from Sentinel-2 (Oct 2026)",436.2,1530.4,38.80393,9.03908
+6,"MERKATO","Merkato Area","High: OpenStreetMap relation 21143260 (market area)",109.4,843,38.73867,9.02928

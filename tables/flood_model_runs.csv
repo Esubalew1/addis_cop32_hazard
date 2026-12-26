@@ -1,0 +1,6 @@
+"run","peak_q_akaki_m3s","hour_of_peak","steps","mass_error_pct","minutes"
+"rp5",238,8.5,11446,0,5.2
+"rp25",590,7.3,12592,0,5.9
+"rp100",991,6.7,13659,0,6.6
+"rp5_blocked",589,7.2,12555,0,6
+"rp25_uniform",1119,6.8,13670,0,6.8
