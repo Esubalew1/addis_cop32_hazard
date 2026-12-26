@@ -8,7 +8,8 @@ R code, data, tables and maps for the SSGI / AAFDRMC concept note, plus flood, w
 3. To refresh a dataset, delete its file in `data/processed/` and run again. The building file streams 1.6 GB.
 4. To use official site boundaries, edit the polygons in `R/00_setup.R` and delete `data/processed/sites.gpkg` and `buildings.gpkg`.
 
-5. `Addis_COP32_Hazard_Report.docx` is the editable report and `Addis_COP32_Hazard_Atlas.pdf` holds all maps. After a re-run, rebuild the report with `python3 report/make_docx.py` (needs python-docx and Pillow; run it twice if it says figure numbers changed) and the atlas with `python3 report/make_atlas.py` (needs pymupdf). Tables and map images update; sentences and contents page numbers do not, so check them by hand.
+5. To read the whole method, data and results in one document, knit `Addis_COP32_Hazards.Rmd`. Set `RUN <- TRUE` at the top of it to re-run the pipeline from inside the document.
+6. `Addis_COP32_Hazard_Report.docx` is the editable report and `Addis_COP32_Hazard_Atlas.pdf` holds all maps. After a re-run, rebuild the report with `python3 report/make_docx.py` (needs python-docx and Pillow; run it twice if it says figure numbers changed) and the atlas with `python3 report/make_atlas.py` (needs pymupdf). Tables and map images update; sentences and contents page numbers do not, so check them by hand.
 
 ## Where each concept-note output is
 | Concept note asks for | Map | Table | Script |
@@ -28,8 +29,12 @@ R code, data, tables and maps for the SSGI / AAFDRMC concept note, plus flood, w
 | **Flood (added on request)**: hazard, depth, six sites | **25**, 26, 27 | site_flood, flood_city_exposure, flood_by_subcity | 09 |
 | Flood: rain and season, checks | 28 | flood_design_rain, flood_rain_season, flood_model_runs, flood_check, flood_reported_places | 09 |
 | **Data and methodology of every analysis** | **30** (overall), 31 traffic, 32 access, 33 fire, 34 heat, 35 air, 29 flood | report sections 2 to 10 | 11 |
-| **Hotels for COP32 guests, woreda boundaries** | **36**, 37 | hotels_clean, hotels_by_subcity, hotels_by_site, hotels_data_checks | 12 |
-| **Interactive map of all results** (`Addis_COP32_Interactive_Map.html`) | all layers | all site tables | 13, `web/template.html` |
+| **City, sub-city and woreda boundaries** (weights 5 / 3 / 1.5) | **38** | admin_sources | 12 |
+| **Urban storm water runoff** (share of the storm that runs off, volumes) | **41**, 42 | runoff_city, runoff_by_zone, site_runoff | 14 |
+| **Flood vulnerability hotspots** (index and Getis-Ord Gi\*) | **39**, 40 | flood_vulnerability_woredas, flood_vulnerability_top_cells, site_flood_vulnerability, flood_vulnerability_check | 14 |
+| **Hotels for COP32 guests, woreda boundaries** | **36**, 37 | hotels_clean, hotels_by_subcity, hotels_by_site, hotels_data_checks | 13 |
+| **The whole process, step by step with explanation** | `Addis_COP32_Hazards.Rmd` | all | all |
+| **Interactive map of all results** (`Addis_COP32_Interactive_Map.html`) | all layers | all site tables | 15, `web/template.html` |
 
 ## Interactive map
 Download `Addis_COP32_Interactive_Map.html` and open it in any modern browser while online, or run `python3 web/serve.py` and open `http://localhost:8080`. File previewers that block internet access show only the offline maps.
@@ -38,9 +43,12 @@ Download `Addis_COP32_Interactive_Map.html` and open it in any modern browser wh
 - **Offline base maps (6):** Light, Dark, Streets, Satellite, Satellite + roads, Terrain. Built into the file from OpenStreetMap, a Sentinel-2 image of 29 October 2026 (10 m) and the Copernicus DEM.
 - **Before publishing:** the Google layers use Google's public tile address without a key. Google's terms allow its tiles only through its official APIs, and the address can be blocked at any time. For a public or official website, get a Google Maps Platform key and use the Map Tiles API, or remove the Google layers (`ON` list in `web/template.html`). OpenStreetMap, OpenTopoMap and Esri also have usage terms for busy sites.
 
+- **Administrative boundaries:** city, sub-city and woreda, each with its own on/off switch, drawn with line weights 5, 3 and 1.5 in dark navy, blue and cyan over a white casing so the hierarchy reads on satellite imagery. The script reads your own `Addis_Ababa_city.shp`, `Subcity.shp` and `Woreda.shp` when they are on the disk, and falls back to open data when they are not (see `R/12_admin_boundaries.R`).
+- **Storm water and vulnerability:** runoff share and runoff depth for the 25-year storm, the flood vulnerability index, and the vulnerability hotspot hexagons that pass the Getis-Ord test. The site cards add runoff volume, deepest water and the vulnerability index for each buffer.
+- **Finding things:** a search box finds any hotel or site by name and jumps to it, and **Reset view** and **Clear layers** buttons undo a mess quickly.
 - **Hotels and boundaries:** 194 hotels for guests (purple, larger dot = more stars), each opening its name, star level, phone, email, website, sub-city, woreda, nearest site and straight-line distance. Filter by star level and sub-city. The 116 woreda boundaries can be switched on and off, and the woreda of any clicked point is named in the panel. The 1 km buffer and the site footprint each have their own on/off switch under **Sites**.
 
-Re-run `R/12_hotels_woreda.R` after a change to the hotel list, and `R/13_interactive_map.R` after any change to the results. Shaded layers are resampled to the web map projection, so class edges can shift by about one cell.
+Re-run `R/13_hotels_woreda.R` after a change to the hotel list, and `R/15_interactive_map.R` after any change to the results. Shaded layers are resampled to the web map projection, so class edges can shift by about one cell.
 
 ## Methods in brief
 The report gives a data table, a step-by-step method table with settings, and a short reliability note for each analysis.
@@ -50,6 +58,8 @@ The report gives a data table, a step-by-step method table with settings, and a 
 - **Fire.** Ignition/spread uses building cover, number of small structures, residents, and fuel/market/industry. Response difficulty uses distance to a main road and travel time. Weights are equal.
 - **Heat.** Landsat surface temperature (18 November-season scenes, 2022-26) and UTCI (ERA5, November 2021-25) are reported separately.
 - **Air.** Sentinel-5P NO2, satellite-derived PM2.5, and one reference monitor for ground truth.
+- **Urban storm water runoff.** SCS curve number per 30 m cell from land cover, soil group and the built-over share of the cell, after the same drain abstraction as the flood model (8.6 / 1.8 mm/h, halved). Reported as the share of the storm that runs off, the runoff depth, and the volume for the city, every sub-city, every woreda and every site buffer.
+- **Flood vulnerability hotspots.** Index = modelled 25-year depth (capped at 1.5 m) x residents and built share, at 100 m. Getis-Ord Gi* on the index over 300 m hexagons, false discovery rate controlled. A single-hazard product, never added to the risk scores.
 - **Flood.** 5, 25 and 100-year storms (Gumbel fit to daily maxima 1980-2018) are run through a 2D flow model of the 1,458 km2 Akaki catchment (`R/flood2d.cpp`, 30 m grid). Runoff uses SCS curve numbers less half-blocked drain capacity. The set-up follows Carr et al. 2024. Full data and methodology: report section 8.
 
 ## Limits that affect decisions
@@ -65,8 +75,9 @@ The report gives a data table, a step-by-step method table with settings, and a 
 10. No delegate numbers are assigned to sites.
 11. **Flood map is a guide to where to inspect, not proof of safety.** It shows flooding within 300 m of 9 of 18 reported places (50%) against 38% of random main-road points, which could be chance (p = 0.42). It has no street drains, surveyed channels, walls or bridge decks. Rain outside the city was cut to 70% after a first run gave river peaks above published ones, so those peaks are not an independent test (see `rp25_uniform` in `flood_model_runs.csv`).
 12. **The hotel file has lost its Amharic.** The file was saved in a non-Ethiopic character set, so every Amharic character is now "?". Hotel names are in Latin script and are unaffected, but the owner, place name and sub-city columns cannot be read. Sub-city and woreda are therefore taken from the woreda boundary file, and 39 hotels whose star level was written in Amharic are marked "not readable". The woreda number given in the file agrees with the boundary file for 140 of the 186 hotels that give one. A copy saved as CSV UTF-8 would restore all of this.
-13. **Hotel distances are straight-line** from the site centre, not driving distances, and the list carries no room or bed counts, so it cannot show how many guests a hotel can take. 12 entries look like duplicates (same name within 150 m) and are flagged, not merged. One hotel (Ediyo Hotel) has no coordinates.
-14. **Flood is a June-September hazard.** Its risk score does not describe the COP32 dates in November.
+13. **The runoff and vulnerability layers are screening tools.** Runoff rests on one drain assumption (half of the drains blocked) and on a curve number that would change with a surveyed drain inventory. The vulnerability index weights people and buildings equally and caps depth, so it ranks places for inspection; it is not a probability and not an insured loss. The hotspot test uses the normal approximation to Gi*; in 400 checked hexagons the permutation test agreed with the decision in 95% of cases.
+14. **Hotel distances are straight-line** from the site centre, not driving distances, and the list carries no room or bed counts, so it cannot show how many guests a hotel can take. 12 entries look like duplicates (same name within 150 m) and are flagged, not merged. One hotel (Ediyo Hotel) has no coordinates.
+15. **Flood is a June-September hazard.** Its risk score does not describe the COP32 dates in November.
 
 ## What to request next
 AAFDRMC flood-prone location list with coordinates; drain and culvert records; fire logs with locations, all station and hydrant positions; police crash files for two or more further years; traffic counts or probe speeds; official site boundaries and gates; on-site heat and PM2.5 readings in November; **the hotel list again as CSV UTF-8 with rooms, beds, hall capacity and confirmed star grades**.
@@ -76,7 +87,8 @@ AAFDRMC flood-prone location list with coordinates; drain and culvert records; f
 |---|---|---|---|
 | Crashes | Supplied by user; 22,741 records | Owner's terms | crashes_clean.gpkg |
 | Hotels for guests | Supplied by user; 195 rows, 194 with coordinates | Owner's terms | hotels.gpkg |
-| Woreda boundaries, 116 units | Addis Ababa City Administration, published through HDX (data.humdata.org/dataset/ethiopia-addis-ababa-subcities-and-woredas), from the Ministry of Agriculture geoserver | Public domain (CC0) | woredas.gpkg |
+| City, sub-city and woreda boundaries | Your `Addis_Ababa_city.shp`, `Subcity.shp`, `Woreda.shp` when present; otherwise OpenStreetMap and HDX | ODbL / public domain | admin.gpkg |
+| Woreda boundaries, 116 units, fallback | Addis Ababa City Administration, published through HDX (data.humdata.org/dataset/ethiopia-addis-ababa-subcities-and-woredas), from the Ministry of Agriculture geoserver | Public domain (CC0) | woredas.gpkg |
 | Roads, facilities, boundaries, water, light rail | OpenStreetMap, Dec 2026 | ODbL | roads, facilities, boundaries, water .gpkg |
 | Buildings | Google Open Buildings v3 (confidence 0.664 or more) | CC BY 4.0 / ODbL | buildings.gpkg (site buffers), buildings_100m.tif (city) |
 | Population | WorldPop 2025, 100 m | CC BY 4.0 | pop2025_100m.tif |
@@ -93,5 +105,16 @@ AAFDRMC flood-prone location list with coordinates; drain and culvert records; f
 | Yearly highest daily rain | Agza 2026, Hydrology 14(1), Table 2 | CC BY 4.0 | in `R/09_flood.R` |
 | Daily rain gauge | NOAA GHCN-Daily, Addis Ababa Bole | Public domain | rain_gauge_bole.csv |
 | Fire hot spots | VIIRS, NASA FIRMS, 2022-25 | Open | viirs_fires.csv |
+
+## Repository and GitHub
+The folder is a git repository with a first commit and `.gitignore` that keeps the heavy build outputs out of version control:
+
+```
+git remote add origin https://github.com/<your-account>/addis-cop32-hazard.git
+git branch -M main
+git push -u origin main
+```
+
+Two commits are usually enough: the first for the code, R Markdown, tables and documentation (what is committed now), and a second if you decide to publish the maps, the HTML map, the Word report and the atlas. To include them, delete the `*.pdf`, `*.docx`, `*.html` and `maps/*.png` lines from `.gitignore` and commit again; each file is under GitHub's 100 MB limit, but the 191 MB `.zip` is not, so keep it out. `NOTICE.md` lists the attribution that must travel with any published map, and the non-commercial restriction that FABDEM puts on every flood and runoff layer. `LICENSE` is MIT for the code only.
 
 Published figures used: Sileshi (2019), Addis Ababa University, etd.aau.edu.et/items/b4ce9855-f5c0-4984-b5f9-e475782e1cb5 (speeds); Scientific Reports 15, s41598-025-96776-z (fire stations); Addis Fortune, Oct 2024 (Merkato Shema Tera fire).
